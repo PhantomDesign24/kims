@@ -1,0 +1,141 @@
+{
+    "tourReviews": [],
+    "_id": "67fb71b802b6bca449672126",
+    "imgs": [
+        "https:\/\/tourdbzone.b-cdn.net\/product\/02e5b901-3127-45ce-87ec-36292df31373.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/c4079e53-fcf5-419f-ac57-c56918d9ab26.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/756a1f8e-9294-46bc-90b9-f3487eb108e0.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/0793a466-1cbc-4a99-a587-42878919c4d0.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/008ae176-1404-49f9-8dde-effb4b9c2c5f.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/1d7284c6-54ad-4d4b-9cea-8514eef3f6d9.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/4fccac82-d124-4c7b-abba-90a6f1674019.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/424cbbf3-be47-4688-9952-286cbc5ef67c.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/c43d4e40-32a4-4c22-8c34-fa270bc44d44.jpg"
+    ],
+    "title": "[홍콩] 패키지+자유 2박4일 #아시아나항공 #저녁출발 #빅토리아피크 #소호거리 #리펄스베이",
+    "price": 699000,
+    "price_k": 699000,
+    "price_b": 150000,
+    "category": [
+        "해외여행",
+        "대만\/홍콩\/마카오",
+        "홍콩\/마카오"
+    ],
+    "transportation": [
+        "아시아나항공 : 스타얼라이언스 회원사인 대한민국 국적항공사"
+    ],
+    "meal": [
+        "얌차식 : 홍콩식 딤섬"
+    ],
+    "tourism": [
+        "1881헤리티지 in침사추이 : 대대적인 리노베이션을 진행한 쇼핑몰",
+        "헐리우드로드 : 벽에 다양한 그림을 볼 수 있는 개성있는 거리",
+        "소호 거리 : 길거리 예술가들의 화려한 캔버스",
+        "빅토리아 피크 : 홍콩 시내를 한번에 내려다 볼 수 있는곳",
+        "리펄스 베이 : 부유층이 사는 지역으로, 리조트가 많은 곳"
+    ],
+    "stay": [
+        "이즈 츄엔완(Hotel Ease Tsuen Wan) : 츄엔안 구에 위치, 깔끔한인테리어, 24시간 자판기 이용 가능한 호텔",
+        "홍콩 그랜드 베이뷰 호텔(Grand Bay View Hotel & Resort) : 츄엔완 구에 위치하며 멋진 일몰 풍경을 감상할 수 있는 호텔",
+        "도르셋 쿤통 홍콩(Dorsett Kwun Tong Hong Kong) 또는 동급 : 쿤통지역에 위치, 쿤통역 도보 10분이내 근접 위치",
+        "코지 오아시스 홍콩(HOTEL COZI OASIS) : 츄엔안구 위치, 주변에 즐길거리가 많은 호텔",
+        "도르셋 츄엔 완 홍콩(Dorsett Tsuen Wan Hong Kong) : 츄엔안 구의 번화한 지역에 위치, 지하철역 근접한 호텔",
+        "하버 플라자 노스 포인트(Harbour Plaza North Point) : 홍콩섬에 위치하며 지하철역이 근접해 있는 호텔",
+        "코지 하버뷰 Hotel Cozi Harbour View(슈페리어룸) : 쿤통지역에 위치한 비즈니스 호텔"
+    ],
+    "insurance": [
+        "해외 여행자보험(최대1억원\/KB손해보험)"
+    ],
+    "included_text": [
+        "[왕복항공권]유류할증료 및 TAX",
+        "[일정표상의 숙박]2인1실 기준, 3인 예약시 엑스트라베드 추가",
+        "[일정표상의 식사]",
+        "[일정표상의 관광지 입장료]",
+        "[전용차량]인원수 비례 배정",
+        "[여행자 보험]KB손해보험(만 90세이상 제외)"
+    ],
+    "excluded_text": [
+        "[왕복항공권]유류할증료 및 TAX",
+        "[일정표상의 숙박]2인1실 기준, 3인 예약시 엑스트라베드 추가",
+        "[일정표상의 식사]",
+        "[일정표상의 관광지 입장료]",
+        "[전용차량]인원수 비례 배정",
+        "[여행자 보험]KB손해보험(만 90세이상 제외)"
+    ],
+    "etcTour": [
+        {
+            "_id": "682e8c2ba34dcba21d386c32",
+            "title": "홍콩나이트시티투어",
+            "description": "스타페리, 2층버스, 야시장관광이 포함되어있습니다.(8명 이상 진행시 가능)",
+            "info_list": [
+                {
+                    "_id": "682e8c2ba34dcba21d386c33",
+                    "label": "요금",
+                    "value": "성인 : 30USD \/  아동 : 30USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8c2ba34dcba21d386c34",
+                    "label": "소요시간",
+                    "value": "약 1시간30분 소요"
+                },
+                {
+                    "_id": "682e8c2ba34dcba21d386c35",
+                    "label": "대체일정",
+                    "value": "가이드 미동행 차량(택스 또는 버스)로 호텔 귀가"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/6ffba093-bc5b-44a5-b60c-15b1fbdbaab7.jpg"
+        },
+        {
+            "_id": "682e8c2ba34dcba21d386c36",
+            "title": "마카오 데이투어 (8인 이상 행사가능)",
+            "description": "마카오 핵심관광지 여행할 수 있는 기회입니다. (8명 이상 진행시 가능)",
+            "info_list": [
+                {
+                    "_id": "682e8c2ba34dcba21d386c37",
+                    "label": "요금",
+                    "value": "성인 : 140USD \/  아동 : 140USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8c2ba34dcba21d386c38",
+                    "label": "소요시간",
+                    "value": "약 7~8시간"
+                },
+                {
+                    "_id": "682e8c2ba34dcba21d386c39",
+                    "label": "대체일정",
+                    "value": "자유시간"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/5d47f915-f882-49d9-9aa3-ed3cb945c58b.jpg"
+        },
+        {
+            "_id": "682e8c2ba34dcba21d386c3a",
+            "title": "윈분수쇼 + 마카오타워 + 코타이스트립 야경",
+            "description": "화려한 분수쇼와 세계10대 빌딩을 볼 수 있다.",
+            "info_list": [
+                {
+                    "_id": "682e8c2ba34dcba21d386c3b",
+                    "label": "요금",
+                    "value": "성인 : 45USD \/  아동 : 45USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8c2ba34dcba21d386c3c",
+                    "label": "소요시간",
+                    "value": "약 1시간 30분"
+                },
+                {
+                    "_id": "682e8c2ba34dcba21d386c3d",
+                    "label": "대체일정",
+                    "value": "근처 자유시간(가이드 미동행)"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/be7a2d0c-2163-47cf-8748-cc7d77215fcc.jpg"
+        }
+    ],
+    "description_images": [
+        "https:\/\/tourdbzone.b-cdn.net\/description\/e33269cd-6f4a-44b5-aa29-7bc3d093fb6c.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/0401d2ee-a681-4b26-b33a-6230706b0d68.jpg"
+    ],
+    "featured": false
+}

@@ -1,0 +1,121 @@
+{
+    "tourReviews": [],
+    "_id": "67fb71b802b6bca449672148",
+    "imgs": [
+        "https:\/\/tourdbzone.b-cdn.net\/product\/1a530f43-50e4-4d4f-b29e-04c28dc08878.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/72946091-c85e-4a8d-be0f-2eac0ac04c38.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/dcb21d7e-aaae-47b1-b1d1-399cd7566eba.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/a0b4458b-74cf-4984-8bde-689474c5377d.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/08002b57-109a-4e66-9583-b136e9c94394.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/8d0f9b8a-503c-4d27-bcb3-a0d2726bf10f.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/e6c3ec19-103a-4f66-8af3-8fbdf26846a0.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/f26cd89f-9bfb-4361-9ee0-c6b5abb8adde.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/4a5e464a-193a-4674-966d-61c27d313900.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/eb0ed881-b8fd-4ad0-a3d7-3fc407ad243d.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/051f810d-4042-4a20-a6b0-bbd25a0a7a1c.jpg"
+    ],
+    "title": "[디스커버리 시드니] 7일 #블루마운틴 #포트스테판 #본다이비치 #록스거리 #센트럴코스트 #테리걸비치",
+    "price": 2840000,
+    "price_k": 2740000,
+    "price_b": 300000,
+    "category": [
+        "해외여행",
+        "호주\/뉴질랜드",
+        "시드니"
+    ],
+    "transportation": [
+        "아시아나항공 : 위탁수하물 23KG 포함 \/ 기내수하물 10KG 포함 \/ 기내식 편도당 2회 제공(*국제선 기준)"
+    ],
+    "meal": [
+        "스테이크 : 스테이크",
+        "RSL 뷔페 : RSL 클럽 현지식 뷔페",
+        "한식 : 한식",
+        "피쉬앤칩스 : 피쉬앤칩스",
+        "파스타 : 이탈리안식 파스타"
+    ],
+    "tourism": [
+        "테리걸 비치 : 현지 로컬이 많이 이용하고, 아름다운 해변이 많은 호주에서도 아름답기로 유명한 프라이빗 센트럴 코스트의 해변",
+        "키리빌리 : 노스시드니의 부유한 지역 중 하나",
+        "노스헤드 전망대 : 맨리 지역의 남동쪽 끝에 자리한 녹지로 뒤덮인 전망대로, 푸른 바다의 전경을 감상할 수 있는 전망대",
+        "하버 크루즈 : 세계 3대 미항 시드니 주변의 주요 명소를 크루즈를 타고 즐기는 하버 관광",
+        "시드니 천문대 공원 : 시드니 포토 스팟, 천문대 공원",
+        "노라헤드 등대 : 노라헤드의 100년 된 등대",
+        "돌핀크루즈 : 돌핀크루즈 탑승 하여 남태평양의 야생 돌고래 관광",
+        "로라마을 (루라빌리지) : 아기자기한 정원의 마을 '루라빌리지'(Leura Vilage) 산책",
+        "맨리비치 : 서퍼들의 천국이라 불리는 시드니 대표 비치",
+        "더들리페이지 : 본다이비치가 한눈에 들어오는 더들리페이지",
+        "갭팍 : 절벽틈새로 보이는 바다경치가 돋보이는 갭팍",
+        "본다이 비치 : 주변 경관이 아름다운 본다이 비치",
+        "록스 거리 (시드니 더 록스, The Rocks) : 모던 시드니의 탄생지가 된 유러피안들의 정착지",
+        "센트럴 코스트 : 그림같은 강과 호수가 아름답게 펼쳐져 있는 해변",
+        "호주 동물원 : 호주의 다향한 동물을 만날 수 있는 호주 동물원 관광",
+        "시드니 하버브릿지 : 세계에서 네번째로 긴 아치형다리의 화려한 조망",
+        "시드니 오페라하우스 : 세계인의 사랑을 받는 호주의 상징 오페라 하우스 내부관람 (스폿라이트 투어)",
+        "미세스 멕콰리 포인트 : 하버 브릿지가 만들어낸 절경 미세스 멕콰리 포인트",
+        "더들리 페이지 : 본다이비치가 한눈에 들어오는 더들리페이지",
+        "블루마운틴 : 호주의 그랜드캐년이라고 불리우는 블루마운틴 국립공원",
+        "세자매 봉 & 에코 포인트 전망대 : 유네스코 지정 세계자연유산인 블루마운틴의 장관을 감상할 수 있는 곳",
+        "바랑가루 핫플레이스 : 호주 현지인들이 많이 찾는 브런치와 커피를 즐길수 있는 카페와 다양한 볼거리로 유명한 청춘으로 빛나는 시드니의 가장 힙한 곳!",
+        "머레이 와이너리 : 농장에서 재배한 와인을 직접 시음",
+        "포트스테판 샌드보드 & 4WD : 남태평양과 연결된 아름다운 포트스테판 샌드보딩 체험",
+        "돌핀크루즈 : 돌핀크루즈 탑승 하여 남태평양의 야생 돌고래 관광"
+    ],
+    "stay": [
+        "Quest Bella Vista 또는 동급 : 시드니에 위치한 4성급 호텔"
+    ],
+    "insurance": [
+        "해외 여행자보험(최대1억원\/KB손해보험)"
+    ],
+    "included_text": [
+        "[왕복항공권]",
+        "[TAX]",
+        "[유류할증료]변동가(발권 시 기준)",
+        "[일정표상의 숙박]또는 동급",
+        "[일정표상의 식사]",
+        "[일정표상의 관광지 입장료]",
+        "[여행자 보험]"
+    ],
+    "excluded_text": [
+        "[왕복항공권]",
+        "[TAX]",
+        "[유류할증료]변동가(발권 시 기준)",
+        "[일정표상의 숙박]또는 동급",
+        "[일정표상의 식사]",
+        "[일정표상의 관광지 입장료]",
+        "[여행자 보험]"
+    ],
+    "etcTour": [
+        {
+            "_id": "682e8bf1a34dcba21d385320",
+            "title": "시드니 선셋 야경 투어",
+            "description": "하버브릿지와 오페라 하우스의 아름다운 야경감상",
+            "info_list": [
+                {
+                    "_id": "682e8bf1a34dcba21d385321",
+                    "label": "요금",
+                    "value": "성인 : 70호주달러 \/  아동 : 70호주달러 \/  유아 : 0호주달러"
+                },
+                {
+                    "_id": "682e8bf1a34dcba21d385322",
+                    "label": "소요시간",
+                    "value": "약 2시간"
+                },
+                {
+                    "_id": "682e8bf1a34dcba21d385323",
+                    "label": "대체일정",
+                    "value": "호텔 휴식"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/426d0c7b-4e4e-4ea5-92a2-0e066c72772d.jpg"
+        }
+    ],
+    "description_images": [
+        "https:\/\/tourdbzone.b-cdn.net\/description\/fb73b2f7-b38b-46a6-974a-e29c3f91f125.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/a8688b9e-8833-448e-bd04-d304d9fda7fe.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/243047ca-f161-4bac-a13d-2975c281221e.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/7f2bc0e7-fe4b-49b0-b021-11751b5d2aae.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/dda39891-5724-43e5-9efa-4c29d7a72c26.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/3897bd4c-b2d9-45c5-b742-a59b1f226bdf.jpg"
+    ],
+    "featured": false
+}

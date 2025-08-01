@@ -1,0 +1,70 @@
+{
+    "tourReviews": [],
+    "_id": "67fb71b802b6bca449672102",
+    "imgs": [
+        "https:\/\/tourdbzone.b-cdn.net\/product\/afe2843c-cc4f-458f-87a7-88701517fbf0.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/47ae7ece-efbd-430c-9eed-176c20532c6f.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/95518ed1-fa92-48fe-8b60-8176561e9f52.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/490ae081-73b5-4a42-8680-b38929c2969d.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/d5ce2da0-80cc-4deb-ad96-a4c77a7dc1a9.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/8dd54335-798e-4e1c-86c0-4f586d29596f.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/c97739c1-c0fa-49d6-a055-1f3fbe9daa2c.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/4b05823c-2175-4315-b639-cfb298500d42.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/0d902578-3ce3-4e8f-bbb8-0f79aa1dcd17.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/f6ac438b-4b86-4810-ba69-473f623fea8b.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/4278d337-79bc-4273-a654-1b9012c04593.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/ca56108a-2e7b-48fd-a3a0-d59ed5318639.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/3c1b3480-2d03-474f-8814-fcb48e4d4ca4.jpg"
+    ],
+    "title": "[항공불포함\/현지조인투어상품]# 대련\/여순 2박 3일 # NO쇼핑 # 노옵션 #월드체인호텔 #동방수성",
+    "price": 199000,
+    "price_k": 199000,
+    "price_b": 50000,
+    "category": [
+        "해외여행",
+        "중국\/몽골\/중앙아시아",
+        "상해\/청도\/대련"
+    ],
+    "transportation": [],
+    "meal": [],
+    "tourism": [
+        "성해광장 : 대련시 창립 100주년을 기념하기 위하여 건립된 광장",
+        "러시아거리 : 대련에 거주했던 러시아인들이 지은 러시아 양식의 건물과 거리",
+        "성해공원 : 대련의 10대 풍경 중 하나로 손꼽히는 공원",
+        "연화산 전망대 : 대련의 상징인 성해만대교와 바다를 전망하는 곳(전동카 불포함)",
+        "서안로 먹자거리 : 대련시 중심에 위치하여 대련에서 가장 유명한 먹자거리",
+        "여순감옥  : 안중근 의사의 흔적이 보존되어있는 역사체험의 여순감옥",
+        "여순 관동법원 : 안중근 의사의 사형선고가 내려진 관동법원",
+        "동방수성(*특전: 곤돌라 포함)  : 동방의 베네치아 거리 자유시간(1~2시간)  (★곤돌라 탑승 불가시 스카이링관람차 일정으로 대체됩니다.)"
+    ],
+    "stay": [
+        "대련 홀리데이 인 호텔 [Holiday Inn Express City Centre Dalian] 또는 동급 : 세계적인 월드체인의 대련 홀리데이 인 호텔"
+    ],
+    "insurance": [
+        "해외 여행자보험(최대1억원\/KB손해보험)"
+    ],
+    "included_text": [
+        "[일정표상의 숙박]",
+        "[일정표상의 식사]",
+        "[일정표상의 관광지 입장료]",
+        "[전용차량]"
+    ],
+    "excluded_text": [
+        "[일정표상의 숙박]",
+        "[일정표상의 식사]",
+        "[일정표상의 관광지 입장료]",
+        "[전용차량]"
+    ],
+    "etcTour": [],
+    "description_images": [
+        "https:\/\/tourdbzone.b-cdn.net\/description\/d89babd4-7c0c-4cca-b398-b504bf4a6502.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/e12ab2e9-1be5-4a48-ab4b-9a499a2c1c74.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/3711ec55-f91b-49db-89d5-de5cbcccee69.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/f727f7da-c919-4aad-9c7e-f8a6db84ada0.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/5ab6dc85-7ca9-4f5f-8192-0cfb501ccab5.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/148d715a-bbce-4ca9-a1a6-5ea9cd0f3ebb.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/657b4222-ee59-4537-9a46-846312c09a38.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/3fef52d6-64a8-49d8-85af-94b7e6d433e3.jpg"
+    ],
+    "featured": false
+}

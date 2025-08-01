@@ -1,0 +1,61 @@
+{
+    "tourReviews": [],
+    "_id": "67fb71b802b6bca44967201e",
+    "imgs": [
+        "https:\/\/tourdbzone.b-cdn.net\/product\/d81a0edc-97cc-411a-bc2e-4f9385a95e5c.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/4db313a0-7af3-44c4-876a-6451d51e25d8.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/85d71f8c-2847-4c20-ad53-024899bb2b63.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/913bade1-6261-4dcd-bc67-372cb82071e2.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/ab8edbe2-a4bc-436d-bbd5-9cf0b2cac1cd.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/6e9ef795-b7c3-474c-a965-8ddd39d5bbe7.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/a533656a-f8c3-4bab-8598-3283b54e704b.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/c7fa98b2-4138-4891-88b0-775459312a94.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/e83172b6-94ff-4800-825b-83cc1e414484.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/7bca2308-e221-4c31-9b93-ba3242a98715.jpg"
+    ],
+    "title": "[반자유\/후쿠오카 GOLF]  #1일자유 #시내숙박 #다색 골프 3일 #36홀 #4인출발",
+    "price": 1899000,
+    "price_k": 1899000,
+    "price_b": 200000,
+    "category": [
+        "골프여행",
+        "인천 출발",
+        "일석이조(골프+관광\/자유)"
+    ],
+    "transportation": [],
+    "meal": [],
+    "tourism": [],
+    "stay": [
+        "하카타 엑셀 호텔 도큐 : 지하철 나카스 가와바타역 도보1분에 위치, 라운드 후 자유일정 보내기 좋습니다."
+    ],
+    "insurance": [
+        "해외 여행자보험(최대1억원\/KB손해보험)"
+    ],
+    "included_text": [
+        "[왕복항공권]",
+        "[유류할증료]※실제 발권일에 따라 변동될 수 있으며 추가비용이 발생 될 수 있습니다.",
+        "[TAX]",
+        "[일정표상의 숙박]2인1실",
+        "[일정표상의 식사] 호텔 조식",
+        "[전용차량] 공항↔호텔↔골프장간 이동만 포함(차량은 다른팀이랑 동승할 수 있습니다.)",
+        "[그린피]",
+        "[전동카트] 4인 1카트",
+        "[캐디피]노캐디+셀프플레이",
+        "[여행자 보험]KB손해보험"
+    ],
+    "excluded_text": [
+        "[왕복항공권]",
+        "[유류할증료]※실제 발권일에 따라 변동될 수 있으며 추가비용이 발생 될 수 있습니다.",
+        "[TAX]",
+        "[일정표상의 숙박]2인1실",
+        "[일정표상의 식사] 호텔 조식",
+        "[전용차량] 공항↔호텔↔골프장간 이동만 포함(차량은 다른팀이랑 동승할 수 있습니다.)",
+        "[그린피]",
+        "[전동카트] 4인 1카트",
+        "[캐디피]노캐디+셀프플레이",
+        "[여행자 보험]KB손해보험"
+    ],
+    "etcTour": [],
+    "description_images": [],
+    "featured": false
+}

@@ -1,0 +1,52 @@
+{
+    "tourReviews": [],
+    "_id": "67fb71b802b6bca449671f55",
+    "imgs": [
+        "https:\/\/tourdbzone.b-cdn.net\/product\/dd923fea-61a3-437e-998b-ea4950913d48.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/a7b26f99-3ce3-4c7e-9764-7e65f581b4b0.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/0b4be9f5-5931-4a90-a4e0-4e9a3c758b38.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/1caefe8e-3ca1-4512-8c2b-a417efafa298.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/655dc3a9-18ed-40c4-957d-bbf4d2c1b2b2.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/c2b6ec37-cb53-41d4-af1d-95b918f412aa.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/63960b65-fd01-47b7-811d-a45437a1588e.jpg"
+    ],
+    "title": "[제주항공\/오전출발] 시저메트로 5성급 에어텔 3박4일(조식+여행자보험 포함)",
+    "price": 1199000,
+    "price_k": 1199000,
+    "price_b": 150000,
+    "category": [
+        "자유여행",
+        "대만\/홍콩\/마카오",
+        "타이페이"
+    ],
+    "transportation": [],
+    "meal": [
+        "호텔조식 : 전 일정 호텔조식 포함"
+    ],
+    "tourism": [],
+    "stay": [
+        "시저메트로[CAESAR METRO] : 편리한 교통, 타이페이 용산사 근처에 위치하고 있습니다."
+    ],
+    "insurance": [
+        "해외 여행자보험(최대1억원\/KB손해보험)"
+    ],
+    "included_text": [
+        "[왕복항공권]",
+        "[TAX]인천공항세, 현지공항세, 관광기금, 제세공과금",
+        "[유류할증료]",
+        "[일정표상의 숙박]2인1실 기준",
+        "[조식]"
+    ],
+    "excluded_text": [
+        "[왕복항공권]",
+        "[TAX]인천공항세, 현지공항세, 관광기금, 제세공과금",
+        "[유류할증료]",
+        "[일정표상의 숙박]2인1실 기준",
+        "[조식]"
+    ],
+    "etcTour": [],
+    "description_images": [
+        "https:\/\/tourdbzone.b-cdn.net\/description\/70e3f6a5-1b89-4e94-ac10-eb4ef83032d6.jpg"
+    ],
+    "featured": false
+}

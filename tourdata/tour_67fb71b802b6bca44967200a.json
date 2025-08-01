@@ -1,0 +1,55 @@
+{
+    "tourReviews": [],
+    "_id": "67fb71b802b6bca44967200a",
+    "imgs": [
+        "https:\/\/tourdbzone.b-cdn.net\/product\/43e2c508-ff8e-435c-b6bc-3abecc3a9b99.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/dba23123-d619-44ec-b94e-0f1c4f299568.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/5e4018d8-9345-4a6c-9a5d-fb93440e4bcf.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/b848f26d-7d37-4093-b115-f9f70d4bb420.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/41273eaa-bc33-4dcd-8b8a-2cc611376f67.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/0d9a146b-7e90-4531-aaa5-b4e4d5e2e5da.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/5a61a522-642b-482a-bdf6-fa4be3d62a95.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/e2916574-28cc-4faf-93f6-7dfb6000df6f.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/9bdf9bee-e9a0-45c1-b334-65df1310ae65.jpg"
+    ],
+    "title": "몰디브 릴리_비치빌라 2박 + 디럭스 워터빌라 위드풀 2박_A.I올인클루시브포함_ (*국제선 항공 미포함)",
+    "price": 3980000,
+    "price_k": 0,
+    "price_b": 0,
+    "category": [
+        "허니문",
+        "몰디브",
+        "국내선"
+    ],
+    "transportation": [
+        "항공미포함(항공불포함) : 인천 ↔ 몰디브 왕복 국제선 항공 불포함",
+        "몰디브 트랜스퍼 포함 : 몰디브 말레 ↔리조트 트랜스퍼 포함"
+    ],
+    "meal": [
+        "PPI(플래티넘플랜)\/전일정식사+음주류제공 : PPI(플래티넘플랜)\/전일정식사+음주류제공"
+    ],
+    "tourism": [
+        "몰디브 전일 자유일정 : 몰디브 전일 자유일정"
+    ],
+    "stay": [
+        "릴리 비치 리조트 : 릴리 비치 리조트"
+    ],
+    "insurance": [
+        "해외 여행자보험(최대1억원\/KB손해보험)"
+    ],
+    "included_text": [
+        "[일정표상의 숙박]릴리비치(비치빌라+디럭스워터빌라위드풀)\/객실변경시 문의요망",
+        "[일정표상의 식사]PPI(플래티넘플랜\/전일정식사+음주류제공)",
+        "[공항\/숙소 픽업]몰디브 공항 ↔ 리조트 트랜스퍼 포함",
+        "[여행자 보험]1억원"
+    ],
+    "excluded_text": [
+        "[일정표상의 숙박]릴리비치(비치빌라+디럭스워터빌라위드풀)\/객실변경시 문의요망",
+        "[일정표상의 식사]PPI(플래티넘플랜\/전일정식사+음주류제공)",
+        "[공항\/숙소 픽업]몰디브 공항 ↔ 리조트 트랜스퍼 포함",
+        "[여행자 보험]1억원"
+    ],
+    "etcTour": [],
+    "description_images": [],
+    "featured": false
+}

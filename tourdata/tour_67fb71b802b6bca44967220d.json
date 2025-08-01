@@ -1,0 +1,251 @@
+{
+    "tourReviews": [],
+    "_id": "67fb71b802b6bca44967220d",
+    "imgs": [
+        "https:\/\/tourdbzone.b-cdn.net\/product\/bc8c6ffa-0565-4e0b-8f4c-6481be0e132c.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/19c70949-95c5-4e91-a64f-ca6ac1084213.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/4e583eef-59f0-4b95-a87a-5611f2559722.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/5860597b-d6ce-48dd-ba67-abe9b3cf29a2.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/f998b236-ea0c-4171-a58c-6b529e9a93df.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/a57eaed4-fdba-436e-a069-35b4d66af1d8.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/11bd1d5a-c8a2-45ec-ae35-a18e04a55670.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/8db118f8-c36a-471d-b989-bb1638da4518.jpg"
+    ],
+    "title": "[지금 바로,하노이] 하노이\/하롱베이\/옌뜨 오후3박5일 #라운지바 #3종간식 #갓성비 #연합상품",
+    "price": 699000,
+    "price_k": 699000,
+    "price_b": 150000,
+    "category": [
+        "해외여행",
+        "동남아",
+        "하노이"
+    ],
+    "transportation": [],
+    "meal": [],
+    "tourism": [
+        "바딘광장 : 호치민이 독립 선언문을 낭독한 역사의 큰 획을 그은 곳",
+        "하롱베이 : 1,969개의 섬이 바다에 뿌려진 느낌의 신비한 섬",
+        "한기둥사원 : 1개의 기둥 위에 세워진 베트남에서 가장 오래된 사원",
+        "석회동굴 : 동굴 내부환경과 자연적으로 만들어진 아름다운 석회동굴",
+        "호치민생가 : 호치민의 생가",
+        "호안끼엠 호수 :  베트남의 대표호수 호안끼엠 호수",
+        "호치민 박물관 : 호치민 생가의 모형,애용품,편지,혁명과 관련 용품 전시"
+    ],
+    "stay": [
+        "무엉탄 하노이 : 180개의 객실과 현대적인 느낌의 호텔",
+        "마리나 호텔 : 하롱베이 시내에 위치해 실내 수영장까지 이용 가능한 가성비 호텔"
+    ],
+    "insurance": [
+        "해외 여행자보험(최대1억원\/KB손해보험)"
+    ],
+    "included_text": [
+        "[왕복항공권]",
+        "[TAX]",
+        "[유류할증료]유류할증료는 출발하는 월에 따라 적용되며 인하되거나 인상 될 수 있습니다.",
+        "[관광지 입장료]",
+        "[식사]",
+        "[호텔]숙박은 2인1실 기준입니다.",
+        "[전용차량]",
+        "[여행자 보험]KB손해보험 1억원 여행자 보험가입"
+    ],
+    "excluded_text": [
+        "[왕복항공권]",
+        "[TAX]",
+        "[유류할증료]유류할증료는 출발하는 월에 따라 적용되며 인하되거나 인상 될 수 있습니다.",
+        "[관광지 입장료]",
+        "[식사]",
+        "[호텔]숙박은 2인1실 기준입니다.",
+        "[전용차량]",
+        "[여행자 보험]KB손해보험 1억원 여행자 보험가입"
+    ],
+    "etcTour": [
+        {
+            "_id": "682e8c21a34dcba21d38676c",
+            "title": "스피드보트&항루원",
+            "description": "세계 7대 비경으로 선정된 하롱베이의 절경을 관람",
+            "info_list": [
+                {
+                    "_id": "682e8c21a34dcba21d38676d",
+                    "label": "요금",
+                    "value": "성인 : 50USD \/  아동 : 50USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8c21a34dcba21d38676e",
+                    "label": "소요시간",
+                    "value": "약 1시간"
+                },
+                {
+                    "_id": "682e8c21a34dcba21d38676f",
+                    "label": "대체일정",
+                    "value": "하롱베이 선상유람 또는 티톱섬  대기"
+                }
+            ],
+            "img": ""
+        },
+        {
+            "_id": "682e8c21a34dcba21d386770",
+            "title": "하롱파크",
+            "description": "다르게 즐길 수 있는 하롱베이 테마파크",
+            "info_list": [
+                {
+                    "_id": "682e8c21a34dcba21d386771",
+                    "label": "요금",
+                    "value": "성인 : 50USD \/  아동 : 50USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8c21a34dcba21d386772",
+                    "label": "소요시간",
+                    "value": "약 1시간"
+                },
+                {
+                    "_id": "682e8c21a34dcba21d386773",
+                    "label": "대체일정",
+                    "value": "자유행동시간이며 가이드가 동행하지않습니다.(차량대기)"
+                }
+            ],
+            "img": ""
+        },
+        {
+            "_id": "682e8c21a34dcba21d386774",
+            "title": "씨푸드",
+            "description": "선상 씨푸드",
+            "info_list": [
+                {
+                    "_id": "682e8c21a34dcba21d386775",
+                    "label": "요금",
+                    "value": "성인 : 30USD \/  아동 : 30USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8c21a34dcba21d386776",
+                    "label": "소요시간",
+                    "value": "약 1시간"
+                },
+                {
+                    "_id": "682e8c21a34dcba21d386777",
+                    "label": "대체일정",
+                    "value": "일반 선상식으로"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/6599c0f8-0b54-40fe-973d-0275b4bbcd31.jpg"
+        },
+        {
+            "_id": "682e8c21a34dcba21d386778",
+            "title": "롯데 스카이 전망대",
+            "description": "탁트인 하노이전경과 최대 호수 서호의 아경 느낄수있음",
+            "info_list": [
+                {
+                    "_id": "682e8c21a34dcba21d386779",
+                    "label": "요금",
+                    "value": "성인 : 30USD \/  아동 : 30USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8c21a34dcba21d38677a",
+                    "label": "소요시간",
+                    "value": "약 1시간 30분"
+                },
+                {
+                    "_id": "682e8c21a34dcba21d38677b",
+                    "label": "대체일정",
+                    "value": "자유행동시간이며 가이드가 동행하지않습니다.(차량대기)"
+                }
+            ],
+            "img": ""
+        },
+        {
+            "_id": "682e8c21a34dcba21d38677c",
+            "title": "쎈레스토랑",
+            "description": "전통식과 퓨전음식등을 맛볼수 있는 최대규모의 레스토랑",
+            "info_list": [
+                {
+                    "_id": "682e8c21a34dcba21d38677d",
+                    "label": "요금",
+                    "value": "성인 : 40USD \/  아동 : 40USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8c21a34dcba21d38677e",
+                    "label": "소요시간",
+                    "value": "약 1시간"
+                },
+                {
+                    "_id": "682e8c21a34dcba21d38677f",
+                    "label": "대체일정",
+                    "value": "자유행동시간이며 가이드가 동행하지않습니다. \/ 일반 현지식 또는 한식으로 진행 후 투어차량내에서 대기"
+                }
+            ],
+            "img": ""
+        },
+        {
+            "_id": "682e8c21a34dcba21d386780",
+            "title": "전신마사지 2시간",
+            "description": "여행의 피로를 풀어주는 전신마사지",
+            "info_list": [
+                {
+                    "_id": "682e8c21a34dcba21d386781",
+                    "label": "요금",
+                    "value": "성인 : 40USD \/  아동 : 40USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8c21a34dcba21d386782",
+                    "label": "소요시간",
+                    "value": "약 2시간"
+                },
+                {
+                    "_id": "682e8c21a34dcba21d386783",
+                    "label": "대체일정",
+                    "value": "자유행동시간이며 가이드가 동행하지않습니다.(마사지샵대기)"
+                }
+            ],
+            "img": ""
+        },
+        {
+            "_id": "682e8c21a34dcba21d386784",
+            "title": "활어회",
+            "description": "선상식 활어회",
+            "info_list": [
+                {
+                    "_id": "682e8c21a34dcba21d386785",
+                    "label": "요금",
+                    "value": "성인 : 30USD \/  아동 : 30USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8c21a34dcba21d386786",
+                    "label": "소요시간",
+                    "value": "약 1시간"
+                },
+                {
+                    "_id": "682e8c21a34dcba21d386787",
+                    "label": "대체일정",
+                    "value": "일반 선상식"
+                }
+            ],
+            "img": ""
+        },
+        {
+            "_id": "682e8c21a34dcba21d386788",
+            "title": "야간시티투어",
+            "description": "야간 시티 투어를 통해 색다른 매력의 베트남을  느끼실 수 있습니다.",
+            "info_list": [
+                {
+                    "_id": "682e8c21a34dcba21d386789",
+                    "label": "요금",
+                    "value": "성인 : 40USD \/  아동 : 40USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8c21a34dcba21d38678a",
+                    "label": "소요시간",
+                    "value": ""
+                },
+                {
+                    "_id": "682e8c21a34dcba21d38678b",
+                    "label": "대체일정",
+                    "value": "차량 및 주변 대기"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/2c93efc6-ab42-4d67-bbf1-f985f16be436.jpg"
+        }
+    ],
+    "description_images": [
+        "https:\/\/tourdbzone.b-cdn.net\/description\/e6eaff55-2c03-4ebd-b1bc-e9e0670aa776.jpg"
+    ],
+    "featured": false
+}

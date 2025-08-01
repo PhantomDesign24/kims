@@ -1,0 +1,87 @@
+{
+    "tourReviews": [],
+    "_id": "67fb71b802b6bca449671f38",
+    "imgs": [
+        "https:\/\/tourdbzone.b-cdn.net\/product\/342bb7dc-d624-4825-94f7-3e8a13f2f3bf.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/4e436bd6-0146-40cf-9a4d-45f356d1e002.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/b1313f1b-54de-4bd6-99a9-d97bbc680018.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/96f06e17-0a36-40f6-8fc0-fa90244485c7.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/f711ce0f-8494-4348-a900-652721dfeaa7.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/9a8e7e64-7440-4e5a-b8a9-c52de3f31d65.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/250cae7c-bbf0-4362-8045-fa6d867704b8.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/d23c1c46-7604-4636-a944-379c7aa88225.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/bd478613-3647-48bd-bd5b-143e6811caab.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/e2e0da2c-dc60-4230-9600-d25e0ea1ce97.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/4563b590-07b3-4a84-a544-6cafdadbf858.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/e533b374-3362-4adb-aa2b-389fac9aa92a.jpg"
+    ],
+    "title": "[반자유][이탈리아+(남부)일주 10일] #공항픽업 #가이드투어",
+    "price": 3390000,
+    "price_k": 3040000,
+    "price_b": 0,
+    "category": [
+        "자유여행",
+        "유럽",
+        "이탈리아"
+    ],
+    "transportation": [
+        "🛫 대한항공 or 아시아나 : 실시간 항공 예약으로 기본운임 마감시 변동될수 있으며, 리턴 변경 및 추가 가능 합니다."
+    ],
+    "meal": [],
+    "tourism": [
+        "🎨 바티칸 반일 투어 : 바티칸의 문화와 역사 종교에 대한 재밌고 쉬운 설명으로 부담없이 즐길 수 있는 투어",
+        "✨ 로마 야경 투어 : 아름다운 빛을 따라 걸으며 찬란했던 과거 로마의 흔적을 느껴볼 수 있는 야간 투어",
+        "🚍 이탈리아 남부 투어(폼페이\/소렌토\/포지타노) : 이태리 남부의 핵심 코스를 당일로 돌아볼 수 있는 투어"
+    ],
+    "stay": [
+        "🏰 준특급(일급), 준급호텔 : 전 일정 시내중심, 조식 포함, 가성비 좋은 호텔로 진행 됩니다."
+    ],
+    "insurance": [
+        "해외 여행자보험(최대1억원\/DB손해보험)"
+    ],
+    "included_text": [
+        "[왕복항공권]및 유류할증료, 항공TAX",
+        "[일정표상의 숙박]전 일정 시내중심 준특급~준급 호텔 숙박",
+        "[일정표상의 식사]전 일정 호텔 조식 서비스",
+        "[중간구간 교통]밀라노-&gt;베니스,베니스-&gt;피렌체,피렌체-&gt;로마 구간 열차티켓(2등석)",
+        "[공항\/숙소 픽업]밀라노 공항-&gt;호텔 전용차량 픽업 서비스",
+        "[자유일정 시 가이드 서비스]바티칸 투어,로마 야경투어, 남부(나폴리,소렌토,폼페이)차량 투어",
+        "[여행자 보험]"
+    ],
+    "excluded_text": [
+        "[왕복항공권]및 유류할증료, 항공TAX",
+        "[일정표상의 숙박]전 일정 시내중심 준특급~준급 호텔 숙박",
+        "[일정표상의 식사]전 일정 호텔 조식 서비스",
+        "[중간구간 교통]밀라노-&gt;베니스,베니스-&gt;피렌체,피렌체-&gt;로마 구간 열차티켓(2등석)",
+        "[공항\/숙소 픽업]밀라노 공항-&gt;호텔 전용차량 픽업 서비스",
+        "[자유일정 시 가이드 서비스]바티칸 투어,로마 야경투어, 남부(나폴리,소렌토,폼페이)차량 투어",
+        "[여행자 보험]"
+    ],
+    "etcTour": [
+        {
+            "_id": "682e8ba1a34dcba21d383d62",
+            "title": "피렌체 더 몰 아울렛 왕복 셔틀버스",
+            "description": "더 몰 아울렛까지 쾌적하고 편안한 셔틀버스를 타고 이동하여, 쇼핑을 더욱 편하게 즐길 수 있습니다.",
+            "info_list": [
+                {
+                    "_id": "682e8ba1a34dcba21d383d63",
+                    "label": "요금",
+                    "value": "성인 : 32,000KRW \/  아동 : 32,000KRW \/  유아 : 0KRW"
+                },
+                {
+                    "_id": "682e8ba1a34dcba21d383d64",
+                    "label": "소요시간",
+                    "value": ""
+                },
+                {
+                    "_id": "682e8ba1a34dcba21d383d65",
+                    "label": "대체일정",
+                    "value": "*해당투어는 현지에서 결정하는 선택관광이 아니며, 여행 출발 전 예약시 투어 추가 원하시는 분에 한해 안내 됩니다"
+                }
+            ],
+            "img": ""
+        }
+    ],
+    "description_images": [],
+    "featured": false
+}

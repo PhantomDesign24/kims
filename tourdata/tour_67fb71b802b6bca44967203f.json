@@ -1,0 +1,221 @@
+{
+    "tourReviews": [],
+    "_id": "67fb71b802b6bca44967203f",
+    "imgs": [
+        "https:\/\/tourdbzone.b-cdn.net\/product\/a46e8100-4965-4a3c-9ccb-8401a216e8ac.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/f2ef10e2-f5bc-470f-b661-3b70e8174273.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/44b2ed18-dc2e-4743-b669-2b9ee22f8d84.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/4139e9aa-dcda-4d4e-a8bd-73bb31f0d4c9.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/d13bd6f0-bd34-4182-845b-8c0e5d21feb3.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/a9a8cb82-1e42-4bf5-af26-a8611fb7f25b.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/c906fc0d-2632-47be-b88b-af480aa615d1.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/22aa9fdd-ae70-466e-91fc-73295d5e31ea.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/dc8f0925-29c4-4d64-8ec6-ff1366728a73.jpg"
+    ],
+    "title": "[부산출발]하노이\/하롱베이\/옌뜨 3박5일 #하롱베이2박_5성급#호텔디너#스트릿카",
+    "price": 509000,
+    "price_k": 509000,
+    "price_b": 150000,
+    "category": [
+        "지방출발",
+        "동남아(부산출발)",
+        "하노이\/캄보디아"
+    ],
+    "transportation": [],
+    "meal": [],
+    "tourism": [
+        "하롱베이 : 1,969개의 섬이 바다에 뿌려진 느낌의 신비한 섬",
+        "옌뜨 국립공원+케이블카 : 뾰족탑의 산이라 불리는 베트남 명승지",
+        "바딘광장 : 호치민이 독립 선언문을 낭독한 역사의 큰 획을 그은 곳",
+        "한기둥사원 : 1개의 기둥 위에 세워진 베트남에서 가장 오래된 사원",
+        "티톱섬 전망대 : 하롱베이의 아름다운 전망을 한눈에 내려다 보는 티톱섬 전망대"
+    ],
+    "stay": [
+        "윈덤가든하노이(Wyndham Garden Hanoi Hotel ) : 센그랜드 하노이,서머셋 호아빈 또는 동급",
+        "윈덤가든 레전드 하롱 : 또는 동급"
+    ],
+    "insurance": [
+        "해외 여행자보험(최대1억원\/KB손해보험)"
+    ],
+    "included_text": [
+        "[왕복항공권]",
+        "[일정표상의 숙박]",
+        "[일정표상의 식사]",
+        "[일정표상의 관광지 입장료]",
+        "[여행자 보험]",
+        "[전용차량]"
+    ],
+    "excluded_text": [
+        "[왕복항공권]",
+        "[일정표상의 숙박]",
+        "[일정표상의 식사]",
+        "[일정표상의 관광지 입장료]",
+        "[여행자 보험]",
+        "[전용차량]"
+    ],
+    "etcTour": [
+        {
+            "_id": "682e8bc9a34dcba21d384146",
+            "title": "스피드보트&항루원",
+            "description": "세계 7대 비경으로 선정된 하롱베이의 절경을 관람",
+            "info_list": [
+                {
+                    "_id": "682e8bc9a34dcba21d384147",
+                    "label": "요금",
+                    "value": "성인 : 50USD \/  아동 : 50USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8bc9a34dcba21d384148",
+                    "label": "소요시간",
+                    "value": "약 1시간"
+                },
+                {
+                    "_id": "682e8bc9a34dcba21d384149",
+                    "label": "대체일정",
+                    "value": "하롱베이 선상유람 또는 티톱섬  대기"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/a3769b03-bd73-4870-a5a1-e53e6963f45c.jpg"
+        },
+        {
+            "_id": "682e8bc9a34dcba21d38414a",
+            "title": "하롱파크",
+            "description": "다르게 즐길 수 있는 하롱베이 테마파크",
+            "info_list": [
+                {
+                    "_id": "682e8bc9a34dcba21d38414b",
+                    "label": "요금",
+                    "value": "성인 : 50USD \/  아동 : 50USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8bc9a34dcba21d38414c",
+                    "label": "소요시간",
+                    "value": "약 1시간"
+                },
+                {
+                    "_id": "682e8bc9a34dcba21d38414d",
+                    "label": "대체일정",
+                    "value": "자유행동시간이며 가이드가 동행하지않습니다.(차량대기)"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/faaa0209-eab3-4946-850f-417a05e712ee.jpg"
+        },
+        {
+            "_id": "682e8bc9a34dcba21d38414e",
+            "title": "쎈레스토랑",
+            "description": "전통식과 퓨전음식등을 맛볼수 있는 최대규모의 레스토랑",
+            "info_list": [
+                {
+                    "_id": "682e8bc9a34dcba21d38414f",
+                    "label": "요금",
+                    "value": "성인 : 40USD \/  아동 : 40USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8bc9a34dcba21d384150",
+                    "label": "소요시간",
+                    "value": "약 1시간"
+                },
+                {
+                    "_id": "682e8bc9a34dcba21d384151",
+                    "label": "대체일정",
+                    "value": "자유행동시간이며 가이드가 동행하지않습니다. \/ 일반 현지식 또는 한식으로 진행 후 투어차량내에서 대기"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/f474fe5a-4a52-424c-8329-e7b4ca8f42b6.jpg"
+        },
+        {
+            "_id": "682e8bc9a34dcba21d384152",
+            "title": "전신마사지 2시간",
+            "description": "여행의 피로를 풀어주는 전신마사지",
+            "info_list": [
+                {
+                    "_id": "682e8bc9a34dcba21d384153",
+                    "label": "요금",
+                    "value": "성인 : 40USD \/  아동 : 40USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8bc9a34dcba21d384154",
+                    "label": "소요시간",
+                    "value": "약 2시간"
+                },
+                {
+                    "_id": "682e8bc9a34dcba21d384155",
+                    "label": "대체일정",
+                    "value": "자유행동시간이며 가이드가 동행하지않습니다.(마사지샵대기)"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/6eea70a7-dd7f-4051-997f-89ebc1c43c56.jpg"
+        },
+        {
+            "_id": "682e8bc9a34dcba21d384156",
+            "title": "활어회",
+            "description": "선상식 활어회",
+            "info_list": [
+                {
+                    "_id": "682e8bc9a34dcba21d384157",
+                    "label": "요금",
+                    "value": "성인 : 30USD \/  아동 : 30USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8bc9a34dcba21d384158",
+                    "label": "소요시간",
+                    "value": "약 1시간"
+                },
+                {
+                    "_id": "682e8bc9a34dcba21d384159",
+                    "label": "대체일정",
+                    "value": "일반 선상식"
+                }
+            ],
+            "img": ""
+        },
+        {
+            "_id": "682e8bc9a34dcba21d38415a",
+            "title": "씨푸드",
+            "description": "선상식 씨푸드",
+            "info_list": [
+                {
+                    "_id": "682e8bc9a34dcba21d38415b",
+                    "label": "요금",
+                    "value": "성인 : 30USD \/  아동 : 30USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8bc9a34dcba21d38415c",
+                    "label": "소요시간",
+                    "value": "약1시간"
+                },
+                {
+                    "_id": "682e8bc9a34dcba21d38415d",
+                    "label": "대체일정",
+                    "value": "일반 선상식 제공"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/f1c72772-e699-4116-b2a7-94a22b6cd1a1.jpg"
+        },
+        {
+            "_id": "682e8bc9a34dcba21d38415e",
+            "title": "하롱베이 야간시티투어",
+            "description": "맥주 또는 음료 1인 1잔 제공",
+            "info_list": [
+                {
+                    "_id": "682e8bc9a34dcba21d38415f",
+                    "label": "요금",
+                    "value": "성인 : 50USD \/  아동 : 50USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8bc9a34dcba21d384160",
+                    "label": "소요시간",
+                    "value": "약 1시간"
+                },
+                {
+                    "_id": "682e8bc9a34dcba21d384161",
+                    "label": "대체일정",
+                    "value": "자유행동시간이며 가이드가 동행하지않습니다.(차량대기)"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/4af77f48-edfb-4d39-80c2-1ea894e6167a.jpg"
+        }
+    ],
+    "description_images": [],
+    "featured": false
+}

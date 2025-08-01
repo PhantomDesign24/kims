@@ -1,0 +1,84 @@
+{
+    "tourReviews": [],
+    "_id": "67fb71b802b6bca449671f3d",
+    "imgs": [
+        "https:\/\/tourdbzone.b-cdn.net\/product\/37affb39-3752-49ba-bd0b-884e0f4c5b80.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/6f9d805a-108d-43bf-9beb-8a6196a323a0.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/7f5eb74b-ff27-4086-91d0-ff8990529c0a.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/814b74eb-8150-4f2c-80f6-0bc48ca9c071.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/734ce61e-e7fb-4e02-be16-c18c3f6bc289.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/dad459fc-f803-4376-a92e-72b16fb1aae9.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/b4c4b172-05a8-4fe1-bcf6-c0365f4cf609.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/91236403-a56e-43c0-a556-1c2fc33c287f.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/0f56eafc-b618-4b82-8f05-4640cb2c3c75.jpg"
+    ],
+    "title": "[런던+에딘버러 8일] #공항픽업#시내투어#런던아이",
+    "price": 2590000,
+    "price_k": 2200000,
+    "price_b": 0,
+    "category": [
+        "자유여행",
+        "유럽",
+        "영국"
+    ],
+    "transportation": [
+        "🛫 유럽 항공권 : 실시간 항공 예약으로 기본운임 마감시 변동될수 있으며, 리턴 변경 및 추가 가능 합니다."
+    ],
+    "meal": [],
+    "tourism": [
+        "🚩 런던 시내 전문 가이드투어 : 반나절 만에 런던의 핵심명소를 효율적으로 둘러보는 투어"
+    ],
+    "stay": [
+        "🏰 준급호텔 : 전 일정 시내중심, 교통 편리한 위치의 호텔로 안내드립니다."
+    ],
+    "insurance": [
+        "해외 여행자보험(최대1억원\/KB손해보험)"
+    ],
+    "included_text": [
+        "[왕복항공권] 및 유류할증료, 항공TAX",
+        "[일정표상의 숙박] 전 일정 시내중심 준급호텔 숙박",
+        "[일정표상의 식사] 전 일정 호텔 조식 서비스",
+        "[중간구간 교통] 런던-에딘버러 이동 열차티켓(2등석)",
+        "[공항\/숙소 픽업] 런던 공항 - 호텔 전용차량 픽업 서비스(편도,1회)",
+        "[자유일정 시 가이드 서비스] 런던 시내 전문 가이드투어(오전)",
+        "[기타 관광 비용] 런던아이 탑승권",
+        "[여행자 보험]"
+    ],
+    "excluded_text": [
+        "[왕복항공권] 및 유류할증료, 항공TAX",
+        "[일정표상의 숙박] 전 일정 시내중심 준급호텔 숙박",
+        "[일정표상의 식사] 전 일정 호텔 조식 서비스",
+        "[중간구간 교통] 런던-에딘버러 이동 열차티켓(2등석)",
+        "[공항\/숙소 픽업] 런던 공항 - 호텔 전용차량 픽업 서비스(편도,1회)",
+        "[자유일정 시 가이드 서비스] 런던 시내 전문 가이드투어(오전)",
+        "[기타 관광 비용] 런던아이 탑승권",
+        "[여행자 보험]"
+    ],
+    "etcTour": [
+        {
+            "_id": "682e8b97a34dcba21d383c98",
+            "title": "해리포터 스튜디오 입장권(런던 출·도착 셔틀 포함)",
+            "description": "런던 여행시 빼놓을 수 없는 인기코스! 의 예약으로 해리포터 스튜디오 티켓과 셔틀버스까지 이용가능!",
+            "info_list": [
+                {
+                    "_id": "682e8b97a34dcba21d383c99",
+                    "label": "요금",
+                    "value": "성인 : 195,000KRW \/  아동 : 190,000KRW \/  유아 : 0KRW"
+                },
+                {
+                    "_id": "682e8b97a34dcba21d383c9a",
+                    "label": "소요시간",
+                    "value": ""
+                },
+                {
+                    "_id": "682e8b97a34dcba21d383c9b",
+                    "label": "대체일정",
+                    "value": "*해당투어는 현지에서 결정하는 선택관광이 아니며, 여행 출발 전 예약시 투어 추가 원하시는 분에 한해 안내 됩니다"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/6d3324c7-62e3-4067-a96b-75e053b69a31.jpg"
+        }
+    ],
+    "description_images": [],
+    "featured": false
+}

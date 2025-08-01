@@ -1,0 +1,58 @@
+{
+    "tourReviews": [],
+    "_id": "67fb71b802b6bca449671f0e",
+    "imgs": [
+        "https:\/\/tourdbzone.b-cdn.net\/product\/4d42535a-b2fb-4fac-a84a-2e12e793f2db.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/c3c47c08-32df-45b8-8be9-20033a7626f2.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/b7bcb40d-0901-46bf-abab-6907680ef21b.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/99726419-cdd7-4cad-9aa8-0d59a5bbb41a.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/b598aad9-b53b-44f8-aa11-c200c8e94bda.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/c878c523-8529-4bfb-8165-d9adc2b4a9fb.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/fe8c0af0-df74-421c-bf1d-4377e1e2cca8.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/40e48e5f-5595-46ca-a8cb-19d82b31e5f6.jpg"
+    ],
+    "title": "[사이판 GOLF] 코랄 오션 골프 #54홀+#그로토 동굴투어, 레이트 체크아웃 5일",
+    "price": 2049000,
+    "price_k": 2049000,
+    "price_b": 200000,
+    "category": [
+        "자유여행",
+        "체험+"
+    ],
+    "transportation": [],
+    "meal": [],
+    "tourism": [],
+    "stay": [
+        "코랄오션리조트 : 코랄오션 골프앤 리조트는 골프장을 보유하고 있는 깔끔하고 이쁜 리조트입니다."
+    ],
+    "insurance": [
+        "해외 여행자보험(최대1억원\/KB손해보험)"
+    ],
+    "included_text": [
+        "[왕복항공권]",
+        "[TAX]",
+        "[유류할증료] 실제 발권일에 따라 변동될 수 있으며 추가 결제 요청 드릴 수 있습니다.",
+        "[일정표상의 숙박] 코랄 오션 리조트 3박 (2인 1실)",
+        "[조식] 리조트식",
+        "[석식] 리조트식",
+        "[그린피] 27홀*2회",
+        "[전동카트] 2인 1카트",
+        "[여행자 보험] KB손해보험",
+        "[공항\/숙소 픽업]"
+    ],
+    "excluded_text": [
+        "[왕복항공권]",
+        "[TAX]",
+        "[유류할증료] 실제 발권일에 따라 변동될 수 있으며 추가 결제 요청 드릴 수 있습니다.",
+        "[일정표상의 숙박] 코랄 오션 리조트 3박 (2인 1실)",
+        "[조식] 리조트식",
+        "[석식] 리조트식",
+        "[그린피] 27홀*2회",
+        "[전동카트] 2인 1카트",
+        "[여행자 보험] KB손해보험",
+        "[공항\/숙소 픽업]"
+    ],
+    "etcTour": [],
+    "description_images": [],
+    "featured": false
+}

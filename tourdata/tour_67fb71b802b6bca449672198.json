@@ -1,0 +1,330 @@
+{
+    "tourReviews": [],
+    "_id": "67fb71b802b6bca449672198",
+    "imgs": [
+        "https:\/\/tourdbzone.b-cdn.net\/product\/4631673e-04f8-40d3-9332-61eb51e7f1c3.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/eb8dd4d4-0203-4bc5-8ec9-c47f4a0f7b03.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/e3b2e532-cf89-4613-a480-75a92c0d205a.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/5d5974b1-d6d9-4238-8f48-6c128ec4f95f.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/20f9a542-a87d-4b5b-8a39-4bae952efc82.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/06640032-7592-4002-9754-4d8e9066c3ec.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/ba606d5d-8b3e-4183-8fce-c6935236c52b.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/232d2640-9363-40b1-b599-4ee89b7b015c.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/c83f2497-70d1-4844-9a69-c84233dbd3d5.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/fa240e26-9e69-46c3-bf1e-f6f35ef0ad44.jpg"
+    ],
+    "title": "★출발확정★[특급! 웨이호텔-오션뷰룸UP] 색다른일정♥ 몽창까페+루프탑바+오션뷰맛집 방콕&파타야 5일",
+    "price": 519000,
+    "price_k": 519000,
+    "price_b": 150000,
+    "category": [
+        "해외여행",
+        "동남아",
+        "방콕\/파타야"
+    ],
+    "transportation": [],
+    "meal": [
+        "무제한 삼겹살 : 낯선 곳에서 즐기는 한식의 맛",
+        "씨푸드 : 신선한 해산물",
+        "쓰리머메이드  (현지식) : 바다가 보이는 전망 좋은 선셋 식당"
+    ],
+    "tourism": [
+        "왓아룬(새벽사원)  조망 관광 : 낮에도 밤에도 아름다운 새벽사원",
+        "왓포사원 : 태국에서 가장 오래된 사원이자 방콕에서 가장 넓은 규모를 가진 사원",
+        "수상가옥 : 태국의 생활방식 중 하나",
+        "플로팅마켓 : 플로팅 마켓은 파타야의 수상시장으로 예부터 전해오는 태국의 재래식 수상시장을 그대로 재현해 놓은 관광지",
+        "황금절벽사원 : 푸미폰 국왕의 만수무강을 기원하며 조성한 황금 불상",
+        "산호섬 : 섬 내에는 6개의 크고 작은 해변이 있으며 해수욕은 물론 각종 해양 스포츠 등을 즐길 수 있습니다.",
+        "코끼리 빌리지 앤 몽창 카페 : 태국 현지인들에게 뜨거운 관심을 받고 있는 SNS 핫 플레이스 카페",
+        "루프탑 바 : 야경이 아름다운 파타야 여행의 필수 코스 중 하나입니다."
+    ],
+    "stay": [
+        "ZAYN 호텔 : 청결도면에서 우수 호텔로 선정되었으며 쾌적한 휴식을 원하는 여행자들에게 추천합니다.",
+        "웨이 호텔 파타야  : 2011년 그랜드 오픈한 6층개를 가진 특급 호텔입니다.( 웨이호텔 불가시 동급 그랜드팔라조 호텔로 변경됩니다)"
+    ],
+    "insurance": [
+        "여행자 보험(KB손해보험 \/ 최대 1억원)"
+    ],
+    "included_text": [
+        "[왕복항공권]",
+        "[TAX]",
+        "[유류할증료]발권 당일 유가와 환율에 따라 변동될 수 있습니다.",
+        "[일정표상의 숙박]",
+        "[일정표상의 식사]",
+        "[일정표상의 관광지 입장료]",
+        "[여행자 보험]",
+        "[전용차량]"
+    ],
+    "excluded_text": [
+        "[왕복항공권]",
+        "[TAX]",
+        "[유류할증료]발권 당일 유가와 환율에 따라 변동될 수 있습니다.",
+        "[일정표상의 숙박]",
+        "[일정표상의 식사]",
+        "[일정표상의 관광지 입장료]",
+        "[여행자 보험]",
+        "[전용차량]"
+    ],
+    "etcTour": [
+        {
+            "_id": "682e8c2ba34dcba21d386972",
+            "title": "아시아티크 자유관광+욧시암보트",
+            "description": "방콕의 핫플레이스 아시아티크에서의 자유시간과 차오프라야강을 유람하는 배탑승",
+            "info_list": [
+                {
+                    "_id": "682e8c2ba34dcba21d386973",
+                    "label": "요금",
+                    "value": "성인 : 80USD \/  아동 : 80USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8c2ba34dcba21d386974",
+                    "label": "소요시간",
+                    "value": "2시간"
+                },
+                {
+                    "_id": "682e8c2ba34dcba21d386975",
+                    "label": "대체일정",
+                    "value": "공항이동 OR 전용차량 대기"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/61cf0f59-125c-408d-b5a2-05760081e649.jpg"
+        },
+        {
+            "_id": "682e8c2ba34dcba21d386976",
+            "title": "아시아티크 자유관광+발마사지 1시간",
+            "description": "방콕의 핫플레이스 아시아티크에서의 자유시간 피로를 풀어줄 발마사지",
+            "info_list": [
+                {
+                    "_id": "682e8c2ba34dcba21d386977",
+                    "label": "요금",
+                    "value": "성인 : 60USD \/  아동 : 60USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8c2ba34dcba21d386978",
+                    "label": "소요시간",
+                    "value": "2시간"
+                },
+                {
+                    "_id": "682e8c2ba34dcba21d386979",
+                    "label": "대체일정",
+                    "value": "공항이동 OR 전용차량 대기"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/2c30c289-be43-4c62-9593-52ad4751624a.jpg"
+        },
+        {
+            "_id": "682e8c2ba34dcba21d38697a",
+            "title": "아시아티크 자유관광+디너크루즈",
+            "description": "짜오프라야강변에 위치한 방콕 최대의 현대식 야시장 관광과 크루즈탑승해서 먹는 선상 호텔뷔페!",
+            "info_list": [
+                {
+                    "_id": "682e8c2ba34dcba21d38697b",
+                    "label": "요금",
+                    "value": "성인 : 100USD \/  아동 : 100USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8c2ba34dcba21d38697c",
+                    "label": "소요시간",
+                    "value": "2시간"
+                },
+                {
+                    "_id": "682e8c2ba34dcba21d38697d",
+                    "label": "대체일정",
+                    "value": "공항이동 OR 전용차량 대기"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/b4bbe507-c784-4932-bcd0-68320d634eb8.jpg"
+        },
+        {
+            "_id": "682e8c2ba34dcba21d38697e",
+            "title": "아시아티크 자유관광+크루즈+툭툭이체험",
+            "description": "짜오프라야강변에 위치한 방콕 최대의 현대식 야시장 관광과  선상에서 즐기면서 무한제공되는 맥주와 음료! 태국의 대중교통수단 툭툭이체험까지",
+            "info_list": [
+                {
+                    "_id": "682e8c2ba34dcba21d38697f",
+                    "label": "요금",
+                    "value": "성인 : 100USD \/  아동 : 100USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8c2ba34dcba21d386980",
+                    "label": "소요시간",
+                    "value": "2시간"
+                },
+                {
+                    "_id": "682e8c2ba34dcba21d386981",
+                    "label": "대체일정",
+                    "value": "일반식"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/f8a1aa45-a8bc-4c4f-877e-3d8b9aba2e19.jpg"
+        },
+        {
+            "_id": "682e8c2ba34dcba21d386982",
+            "title": "아로마테라피 SPA",
+            "description": "세계 최고의 스파천국, 현대인의 스트레스 해소법",
+            "info_list": [
+                {
+                    "_id": "682e8c2ba34dcba21d386983",
+                    "label": "요금",
+                    "value": "성인 : 200USD \/  아동 : 200USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8c2ba34dcba21d386984",
+                    "label": "소요시간",
+                    "value": "2시간30분"
+                },
+                {
+                    "_id": "682e8c2ba34dcba21d386985",
+                    "label": "대체일정",
+                    "value": "개별 자유시간 OR 전용차량 대기"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/9f0f8dff-648f-42c0-8570-f82e66242415.jpg"
+        },
+        {
+            "_id": "682e8c2ba34dcba21d386986",
+            "title": "전신마사지 2시간",
+            "description": "여행의 피로를 풀어주는 마사지",
+            "info_list": [
+                {
+                    "_id": "682e8c2ba34dcba21d386987",
+                    "label": "요금",
+                    "value": "성인 : 40USD \/  아동 : 40USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8c2ba34dcba21d386988",
+                    "label": "소요시간",
+                    "value": "2시간"
+                },
+                {
+                    "_id": "682e8c2ba34dcba21d386989",
+                    "label": "대체일정",
+                    "value": "자유행동시간이며 가이드가 동행하지않습니다.(차량대기)"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/f0d6079a-3897-43a5-ab56-9268536bd5ce.jpg"
+        },
+        {
+            "_id": "682e8c2ba34dcba21d38698a",
+            "title": "알카자쇼",
+            "description": "파타야를 대표하는 화려한 트렌스젠더 쇼 \/ VIP좌석이용시 1인 $20 추가",
+            "info_list": [
+                {
+                    "_id": "682e8c2ba34dcba21d38698b",
+                    "label": "요금",
+                    "value": "성인 : 30USD \/  아동 : 30USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8c2ba34dcba21d38698c",
+                    "label": "소요시간",
+                    "value": "1시간"
+                },
+                {
+                    "_id": "682e8c2ba34dcba21d38698d",
+                    "label": "대체일정",
+                    "value": "개별 자유시간 OR 전용차량 대기"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/eb326122-da42-45b7-a2ef-7fa5d606e3b2.jpg"
+        },
+        {
+            "_id": "682e8c2ba34dcba21d38698e",
+            "title": "요트투어",
+            "description": "파타야 바다 위에서 즐기는 자유시간,색다른 경험 줄낚시, 스노쿨링 체험등 을 할수있는 럭셔리 요트투어",
+            "info_list": [
+                {
+                    "_id": "682e8c2ba34dcba21d38698f",
+                    "label": "요금",
+                    "value": "성인 : 200USD \/  아동 : 200USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8c2ba34dcba21d386990",
+                    "label": "소요시간",
+                    "value": "반나절"
+                },
+                {
+                    "_id": "682e8c2ba34dcba21d386991",
+                    "label": "대체일정",
+                    "value": "개별 자유시간 OR 전용차량 대기"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/1a40c054-79ef-401d-bdcb-c9ae8859dc79.jpg"
+        },
+        {
+            "_id": "682e8c2ba34dcba21d386992",
+            "title": "파타야 야간 시티투어",
+            "description": "워킹스트리트+썽태우+맥주 또는 음료 1인 1병",
+            "info_list": [
+                {
+                    "_id": "682e8c2ba34dcba21d386993",
+                    "label": "요금",
+                    "value": "성인 : 60USD \/  아동 : 60USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8c2ba34dcba21d386994",
+                    "label": "소요시간",
+                    "value": "약 1시간"
+                },
+                {
+                    "_id": "682e8c2ba34dcba21d386995",
+                    "label": "대체일정",
+                    "value": "개별 자유시간 OR 전용차량 대기"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/d75bf298-a191-4318-9ea1-eb2a7424c9c3.jpg"
+        },
+        {
+            "_id": "682e8c2ba34dcba21d386996",
+            "title": "파타야 선셋요트크루즈",
+            "description": "그림같은 태국의 붉은석양아래 요트체험 스노쿨링+바다낚시+음료&맥주&과일 제공",
+            "info_list": [
+                {
+                    "_id": "682e8c2ba34dcba21d386997",
+                    "label": "요금",
+                    "value": "성인 : 200USD \/  아동 : 200USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8c2ba34dcba21d386998",
+                    "label": "소요시간",
+                    "value": "4시간"
+                },
+                {
+                    "_id": "682e8c2ba34dcba21d386999",
+                    "label": "대체일정",
+                    "value": "개인별 자유시간"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/b40f8dbc-1d5e-428f-bbd8-f9fa6f1e0ed8.jpg"
+        },
+        {
+            "_id": "682e8c2ba34dcba21d38699a",
+            "title": "해양스포츠",
+            "description": "바나나보트\/제트스키\/패러세일링\/씨워킹",
+            "info_list": [
+                {
+                    "_id": "682e8c2ba34dcba21d38699b",
+                    "label": "요금",
+                    "value": "성인 : 30USD \/  아동 : 30USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8c2ba34dcba21d38699c",
+                    "label": "소요시간",
+                    "value": "약 10분"
+                },
+                {
+                    "_id": "682e8c2ba34dcba21d38699d",
+                    "label": "대체일정",
+                    "value": "산호섬 자유시간"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/2a8f1fa9-1625-4782-ba8b-32c0c24a8e2a.jpg"
+        }
+    ],
+    "description_images": [
+        "https:\/\/tourdbzone.b-cdn.net\/description\/cca5cd9c-ad02-45ca-b456-c4b49c7a99a1.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/94645b86-474c-497f-9ece-310322b87458.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/d03c970c-0b63-40fc-ac60-393a186acd34.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/8bd71db8-eb75-482e-ab58-396d08493f22.jpg"
+    ],
+    "featured": false
+}

@@ -1,0 +1,110 @@
+{
+    "tourReviews": [],
+    "_id": "67fb71b802b6bca44967214c",
+    "imgs": [
+        "https:\/\/tourdbzone.b-cdn.net\/product\/ffed241a-83d0-4a02-a855-e39c4b2fd3f4.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/46758477-149f-4ed5-9ef4-30db7189c4dd.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/7ec4b426-72c8-46e5-935d-1c6e48b600ec.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/85ff43a1-e1e3-4024-b483-47d12922819e.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/1142d9b6-6000-4652-ae81-a55121135bbb.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/6af34502-6d13-42d6-800a-91452c21ff14.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/eb401535-f940-4767-bcbd-6f68a7f4b7ee.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/a1ce7743-a60b-41cf-9a21-fb29b3fe7918.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/68763cfb-7639-4f2d-90db-d744d265fb61.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/5f42b28a-dc14-46d5-85cd-44cf0e8b38f9.jpg"
+    ],
+    "title": "[인생 한 페이지 호주] 시드니+골드코스트 6일 #커럼빈동물원 #Q1전망대 #서퍼스파라다이스 #블루마운틴",
+    "price": 1790000,
+    "price_k": 1690000,
+    "price_b": 400000,
+    "category": [
+        "해외여행",
+        "호주\/뉴질랜드",
+        "시드니\/골드코스트\/멜버른"
+    ],
+    "transportation": [
+        "대한항공 : 위탁수하물 23KG 포함 \/ 기내수하물 10KG 포함 \/ 기내식 편도당 2회 제공(*국제선 기준)"
+    ],
+    "meal": [
+        "스테이크 : 스테이크",
+        "시드니 디너 크루즈 : 세계 3대 미항 시드니에서 아름다운 선셋과 함께 크루즈에서 즐기는 저녁식사",
+        "피쉬앤칩스 : 피쉬앤칩스",
+        "한식 : 한식"
+    ],
+    "tourism": [
+        "미세스 멕콰리 포인트 : 하버 브릿지가 만들어낸 절경 미세스 멕콰리 포인트",
+        "서퍼스 파라다이스 :  골드코스트의 주변 명소 관람",
+        "스카이포인트 : 골드코스트 전경이 감상 가능한 스카이포인트 Q1전망대",
+        "스핏브릿지 : 서퍼스 파라다이스와 골드코스트를 눈에 담기 충분한 곳",
+        "블루마운틴 시닉월드 : 블루마운틴 시닉 레일웨이를 즐길 수 있는 투어",
+        "마리나 미라지 : 호화 요트 선착장 마리나 미라지",
+        "오페라하우스 : 세계인의 사랑을 받는 호주의 상징 오페라 하우스",
+        "블루마운틴 : 호주의 그랜드캐년이라고 불리우는 블루마운틴 국립공원",
+        "본다이 비치 : 주변 경관이 아름다운 본다이 비치",
+        "갭팍 : 절벽틈새로 보이는 바다경치가 돋보이는 갭팍",
+        "더들리페이지 : 본다이비치가 한눈에 들어오는 더들리페이지",
+        "로얄 보타닉 가든 : 주립 미술관 인근에 있는 대형 공원",
+        "커럼빈 와일드라이프 생츄어리 : 호주의 야생동물들을 만날 수 있는 골드코스트 대표 관광지",
+        "사우스뱅크 : 브리즈번 강을 따라 걸으며 여유로움을 느낄 수 있는 도심 속 휴식공간",
+        "호주 국립 해양박물관 : 호주 해양 국가의 역사가 고스란히 담겨 있는 해양박물관 관람",
+        "빅토리아 브릿지 : 브리즈번 시티의 멋진 파노라마를 담을 수 있는 촬영 포인트",
+        "생츄리코브 마을 : 골드코스트의 백만장자 마을",
+        "케스케이드 공원 : 골드코스트의 시민 공원",
+        "로라마을 (루라빌리지) : 아기자기한 정원의 마을 '루라빌리지'(Leura Vilage) 산책"
+    ],
+    "stay": [
+        "Crowne Plaza Surfers Paradise : 골드코스트의 4성급 호텔",
+        "Novotel Sydney Brighton Beach : 공항과 시내 접근성이 좋은 4성급 시드니 호텔"
+    ],
+    "insurance": [
+        "해외 여행자보험(최대1억원\/KB손해보험)"
+    ],
+    "included_text": [
+        "[왕복항공권]",
+        "[유류할증료]변동가(발권시 기준)",
+        "[TAX]",
+        "[일정표상의 숙박] 또는 동급",
+        "[일정표상의 식사]",
+        "[일정표상의 관광지 입장료]",
+        "[여행자 보험]"
+    ],
+    "excluded_text": [
+        "[왕복항공권]",
+        "[유류할증료]변동가(발권시 기준)",
+        "[TAX]",
+        "[일정표상의 숙박] 또는 동급",
+        "[일정표상의 식사]",
+        "[일정표상의 관광지 입장료]",
+        "[여행자 보험]"
+    ],
+    "etcTour": [
+        {
+            "_id": "682e8c0fa34dcba21d386058",
+            "title": "골드코스트 헬기투어",
+            "description": "황금빛 해변과 도시 전체의 장관을 보는 투어",
+            "info_list": [
+                {
+                    "_id": "682e8c0fa34dcba21d386059",
+                    "label": "요금",
+                    "value": "성인 : 95호주달러 \/  아동 : 95호주달러 \/  유아 : 0호주달러"
+                },
+                {
+                    "_id": "682e8c0fa34dcba21d38605a",
+                    "label": "소요시간",
+                    "value": "약 5분"
+                },
+                {
+                    "_id": "682e8c0fa34dcba21d38605b",
+                    "label": "대체일정",
+                    "value": "근처 자유일정\/ 샴페인요트 크루즈(AUD70\/인)"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/983cb002-60ad-4a1f-9e3c-01f3c3082b14.jpg"
+        }
+    ],
+    "description_images": [
+        "https:\/\/tourdbzone.b-cdn.net\/description\/337d2c48-f3c4-4f4f-b215-7189f3165841.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/f6fdc5b0-50a0-4099-a57c-d755cb139bc9.jpg"
+    ],
+    "featured": false
+}

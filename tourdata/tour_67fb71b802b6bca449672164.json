@@ -1,0 +1,333 @@
+{
+    "tourReviews": [],
+    "_id": "67fb71b802b6bca449672164",
+    "imgs": [
+        "https:\/\/tourdbzone.b-cdn.net\/product\/ce581547-568b-48f5-8200-712d9635170f.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/347ccd8e-9e43-4962-87de-ce5ec6705e12.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/6425e340-776a-4be5-bd11-5596b8db9995.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/7003d3f8-7344-4055-a071-562b35dcb553.jpg"
+    ],
+    "title": "[현지투어]항공권 소지자 ✈️ 뉴욕\/워싱턴\/나이아가라\/토론토\/퀘백\/보스턴 7박8일 #폴스뷰별도문의",
+    "price": 2150000,
+    "price_k": 2150000,
+    "price_b": 0,
+    "category": [
+        "해외여행",
+        "미주\/캐나다\/중남미",
+        "미동부"
+    ],
+    "transportation": [],
+    "meal": [
+        "6대 특식으로 더욱 알차게! : 쉑쉑버거, 폭립세트, 그랜드히바치 일식철판요리뷔페, 골든코렐뷔페, 불고기전골, 프랑스식 뷔페 6대 특식 포함"
+    ],
+    "tourism": [
+        "뉴욕 자유의 여신상 : 미국 독립을 기념하는 뉴욕의 대표 관광지",
+        "뉴욕 타임즈 스퀘어 : 뉴욕을 대표하는 관광지 중 하나",
+        "워싱턴 국회의사당 : 워싱턴 DC로 수도가 옮겨진 이래 미국의 상징적인 공간",
+        "나이아가라 폭포 : 세계 3대폭포 중의 하나로 미국과 캐나다에 걸쳐 있다",
+        "나이아가라 시티 크루즈 : 나이아가라 폭포 투어 중 대표 관광인 나이아가라 크루즈",
+        "우드버리아울렛 : 미국 동부지역의 가장 큰 아울렛으로 인기 있는 쇼핑몰"
+    ],
+    "stay": [],
+    "insurance": [
+        "해외 여행자보험(최대1억원\/KB손해보험)"
+    ],
+    "included_text": [
+        "[일정표상의 숙박] 출발 2~3일 전 확정됩니다.",
+        "[일정표상의 식사] 불포함 3회 (일정표 참조)",
+        "[일정표상의 관광지 입장료]",
+        "[여행자 보험] 1억원 \/ *여행기간동안만 적용\/연령별 차등적용, *11개월 이하, 81세 이상: 보험가입 제외, *1세~14세,70세~80세]질병사망 보험금 지급불가, ※여행지에서 상해 또는 사고를 당했을 경우, 보험처리를 위해 증빙서류(병원진단서 또는 폴리스레포트(경찰경위서)를 현지에서 준비해오셔야 하는점 숙지하여주시기 바랍니다.",
+        "[전용차량] 인원별 차량 [밴\/ 중형버스\/대형버스]-&gt; 예약안내 사항 내 차량안내 참조"
+    ],
+    "excluded_text": [
+        "[일정표상의 숙박] 출발 2~3일 전 확정됩니다.",
+        "[일정표상의 식사] 불포함 3회 (일정표 참조)",
+        "[일정표상의 관광지 입장료]",
+        "[여행자 보험] 1억원 \/ *여행기간동안만 적용\/연령별 차등적용, *11개월 이하, 81세 이상: 보험가입 제외, *1세~14세,70세~80세]질병사망 보험금 지급불가, ※여행지에서 상해 또는 사고를 당했을 경우, 보험처리를 위해 증빙서류(병원진단서 또는 폴리스레포트(경찰경위서)를 현지에서 준비해오셔야 하는점 숙지하여주시기 바랍니다.",
+        "[전용차량] 인원별 차량 [밴\/ 중형버스\/대형버스]-&gt; 예약안내 사항 내 차량안내 참조"
+    ],
+    "etcTour": [
+        {
+            "_id": "682e8c04a34dcba21d385d1e",
+            "title": "나이아가라 매직쇼",
+            "description": "나이아가라 매직쇼",
+            "info_list": [
+                {
+                    "_id": "682e8c04a34dcba21d385d1f",
+                    "label": "요금",
+                    "value": "성인 : 100USD \/  아동 : 100USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8c04a34dcba21d385d20",
+                    "label": "소요시간",
+                    "value": "약 2시간"
+                },
+                {
+                    "_id": "682e8c04a34dcba21d385d21",
+                    "label": "대체일정",
+                    "value": "나이아가라 호텔 체크인 후 자유관광 입니다. (가이드 미동행)"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/02752267-e634-49cc-8ad3-a24e1c271391.jpg"
+        },
+        {
+            "_id": "682e8c04a34dcba21d385d22",
+            "title": "나이아가라 바람의동굴",
+            "description": "나이아가라 바람의동굴",
+            "info_list": [
+                {
+                    "_id": "682e8c04a34dcba21d385d23",
+                    "label": "요금",
+                    "value": "성인 : 40USD \/  아동 : 40USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8c04a34dcba21d385d24",
+                    "label": "소요시간",
+                    "value": "약 40분"
+                },
+                {
+                    "_id": "682e8c04a34dcba21d385d25",
+                    "label": "대체일정",
+                    "value": "염소섬 폭포 주변관광 (가이드 미동행)"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/42725be6-ef83-424b-8716-8bbba83ed929.jpg"
+        },
+        {
+            "_id": "682e8c04a34dcba21d385d26",
+            "title": "나이아가라 제트보트(미국)",
+            "description": "나이아가라 제트보트",
+            "info_list": [
+                {
+                    "_id": "682e8c04a34dcba21d385d27",
+                    "label": "요금",
+                    "value": "성인 : 130USD \/  아동 : 130USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8c04a34dcba21d385d28",
+                    "label": "소요시간",
+                    "value": "약 1시간 20분"
+                },
+                {
+                    "_id": "682e8c04a34dcba21d385d29",
+                    "label": "대체일정",
+                    "value": "나이아가라 강변 산책 및 자유시간"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/005ee5f0-e3b5-49d9-93cb-655b79c9e406.jpg"
+        },
+        {
+            "_id": "682e8c04a34dcba21d385d2a",
+            "title": "나이아가라 헬기투어",
+            "description": "나이아가라 헬기투어",
+            "info_list": [
+                {
+                    "_id": "682e8c04a34dcba21d385d2b",
+                    "label": "요금",
+                    "value": "성인 : 160USD \/  아동 : 160USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8c04a34dcba21d385d2c",
+                    "label": "소요시간",
+                    "value": "약 1시간"
+                },
+                {
+                    "_id": "682e8c04a34dcba21d385d2d",
+                    "label": "대체일정",
+                    "value": "기념품점 및 라운지 자유 시간"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/ab5447de-9190-428f-941a-3365cab4c2fe.jpg"
+        },
+        {
+            "_id": "682e8c04a34dcba21d385d2e",
+            "title": "CN타워전망대",
+            "description": "CN타워전망대",
+            "info_list": [
+                {
+                    "_id": "682e8c04a34dcba21d385d2f",
+                    "label": "요금",
+                    "value": "성인 : 65USD \/  아동 : 65USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8c04a34dcba21d385d30",
+                    "label": "소요시간",
+                    "value": "약 1시간"
+                },
+                {
+                    "_id": "682e8c04a34dcba21d385d31",
+                    "label": "대체일정",
+                    "value": "카페테리아에서 휴식 및 자유관광입니다.(가이드미동행)"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/305c4531-f329-49cf-90fd-fc0ad40b757a.jpg"
+        },
+        {
+            "_id": "682e8c04a34dcba21d385d32",
+            "title": "몬트리올 랍스타특식 업그레이드",
+            "description": "몬트리올 랍스타특식",
+            "info_list": [
+                {
+                    "_id": "682e8c04a34dcba21d385d33",
+                    "label": "요금",
+                    "value": "성인 : 80USD \/  아동 : 80USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8c04a34dcba21d385d34",
+                    "label": "소요시간",
+                    "value": "약 1시간"
+                },
+                {
+                    "_id": "682e8c04a34dcba21d385d35",
+                    "label": "대체일정",
+                    "value": "중식불포함으로 자유식 진행됩니다."
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/52fc7fe8-c6e6-4ee2-b53f-2f01f407530a.jpg"
+        },
+        {
+            "_id": "682e8c04a34dcba21d385d36",
+            "title": "천섬유람선",
+            "description": "천섬 유람선",
+            "info_list": [
+                {
+                    "_id": "682e8c04a34dcba21d385d37",
+                    "label": "요금",
+                    "value": "성인 : 45USD \/  아동 : 45USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8c04a34dcba21d385d38",
+                    "label": "소요시간",
+                    "value": "약 1시간"
+                },
+                {
+                    "_id": "682e8c04a34dcba21d385d39",
+                    "label": "대체일정",
+                    "value": "유람선 선착장 주변과 강주변을 산책합니다.(가이드미동행)"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/d1be3373-4891-4293-b64b-d7ec894a4182.jpg"
+        },
+        {
+            "_id": "682e8c04a34dcba21d385d3a",
+            "title": "몽모렌시 폭포",
+            "description": "몽모렌시 폭포",
+            "info_list": [
+                {
+                    "_id": "682e8c04a34dcba21d385d3b",
+                    "label": "요금",
+                    "value": "성인 : 45USD \/  아동 : 45USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8c04a34dcba21d385d3c",
+                    "label": "소요시간",
+                    "value": "약 1시간"
+                },
+                {
+                    "_id": "682e8c04a34dcba21d385d3d",
+                    "label": "대체일정",
+                    "value": "미참여시 폭포 도착 전, 쇼핑몰에서 자유시간입니다.(가이드미동행)"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/04718df0-f32a-4152-a9eb-3cc602e00d36.jpg"
+        },
+        {
+            "_id": "682e8c04a34dcba21d385d3e",
+            "title": "뉴욕 야경",
+            "description": "황홀한 뉴욕 야경 감상",
+            "info_list": [
+                {
+                    "_id": "682e8c04a34dcba21d385d3f",
+                    "label": "요금",
+                    "value": "성인 : 60USD \/  아동 : 60USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8c04a34dcba21d385d40",
+                    "label": "소요시간",
+                    "value": "약 1시간 30분"
+                },
+                {
+                    "_id": "682e8c04a34dcba21d385d41",
+                    "label": "대체일정",
+                    "value": "호텔로 이동하여 휴식"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/73e45857-ac29-472d-b338-c5c01fdfe50b.jpg"
+        },
+        {
+            "_id": "682e8c04a34dcba21d385d42",
+            "title": "나이아가라 씨닉터널",
+            "description": "나이아가라 씨닉터널",
+            "info_list": [
+                {
+                    "_id": "682e8c04a34dcba21d385d43",
+                    "label": "요금",
+                    "value": "성인 : 40USD \/  아동 : 40USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8c04a34dcba21d385d44",
+                    "label": "소요시간",
+                    "value": "약 60분"
+                },
+                {
+                    "_id": "682e8c04a34dcba21d385d45",
+                    "label": "대체일정",
+                    "value": "테이블락에서 폭포 관람 (가이드미동행)"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/accb336a-5605-4abf-a08d-c4bc5ab9df45.jpg"
+        },
+        {
+            "_id": "682e8c04a34dcba21d385d46",
+            "title": "뉴욕 브로드웨이 뮤지컬",
+            "description": "뉴욕 브로드웨이 뮤지컬  (관람 후 호텔로 개별이동 (한인택시 또는 우버이용))",
+            "info_list": [
+                {
+                    "_id": "682e8c04a34dcba21d385d47",
+                    "label": "요금",
+                    "value": "성인 : 180USD \/  아동 : 180USD \/  유아 : 180USD"
+                },
+                {
+                    "_id": "682e8c04a34dcba21d385d48",
+                    "label": "소요시간",
+                    "value": "약 2시간"
+                },
+                {
+                    "_id": "682e8c04a34dcba21d385d49",
+                    "label": "대체일정",
+                    "value": "호텔에서 휴식"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/f170eace-1ab8-4b2a-8834-ed4e57f46bc4.jpg"
+        },
+        {
+            "_id": "682e8c04a34dcba21d385d4a",
+            "title": "나이아가라 스카이론타워 전망대+야경투어+스테이크 중식 특식",
+            "description": "스카이론타워 전망대+야경투어+스테이크 중식 특식",
+            "info_list": [
+                {
+                    "_id": "682e8c04a34dcba21d385d4b",
+                    "label": "요금",
+                    "value": "성인 : 120USD \/  아동 : 120USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8c04a34dcba21d385d4c",
+                    "label": "소요시간",
+                    "value": "약 1시간"
+                },
+                {
+                    "_id": "682e8c04a34dcba21d385d4d",
+                    "label": "대체일정",
+                    "value": "호텔 휴식 및 자유식"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/65944317-8b5f-4bcd-a44d-79c69180cc88.jpg"
+        }
+    ],
+    "description_images": [
+        "https:\/\/tourdbzone.b-cdn.net\/description\/473fdb8e-6600-4ddc-a9d0-bf045e984478.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/991d7298-8552-4fbf-8a7d-b14c598d6ccf.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/80d4c523-b8d5-4773-90f1-b1a29b5a9d9b.jpg"
+    ],
+    "featured": false
+}

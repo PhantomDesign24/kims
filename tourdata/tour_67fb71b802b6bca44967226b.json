@@ -1,0 +1,111 @@
+{
+    "tourReviews": [],
+    "_id": "67fb71b802b6bca44967226b",
+    "imgs": [
+        "https:\/\/tourdbzone.b-cdn.net\/product\/149e2909-4741-4f9a-83be-bb06291115c4.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/d532c557-2cc9-4272-8223-dfcd1bc9c306.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/96fddcd4-2069-4661-938c-fcd3b9d1247c.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/23c6c0a2-704f-4794-99a2-a050090bfe1b.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/73f1ec5d-c647-42d6-b018-deab60ed400f.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/fbd0efe2-fa76-459c-af16-151fb111b669.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/5aee91dd-2ac7-4763-9d87-579168c1a22c.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/525b6130-136c-4fdf-a934-7c5fd8d6cdfb.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/9bdb608c-3e00-41da-b799-5a8fe2bfede4.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/7fe1d79b-9324-48da-bb89-17c0e18d72df.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/3814d4a2-080a-49f8-9d67-3b02565d114a.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/9bd4fda5-5cf9-4c22-bbbd-5e25ffc145cd.jpg"
+    ],
+    "title": "[2박3일][대한항공 연합]🗻제주오름 그리고 올레🚩 한라수목원+송악산올레길,제주 2박3일",
+    "price": 419000,
+    "price_k": 419000,
+    "price_b": 0,
+    "category": [
+        "국내여행",
+        "제주 패키지여행",
+        "2박 3일 패키지"
+    ],
+    "transportation": [
+        "김포-제주 대한항공 왕복 : 항공 시간은 예정 시간으로, ±1~2시간 정도 변경될 수 있습니다.",
+        "이용공항\/인적사항 전달 필수 : 항공예약을 위한 신분증상의 성함,생년월일,성별을 정확히 전달해주세요.",
+        "2주전 그룹석 마감 : 출발일 2주전 단체 항공권 마감으로, 마감 후 예약시 항공료 차액이 발행할 수 있습니다."
+    ],
+    "meal": [
+        "토종돼지불고기+좁쌀막걸리 : 불고기와 막걸리의 안성맞춤 조합",
+        "보말미역국정식 : 보말미역국정식"
+    ],
+    "tourism": [
+        "카멜리아 힐 : 제주의 아름다운 꽃밭에서 인생샷 건지기!",
+        "한라수목원 : 제주의 자생수종과 아열대 식물이 전시되어 있는 수목원",
+        "송악산 둘레길 : 서남부의 절경을 선사하는 산방산의 이웃산",
+        "성읍 민속마을 : 타임머신을 타고 옛날로 돌아간 듯 옛 제주를 그대로 느낄 수 있는 곳",
+        "광치기해변 : 용암 지질과 녹색 이끼가 연출하는 장관으로 사진작가들에게 사랑받는 명소"
+    ],
+    "stay": [
+        "관광호텔(퍼시픽,펄리호텔,해마호텔  등 동급) : 최종 확정호텔은 출발 2-3일전 별도로 안내드립니다."
+    ],
+    "insurance": [
+        "여행자보험이 적용되지 않는 상품입니다."
+    ],
+    "included_text": [
+        "[왕복항공권]김포-제주 왕복 항공권",
+        "[유류할증료]",
+        "[일정표상의 식사]조식2회,중식2회",
+        "[일정표상의 숙박]숙박 2박(관광호텔 또는 동급 호텔 배정)"
+    ],
+    "excluded_text": [
+        "[왕복항공권]김포-제주 왕복 항공권",
+        "[유류할증료]",
+        "[일정표상의 식사]조식2회,중식2회",
+        "[일정표상의 숙박]숙박 2박(관광호텔 또는 동급 호텔 배정)"
+    ],
+    "etcTour": [
+        {
+            "_id": "682e8c35a34dcba21d386fe8",
+            "title": "더마파크 OR 아트서커스",
+            "description": "더마파크 OR 아트서커스 中 택 1",
+            "info_list": [
+                {
+                    "_id": "682e8c35a34dcba21d386fe9",
+                    "label": "요금",
+                    "value": "성인 : 25,000KRW \/  아동 : 25,000KRW \/  유아 : 0KRW"
+                },
+                {
+                    "_id": "682e8c35a34dcba21d386fea",
+                    "label": "소요시간",
+                    "value": ""
+                },
+                {
+                    "_id": "682e8c35a34dcba21d386feb",
+                    "label": "대체일정",
+                    "value": ""
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/384dbf99-74d3-45a0-9122-c84530532843.jpg"
+        },
+        {
+            "_id": "682e8c35a34dcba21d386fec",
+            "title": "스카이워터쇼",
+            "description": "화려한 공중 퍼포먼스 그리고 코믹하고 멋진 다이빙 쇼를 동시에 선보이고 있으며 관객과 함께 호흡하며 즐길 수 있는 공연",
+            "info_list": [
+                {
+                    "_id": "682e8c35a34dcba21d386fed",
+                    "label": "요금",
+                    "value": "성인 : 27,000KRW \/  아동 : 27,000KRW \/  유아 : 0KRW"
+                },
+                {
+                    "_id": "682e8c35a34dcba21d386fee",
+                    "label": "소요시간",
+                    "value": ""
+                },
+                {
+                    "_id": "682e8c35a34dcba21d386fef",
+                    "label": "대체일정",
+                    "value": "없음"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/c1100918-50af-4b5a-8e2a-25f5f3127f37.jpg"
+        }
+    ],
+    "description_images": [],
+    "featured": false
+}

@@ -1,0 +1,415 @@
+/*
+ * 파일명: responsive-fix.css
+ * 위치: /var/www/html/travel/assets/css/responsive-fix.css
+ * 기능: 여행 웹사이트의 반응형 레이아웃을 개선하기 위한 추가 스타일
+ * 작성일: 2025-05-20
+ */
+
+/* ===================================
+ * 공통 반응형 개선 스타일
+ * ===================================
+ */
+
+/* 전체 여백 조정 */
+@media (max-width: 767.98px) {
+  .container {
+    padding-left: 12px;
+    padding-right: 12px;
+  }
+  
+  .row {
+    margin-left: -8px;
+    margin-right: -8px;
+  }
+  
+  .col, .col-1, .col-2, .col-3, .col-4, .col-5, .col-6, 
+  .col-7, .col-8, .col-9, .col-10, .col-11, .col-12,
+  .col-sm, .col-sm-1, .col-sm-2, .col-sm-3, .col-sm-4, .col-sm-5, .col-sm-6, 
+  .col-sm-7, .col-sm-8, .col-sm-9, .col-sm-10, .col-sm-11, .col-sm-12 {
+    padding-left: 8px;
+    padding-right: 8px;
+  }
+  
+  .mb-4 {
+    margin-bottom: 1rem !important;
+  }
+  
+  .my-5 {
+    margin-top: 2rem !important;
+    margin-bottom: 2rem !important;
+  }
+  
+  .py-4 {
+    padding-top: 1.5rem !important;
+    padding-bottom: 1.5rem !important;
+  }
+}
+
+/* ===================================
+ * 헤더 및 내비게이션 개선
+ * ===================================
+ */
+
+/* 헤더 모바일 최적화 */
+@media (max-width: 991.98px) {
+  header .container {
+    padding-top: 0.5rem;
+    padding-bottom: 0.5rem;
+  }
+  
+  .site-logo .fs-4 {
+    font-size: 1.25rem !important;
+  }
+  
+  .navbar-toggler {
+    padding: 0.25rem 0.5rem;
+    border: none;
+    font-size: 1.25rem;
+  }
+  
+  .navbar-toggler:focus {
+    box-shadow: none;
+  }
+  
+  .navbar-toggler .bi-list {
+    font-size: 1.5rem;
+  }
+  
+  .dropdown-toggle::after {
+    display: none;
+  }
+  
+  .btn-sm {
+    padding: 0.25rem 0.6rem;
+    font-size: 0.875rem;
+  }
+  
+  /* 모바일 내비게이션 메뉴 */
+  #navbarMain {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    z-index: 1030;
+    background-color: white;
+    border-bottom: 1px solid rgba(0,0,0,0.1);
+    box-shadow: 0 5px 10px rgba(0,0,0,0.1);
+    padding: 0.5rem 1rem 1rem;
+  }
+  
+  .navbar-nav .nav-link {
+    padding: 0.6rem 0;
+    border-bottom: 1px solid rgba(0,0,0,0.05);
+  }
+  
+  .nav-item.position-static {
+    position: relative !important;
+  }
+  
+  .mega-menu {
+    position: static !important;
+    box-shadow: none !important;
+    border-top: none !important;
+    padding: 0 0 0.5rem 1rem !important;
+  }
+  
+  .mega-menu-content {
+    padding: 0.5rem 0 !important;
+  }
+  
+  .mega-menu .row > [class^="col-"] {
+    margin-bottom: 1rem;
+  }
+  
+  .menu-title {
+    font-size: 1rem;
+    margin-bottom: 0.5rem;
+    border-bottom-width: 1px;
+  }
+  
+  .mega-menu .list-unstyled li {
+    padding: 0.15rem 0;
+  }
+}
+
+/* ===================================
+ * 메인 배너 개선
+ * ===================================
+ */
+
+@media (max-width: 767.98px) {
+  .main-banner .carousel-item {
+    height: 320px;
+  }
+  
+  .main-banner .carousel-caption {
+    padding: 0.75rem;
+    bottom: 20px;
+    max-width: 90%;
+  }
+  
+  .main-banner .carousel-caption h2 {
+    font-size: 1.4rem;
+    margin-bottom: 0.3rem;
+  }
+  
+  .main-banner .carousel-caption p {
+    font-size: 0.9rem;
+    margin-bottom: 0.5rem;
+  }
+  
+  .main-banner .carousel-control-prev,
+  .main-banner .carousel-control-next {
+    width: 30px;
+    height: 30px;
+    margin: 0 0.5rem;
+  }
+}
+
+/* ===================================
+ * 컨텐츠 섹션 개선
+ * ===================================
+ */
+
+/* 섹션 타이틀 모바일 최적화 */
+@media (max-width: 767.98px) {
+  .section-title {
+    font-size: 1.35rem;
+    margin-bottom: 1rem;
+  }
+  
+  .section-title::after {
+    width: 40px;
+    height: 2px;
+  }
+}
+
+/* 여행 상품 카드 모바일 최적화 */
+@media (max-width: 767.98px) {
+  .featured-tours .row,
+  .latest-tours .row,
+  .popular-tours .row {
+    margin-left: -6px;
+    margin-right: -6px;
+  }
+  
+  .featured-tours .col,
+  .latest-tours .col,
+  .popular-tours .col {
+    padding-left: 6px;
+    padding-right: 6px;
+    margin-bottom: 12px;
+  }
+  
+  .tour-card {
+    margin-bottom: 0.5rem;
+  }
+  
+  .tour-card .card-img-top {
+    height: 150px;
+  }
+  
+  .tour-card .card-body {
+    padding: 0.6rem;
+  }
+  
+  .tour-card .card-title {
+    font-size: 0.95rem;
+    margin-bottom: 0.4rem;
+  }
+  
+  .tour-card .rating {
+    font-size: 0.8rem;
+  }
+  
+  .tour-card .price {
+    font-size: 0.95rem;
+  }
+  
+  .tour-card .card-footer {
+    padding: 0.5rem;
+  }
+  
+  .tour-card .btn {
+    font-size: 0.85rem;
+    padding: 0.25rem 0.75rem;
+  }
+  
+  /* 모바일 그리드 조정 - 2열 레이아웃 */
+  .row-cols-1.row-cols-md-4 {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+  }
+  
+  .row-cols-1.row-cols-md-4 > .col {
+    width: 100%;
+    max-width: 100%;
+    flex: 0 0 100%;
+  }
+}
+
+/* ===================================
+ * 프로모션 배너 개선
+ * ===================================
+ */
+
+@media (max-width: 767.98px) {
+  .promo-banner .card-body {
+    padding: 1rem;
+  }
+  
+  .promo-banner .card-title {
+    font-size: 1.25rem;
+    margin-bottom: 0.5rem;
+  }
+  
+  .promo-banner .card-text {
+    font-size: 0.9rem;
+  }
+  
+  .promo-banner .btn {
+    margin-top: 0.5rem;
+  }
+}
+
+/* ===================================
+ * 푸터 개선
+ * ===================================
+ */
+
+@media (max-width: 767.98px) {
+  footer {
+    padding-top: 2rem !important;
+    padding-bottom: 1.5rem !important;
+  }
+  
+  footer h5 {
+    font-size: 1.1rem;
+    margin-bottom: 0.5rem;
+  }
+  
+  footer .mb-4 {
+    margin-bottom: 1.5rem !important;
+  }
+  
+  .footer-links li {
+    margin-bottom: 0.4rem !important;
+  }
+  
+  .social-links {
+    display: flex;
+    flex-wrap: wrap;
+  }
+  
+  .social-links a {
+    margin-right: 1rem !important;
+    margin-bottom: 0.5rem;
+  }
+  
+  .payment-methods {
+    height: 20px;
+  }
+}
+
+/* ===================================
+ * 공용 클래스 및 유틸리티
+ * ===================================
+ */
+
+/* 모바일 여백 조정 유틸리티 클래스 */
+@media (max-width: 767.98px) {
+  .mb-sm-0 {
+    margin-bottom: 0 !important;
+  }
+  
+  .mb-sm-1 {
+    margin-bottom: 0.25rem !important;
+  }
+  
+  .mb-sm-2 {
+    margin-bottom: 0.5rem !important;
+  }
+  
+  .mb-sm-3 {
+    margin-bottom: 1rem !important;
+  }
+  
+  .mt-sm-3 {
+    margin-top: 1rem !important;
+  }
+  
+  .py-sm-3 {
+    padding-top: 1rem !important;
+    padding-bottom: 1rem !important;
+  }
+  
+  .px-sm-2 {
+    padding-left: 0.5rem !important;
+    padding-right: 0.5rem !important;
+  }
+  
+  /* 텍스트 크기 조정 */
+  .fs-sm-5 {
+    font-size: 1.25rem !important;
+  }
+  
+  .fs-sm-6 {
+    font-size: 1rem !important;
+  }
+}
+
+/* ===================================
+ * 특정 컴포넌트 최적화
+ * ===================================
+ */
+
+/* Swiper 내비게이션 버튼 최적화 */
+@media (max-width: 767.98px) {
+  .swiper-button-prev,
+  .swiper-button-next {
+    width: 32px !important;
+    height: 32px !important;
+  }
+  
+  .swiper-button-prev::after,
+  .swiper-button-next::after {
+    font-size: 16px !important;
+  }
+  
+  .swiper-pagination-bullet {
+    width: 8px !important;
+    height: 8px !important;
+  }
+}
+
+/* 검색 폼 최적화 */
+@media (max-width: 767.98px) {
+  #mobileSearch .input-group {
+    margin-bottom: 0.5rem;
+  }
+  
+  #mobileSearch .form-control {
+    height: 38px;
+  }
+  
+  #mobileSearch .btn {
+    height: 38px;
+    padding-top: 0;
+    padding-bottom: 0;
+    display: flex;
+    align-items: center;
+  }
+}
+
+/* 드롭다운 메뉴 최적화 */
+@media (max-width: 767.98px) {
+  .dropdown-menu {
+    font-size: 0.9rem;
+    padding: 0.5rem 0;
+  }
+  
+  .dropdown-item {
+    padding: 0.4rem 1rem;
+  }
+}

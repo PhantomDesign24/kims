@@ -1,0 +1,89 @@
+{
+    "tourReviews": [],
+    "_id": "67fb71b802b6bca449671f1f",
+    "imgs": [
+        "https:\/\/tourdbzone.b-cdn.net\/product\/885af7b9-2045-4e51-821a-5a98d4126c4f.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/bf69ea5f-cf67-4823-a0fd-014f592b2151.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/eacbba64-979f-4b15-af6e-27b5cc017abe.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/896924ba-daaf-4317-92f4-c66fc23ba15b.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/8242c43a-8281-44fe-a3b7-f1fd59019241.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/d1816121-549d-4aa8-8026-7497b10c13f7.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/41205213-cf18-4615-881f-5d0fae44857b.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/2db81564-ccc3-479c-8092-286a26111c47.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/4f037f66-2d25-421a-8a54-c949e371648b.jpg"
+    ],
+    "title": "[미식+] 여행이지+ #노팁 #노옵션 #노쇼핑 [스위스일주 9일] #2大정상식(쉴트호른,리기) #3大알프스(쉴트호른,리기,마테호른) #인터라켄 반나절 자유",
+    "price": 6790000,
+    "price_k": 6790000,
+    "price_b": 500000,
+    "category": [
+        "자유여행",
+        "유럽\/아프리카"
+    ],
+    "transportation": [
+        "아시아나항공 : 아시아나항공"
+    ],
+    "meal": [
+        "리기산 정상식 : 리기산정상에서 즐기는 식사",
+        "피츠 글로리아 특별식 : 360° 회전 레스토랑 피츠 글로리아에서 아름다운 절경을 감상하며 식사",
+        "MIXED GRILL & 라끌렛 : 스위스 현지 특식 라끌렛 과 MIXED GRILL"
+    ],
+    "tourism": [
+        "루체른 호수 : 스위스 중부 루체른에 있는 호수",
+        "리기산 : 스위스 알프스의 여왕",
+        "융프라우 : 아름다운 설경으로 잘 알려진 알프스 산맥의 고봉",
+        "쉴트호른 : 007 제임스 본드가 선택한 산, 쉴트호른)",
+        "뮈렌 : 베르너 고지의 산악마을",
+        "체르마트 : 마음까지 깨끗해지는 청정도시 체르마트",
+        "고르너그라트 전망대 : 스위스에서 두번째로 높은 전망대",
+        "몽트뢰 : 레만 호수를 가장 아름답게 볼 수 있는 호반도시",
+        "브베 : 찰리 채플린이 사랑한 작은 도시, 브베",
+        "그뤼에르 : 스위스 산악지대에 위치한 그뤼에르 치즈로 유명한 마을",
+        "라보 계단식 와이너리 : 유네스코 세계유산으로 더욱 주목받는 라보지역",
+        "뇌샤텔 : 몇 백 년에 걸쳐 내려오는 건축물과 옛날 가옥이 공존하고 있는 뇌샤텔",
+        "베른  : 세계유네스코 문화유산, 스위스의 수도 베른",
+        "취리히 성 피터 교회 : 취리히의 가장 오래된 교회"
+    ],
+    "stay": [
+        "ACHAT HOTEL KARLSRUHE :",
+        "LUZERNERHOF :",
+        "Hotel Aeschi Park : 툰 호수가 내려다 보이는 4 개의 건물에 자리한이 알프스풍 호텔",
+        "LE WHITE SA :",
+        "HOTEL D BULLE : HOTEL D BULLE",
+        "DORMERO HOTEL ZURICH AIRPORT :"
+    ],
+    "insurance": [
+        "해외 여행자보험(최대1억원\/KB손해보험)"
+    ],
+    "included_text": [
+        "[왕복항공권]",
+        "[유류할증료]유류할증료는 매달 변동가격이 적용되므로 변경될 수 있습니다.",
+        "[일정표상의 숙박]전 일정 1급(4성) 호텔 숙박(2인 1실 기준)",
+        "[일정표상의 식사]",
+        "[일정표상의 관광지 입장료]",
+        "[여행자 보험]1억원(KB손해보험가입) \/ *여행기간동안만 적용\/연령별 차등적용, *11개월 이하, 81세 이상, 외국인: 보험가입 제외",
+        "[전용차량]45인승 대형버스",
+        "[가이드\/기사 경비]전 일정 1인당 120프랑  (단, 20명 미만 행사 진행 시, 1인 45프랑 추가됩니다.)"
+    ],
+    "excluded_text": [
+        "[왕복항공권]",
+        "[유류할증료]유류할증료는 매달 변동가격이 적용되므로 변경될 수 있습니다.",
+        "[일정표상의 숙박]전 일정 1급(4성) 호텔 숙박(2인 1실 기준)",
+        "[일정표상의 식사]",
+        "[일정표상의 관광지 입장료]",
+        "[여행자 보험]1억원(KB손해보험가입) \/ *여행기간동안만 적용\/연령별 차등적용, *11개월 이하, 81세 이상, 외국인: 보험가입 제외",
+        "[전용차량]45인승 대형버스",
+        "[가이드\/기사 경비]전 일정 1인당 120프랑  (단, 20명 미만 행사 진행 시, 1인 45프랑 추가됩니다.)"
+    ],
+    "etcTour": [],
+    "description_images": [
+        "https:\/\/tourdbzone.b-cdn.net\/description\/1ad1c842-1019-476e-b5ca-23700aa4541e.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/ac3cbfaf-41d2-4f6f-9a30-e6245190afc6.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/bc2f28c4-0f1e-46d5-9153-dca6f4be2619.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/07b1fe6d-0b07-498e-9ad2-6d78810ebc30.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/db734f00-013a-4d7e-8ea9-a7c51cf41310.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/8da7c698-f567-437b-aec7-29d83970b23d.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/1c734f6b-ca0a-4131-8fba-ffa6c89dfe04.jpg"
+    ],
+    "featured": false
+}

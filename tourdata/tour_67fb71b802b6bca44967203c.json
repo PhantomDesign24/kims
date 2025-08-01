@@ -1,0 +1,319 @@
+{
+    "tourReviews": [],
+    "_id": "67fb71b802b6bca44967203c",
+    "imgs": [
+        "https:\/\/tourdbzone.b-cdn.net\/product\/395c0758-b803-46c4-9db6-159a3c11246c.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/9643243b-20b3-4d65-b9a8-2b54367b6aa8.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/a12466be-a1ba-480a-9d20-7b45e0dc09b7.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/bedaf390-5e37-45ff-a44c-eb82ccc371b3.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/c405b494-aeef-4032-a471-1aae20f0b195.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/255d5dcf-94c8-44a1-9cea-15994f28c525.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/fa9edba6-5113-47ea-a8fa-1821c7e0cb42.jpg"
+    ],
+    "title": "[부산출발] 푸꾸옥 5성급 베스트 웨스턴 OR 노보텔 세미 패키지 5일",
+    "price": 719000,
+    "price_k": 719000,
+    "price_b": 150000,
+    "category": [
+        "지방출발",
+        "동남아(부산출발)",
+        "청주출발",
+        "푸꾸옥"
+    ],
+    "transportation": [],
+    "meal": [],
+    "tourism": [
+        "선셋타운 나이트투어 : 키스오브브릿지 조망 및 부이페스트 바자 나이트마켓 관광",
+        "그랜드 월드 나이트 투어 : 논스톱 엔터테인먼트, 식사, 쇼핑 및 축제센터",
+        "사오비치 : 야자수, 부드러운 백사장, 맑은 바다를 자랑하는 사오 비치",
+        "혼똠섬 썬월드 케이블카 : 혼똠섬 썬월드 케이블카(워터파크+놀이공원+케이블카 이용권)",
+        "즈엉동 야시장 : 항상 많은 사람들로 늦은 시간까지 활기를 띠는 야시장",
+        "호국사 사원 관광 : 해수관음상이 있는 유명한 사원",
+        "코코넛 수용소 : 베트남 전쟁 당시 공산군을 수용한 곳으로, 당시의 수용소 및 고문 장면을 재현해 놓았다."
+    ],
+    "stay": [
+        "베스트웨스턴 프리미어 소나시 푸꾸옥 : 베스트웨스턴 숙소는 도시의 필수 관광 명소에 손쉽게 접근할 수 있는 편리한 위치를 자랑합니다.",
+        "노보텔 푸꾸옥 리조트 : 럭셔리한 시설에서 지내며 푸꾸옥의 매력을 느낄 수 있는 호텔입니다."
+    ],
+    "insurance": [
+        "해외 여행자보험(최대1억원\/KB손해보험)"
+    ],
+    "included_text": [
+        "[왕복항공권]",
+        "[일정표상의 식사]",
+        "[일정표상의 숙박]베스트웨스턴 리조트[디럭스룸 \/ 2인1실 기준] OR 노보텔 리조트[슈페리어룸 \/ 2인1실 기준]으로 룸타입 및 층수는 랜덤배정입니다. (해당 호텔 마감 시, 5성급 동급 호텔로 진행 될 수 있습니다.)",
+        "[여행자 보험]KB손해보험 ※ 한국국적이 아닌 고객님은 개별적으로 가입하셔야 합니다.",
+        "[공항\/숙소 픽업]",
+        "[일정표상의 관광지 입장료]",
+        "[전용차량]"
+    ],
+    "excluded_text": [
+        "[왕복항공권]",
+        "[일정표상의 식사]",
+        "[일정표상의 숙박]베스트웨스턴 리조트[디럭스룸 \/ 2인1실 기준] OR 노보텔 리조트[슈페리어룸 \/ 2인1실 기준]으로 룸타입 및 층수는 랜덤배정입니다. (해당 호텔 마감 시, 5성급 동급 호텔로 진행 될 수 있습니다.)",
+        "[여행자 보험]KB손해보험 ※ 한국국적이 아닌 고객님은 개별적으로 가입하셔야 합니다.",
+        "[공항\/숙소 픽업]",
+        "[일정표상의 관광지 입장료]",
+        "[전용차량]"
+    ],
+    "etcTour": [
+        {
+            "_id": "682e8bc9a34dcba21d38419e",
+            "title": "스피드보트 스타피쉬 해",
+            "description": "스타피쉬 비치는 의심할 여지없이 푸꾸옥에서 가장 우아한 해변 중 하나입니다.",
+            "info_list": [
+                {
+                    "_id": "682e8bc9a34dcba21d38419f",
+                    "label": "요금",
+                    "value": "성인 : 40USD \/  아동 : 40USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8bc9a34dcba21d3841a0",
+                    "label": "소요시간",
+                    "value": "약 3시간 소요"
+                },
+                {
+                    "_id": "682e8bc9a34dcba21d3841a1",
+                    "label": "대체일정",
+                    "value": "현지 사정에 따름"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/200b4dab-7c02-4d44-999c-cdbdf408f824.jpg"
+        },
+        {
+            "_id": "682e8bc9a34dcba21d3841a2",
+            "title": "바구니 보트투어(바구니배)",
+            "description": "어부의 \"박스 카\" 바구니 보트 현지인들과 함께 Cua Can 강을 따라 노를 젓습니다",
+            "info_list": [
+                {
+                    "_id": "682e8bc9a34dcba21d3841a3",
+                    "label": "요금",
+                    "value": "성인 : 40USD \/  아동 : 40USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8bc9a34dcba21d3841a4",
+                    "label": "소요시간",
+                    "value": "약 3시간 소요"
+                },
+                {
+                    "_id": "682e8bc9a34dcba21d3841a5",
+                    "label": "대체일정",
+                    "value": "현지 사정에 따름"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/5654edd1-83b1-4816-bec9-492204a75ffe.jpg"
+        },
+        {
+            "_id": "682e8bc9a34dcba21d3841a6",
+            "title": "전신 마사지(60분)",
+            "description": "여행 중의 피로를 풀어줄 베트남 마사지",
+            "info_list": [
+                {
+                    "_id": "682e8bc9a34dcba21d3841a7",
+                    "label": "요금",
+                    "value": "성인 : 40USD \/  아동 : 40USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8bc9a34dcba21d3841a8",
+                    "label": "소요시간",
+                    "value": "1시간"
+                },
+                {
+                    "_id": "682e8bc9a34dcba21d3841a9",
+                    "label": "대체일정",
+                    "value": "현지 사정에 따름"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/ca37a5c4-a575-4720-905c-01d255880a17.jpg"
+        },
+        {
+            "_id": "682e8bc9a34dcba21d3841aa",
+            "title": "키스 오브더 씨",
+            "description": "베트남 유일의 수중쇼! 푸꾸옥 최고의 빗물 스크린과 물대포, 그리고 웅장한 무대쇼",
+            "info_list": [
+                {
+                    "_id": "682e8bc9a34dcba21d3841ab",
+                    "label": "요금",
+                    "value": "성인 : 50USD \/  아동 : 50USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8bc9a34dcba21d3841ac",
+                    "label": "소요시간",
+                    "value": "2~3시간(왕복차량 포함)"
+                },
+                {
+                    "_id": "682e8bc9a34dcba21d3841ad",
+                    "label": "대체일정",
+                    "value": "현지 사정에 따름"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/aefc9a21-b905-48c7-b768-5ab4a95b0d48.jpg"
+        },
+        {
+            "_id": "682e8bc9a34dcba21d3841ae",
+            "title": "빈 사파리 투어",
+            "description": "150여종의 동물로 꾸며진 작은 아프리카 빈사파리",
+            "info_list": [
+                {
+                    "_id": "682e8bc9a34dcba21d3841af",
+                    "label": "요금",
+                    "value": "성인 : 50USD \/  아동 : 50USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8bc9a34dcba21d3841b0",
+                    "label": "소요시간",
+                    "value": ""
+                },
+                {
+                    "_id": "682e8bc9a34dcba21d3841b1",
+                    "label": "대체일정",
+                    "value": ""
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/80910763-8c36-4ded-976e-b0f7f9546e6e.jpg"
+        },
+        {
+            "_id": "682e8bc9a34dcba21d3841b2",
+            "title": "스피드보트 호핑투어",
+            "description": "눈부신 바다 속 스노쿨링과 푸른 산호초와 수많은 물고기를 만날 수 있는 신나는 호핑 투어!",
+            "info_list": [
+                {
+                    "_id": "682e8bc9a34dcba21d3841b3",
+                    "label": "요금",
+                    "value": "성인 : 70USD \/  아동 : 70USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8bc9a34dcba21d3841b4",
+                    "label": "소요시간",
+                    "value": ""
+                },
+                {
+                    "_id": "682e8bc9a34dcba21d3841b5",
+                    "label": "대체일정",
+                    "value": ""
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/033da31b-7e04-47e6-b341-b7668a06001e.jpg"
+        },
+        {
+            "_id": "682e8bc9a34dcba21d3841b6",
+            "title": "혼똠섬 케이블카+워터파크",
+            "description": "세계에서 가장 긴 케이블카와 놀기기구, 워터파크 시설이 되어있는 복합단지",
+            "info_list": [
+                {
+                    "_id": "682e8bc9a34dcba21d3841b7",
+                    "label": "요금",
+                    "value": "성인 : 50USD \/  아동 : 50USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8bc9a34dcba21d3841b8",
+                    "label": "소요시간",
+                    "value": "반나절"
+                },
+                {
+                    "_id": "682e8bc9a34dcba21d3841b9",
+                    "label": "대체일정",
+                    "value": ""
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/d25a4cc1-5083-4d3e-a1e4-9aa6e7124eb4.jpg"
+        },
+        {
+            "_id": "682e8bc9a34dcba21d3841ba",
+            "title": "그랜드 월드 나이트 투어(야간투어+전동카탑승)",
+            "description": "그랜드 월드 푸꾸옥은 방문객들이 자유롭게 관람할 수 있도록 연중 내내 2,920개의 주간 미니 쇼와 265개의 야간 쇼를 진행하며, 푸꾸옥 진주 섬 중심에서 잠들지 않는 도시를 즐길 수 있습니다.",
+            "info_list": [
+                {
+                    "_id": "682e8bc9a34dcba21d3841bb",
+                    "label": "요금",
+                    "value": "성인 : 30USD \/  아동 : 30USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8bc9a34dcba21d3841bc",
+                    "label": "소요시간",
+                    "value": "약1시간"
+                },
+                {
+                    "_id": "682e8bc9a34dcba21d3841bd",
+                    "label": "대체일정",
+                    "value": ""
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/167bb1e7-a376-4e43-9850-6bf9c0492b6b.jpg"
+        },
+        {
+            "_id": "682e8bc9a34dcba21d3841be",
+            "title": "즈엉동 야시장 나이트투어",
+            "description": "항상 많은 사람들로 늦은 시간까지 활기를 띠는 야시장",
+            "info_list": [
+                {
+                    "_id": "682e8bc9a34dcba21d3841bf",
+                    "label": "요금",
+                    "value": "성인 : 20USD \/  아동 : 20USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8bc9a34dcba21d3841c0",
+                    "label": "소요시간",
+                    "value": "약 1시간"
+                },
+                {
+                    "_id": "682e8bc9a34dcba21d3841c1",
+                    "label": "대체일정",
+                    "value": ""
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/31456195-8b59-4ab2-8f28-cfc4915e91d2.jpg"
+        },
+        {
+            "_id": "682e8bc9a34dcba21d3841c2",
+            "title": "빈 원더스 투어",
+            "description": "아쿠아리움까지 보유한 푸꾸옥 최대규모 테마파크",
+            "info_list": [
+                {
+                    "_id": "682e8bc9a34dcba21d3841c3",
+                    "label": "요금",
+                    "value": "성인 : 60USD \/  아동 : 60USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8bc9a34dcba21d3841c4",
+                    "label": "소요시간",
+                    "value": ""
+                },
+                {
+                    "_id": "682e8bc9a34dcba21d3841c5",
+                    "label": "대체일정",
+                    "value": ""
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/1e0b1d69-1bfd-47aa-931e-77541c530cfe.jpg"
+        },
+        {
+            "_id": "682e8bc9a34dcba21d3841c6",
+            "title": "선셋타운 나이트투어",
+            "description": "키스오브브릿지 조망 및 부이페스트 바자 나이트마켓 관광",
+            "info_list": [
+                {
+                    "_id": "682e8bc9a34dcba21d3841c7",
+                    "label": "요금",
+                    "value": "성인 : 20USD \/  아동 : 20USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8bc9a34dcba21d3841c8",
+                    "label": "소요시간",
+                    "value": ""
+                },
+                {
+                    "_id": "682e8bc9a34dcba21d3841c9",
+                    "label": "대체일정",
+                    "value": ""
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/0e9d2c52-b895-4c06-b049-4a130fce90e8.jpg"
+        }
+    ],
+    "description_images": [
+        "https:\/\/tourdbzone.b-cdn.net\/description\/b3b6ba29-99c0-48b7-b404-c393548a024a.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/d94750ed-4b92-4b27-9d2a-4e71b4826910.jpg"
+    ],
+    "featured": false
+}

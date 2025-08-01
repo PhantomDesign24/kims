@@ -1,0 +1,40 @@
+{
+    "tourReviews": [],
+    "_id": "67fb71b802b6bca449671f72",
+    "imgs": [
+        "https:\/\/tourdbzone.b-cdn.net\/product\/4c526e86-4ca2-462c-be90-f7e838535fe5.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/b56b6513-daeb-4f0f-b471-cacb08877cd7.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/4861d4b1-2217-4cb5-86e8-58211a1527e9.jpg"
+    ],
+    "title": "[치앙마이항공권X대한항공] 인천-치앙마이 직항\/왕복항공권+여행자보험 포함 5일",
+    "price": 649000,
+    "price_k": 649000,
+    "price_b": 150000,
+    "category": [
+        "자유여행",
+        "태국",
+        "치앙마이"
+    ],
+    "transportation": [],
+    "meal": [],
+    "tourism": [],
+    "stay": [],
+    "insurance": [
+        "해외 여행자보험(최대1억원\/DB손해보험)"
+    ],
+    "included_text": [
+        "[왕복항공권]",
+        "[TAX]",
+        "[유류할증료]발권 당일 유가와 환율에 따라 변동될 수 있습니다.",
+        "[여행자 보험]"
+    ],
+    "excluded_text": [
+        "[왕복항공권]",
+        "[TAX]",
+        "[유류할증료]발권 당일 유가와 환율에 따라 변동될 수 있습니다.",
+        "[여행자 보험]"
+    ],
+    "etcTour": [],
+    "description_images": [],
+    "featured": false
+}

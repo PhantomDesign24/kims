@@ -1,0 +1,81 @@
+{
+    "tourReviews": [],
+    "_id": "67fb71b802b6bca449671f5e",
+    "imgs": [
+        "https:\/\/tourdbzone.b-cdn.net\/product\/06cd07d1-7c41-42bc-8e0f-3c3eb9ed27fe.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/8b48bbeb-8c2b-4152-9205-3e7caafd4ef1.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/851ceacc-e4fb-413f-bf7d-459c2dce273e.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/569c4cd9-04b3-474a-9ec7-53714c776e65.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/9242e21c-8b70-4091-a000-d32a35badfed.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/d0b0da03-9d88-4e7a-b545-101f0bf2d600.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/095379c3-c604-4c3d-9162-0d086627ca24.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/3c759f03-eea8-4740-b3fb-dea6a728fb6c.jpg"
+    ],
+    "title": "[마카오에어텔 3박4일] #마카오시내4성급 #여행자보험 #마카오자유여행",
+    "price": 569000,
+    "price_k": 569000,
+    "price_b": 150000,
+    "category": [
+        "자유여행",
+        "대만\/홍콩\/마카오",
+        "마카오"
+    ],
+    "transportation": [
+        "에어마카오 : 에어마카오"
+    ],
+    "meal": [
+        "호텔 조식 : 호텔 조식 포함 \/ 상황에 따라 조식진행이 불가할 수 있음(NX822편 항공 이용시)"
+    ],
+    "tourism": [],
+    "stay": [
+        "포우사다 마리나 인판테 호텔 마카오(Pousada Marina Infante Hotel) : 본 호텔 또는 동급으로 배정됩니다.",
+        "마카오 카사레알호텔(Casa Real Hotel) 시내 4성급 : 본 호텔 또는 동급으로 배정됩니다."
+    ],
+    "insurance": [
+        "해외 여행자보험(최대1억원\/KB손해보험)"
+    ],
+    "included_text": [
+        "[왕복항공권]TAX(인천공항세, 현지공항세, 관광기금, 제세공과금)",
+        "[유류할증료] 예약진행 월 기준",
+        "[일정표상의 숙박]또는 동급(2인 1실 기준, 3인일 경우 엑스트라베드제공)",
+        "[일정표상의 식사] 호텔 조식",
+        "[여행자 보험]KB손해보험(만 90세이상 제외)"
+    ],
+    "excluded_text": [
+        "[왕복항공권]TAX(인천공항세, 현지공항세, 관광기금, 제세공과금)",
+        "[유류할증료] 예약진행 월 기준",
+        "[일정표상의 숙박]또는 동급(2인 1실 기준, 3인일 경우 엑스트라베드제공)",
+        "[일정표상의 식사] 호텔 조식",
+        "[여행자 보험]KB손해보험(만 90세이상 제외)"
+    ],
+    "etcTour": [
+        {
+            "_id": "682e8b97a34dcba21d383c9c",
+            "title": "마카오 공항-호텔 차량(편도)서비스(사전예약필수)",
+            "description": "미리 예약하는 \"마카오공항->호텔\" 차량 서비스(1팀\/최대 4인 45,000원)",
+            "info_list": [
+                {
+                    "_id": "682e8b97a34dcba21d383c9d",
+                    "label": "요금",
+                    "value": "성인 : 45,000KRW \/  아동 : 0KRW \/  유아 : 0KRW"
+                },
+                {
+                    "_id": "682e8b97a34dcba21d383c9e",
+                    "label": "소요시간",
+                    "value": "도착지(호텔)마다 상이함"
+                },
+                {
+                    "_id": "682e8b97a34dcba21d383c9f",
+                    "label": "대체일정",
+                    "value": "개별이동이 가능할 경우 선택 불필요"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/4c7b0f31-1706-42e8-bc0f-0eea8961ebad.jpg"
+        }
+    ],
+    "description_images": [
+        "https:\/\/tourdbzone.b-cdn.net\/description\/ae2cdc36-2d1a-4c14-b95e-f94cc4675c63.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/d43290f8-46d1-44c8-b0f3-3c5b31cd83c1.jpg"
+    ],
+    "featured": false
+}

@@ -1,0 +1,114 @@
+{
+    "tourReviews": [],
+    "_id": "67fb71b802b6bca449672032",
+    "imgs": [
+        "https:\/\/tourdbzone.b-cdn.net\/product\/f2ed60a0-ca8a-4733-a328-4a2e4ef581df.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/e73ef880-f9c7-4fa8-8550-b3984470b4f7.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/926b465a-42f2-422e-a580-748fe4f5b2cd.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/c8fc3286-a650-4994-9604-4b417776c7a4.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/4e981b57-493a-42c0-bb02-d3f893177841.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/b7d3f47e-74b3-4342-9a2f-cb7ad992944a.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/1f4eadda-4c57-4c87-8cfe-7cd58c2c7667.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/8d9d3466-479b-4d61-82b2-dcfa22e6e6d7.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/175a36a7-24f8-4ba6-8fd6-1f248ac11449.jpg"
+    ],
+    "title": "[부산출발\/취향 저격했다낭] 다낭 래디슨 레드 #노옵션 #4인출발 #호이안 전등만들기 #한강유람선 #호이안 야경투어 #다낭타워 씨푸드 #망고도시락 #전신마사지 #다낭 #호이안 3박5일",
+    "price": 699000,
+    "price_k": 699000,
+    "price_b": 150000,
+    "category": [
+        "지방출발",
+        "동남아(부산출발)",
+        "다낭\/호이안"
+    ],
+    "transportation": [
+        "비엣젯항공 : 비엣젯항공"
+    ],
+    "meal": [
+        "분짜정식 : 베트남 특식으로 고기튀김과 쌀국수 등을 현지식으로 즐길 수 있습니다.",
+        "다낭타워 디너(씨푸드) : DANANG TOWER (운영시간 : 11:30-02:00)"
+    ],
+    "tourism": [
+        "한강유람선 : 시원한 바람을 맞으며 야경을 즐길 수 있는 유람선",
+        "호이안 전등만들기 체험 : * 약 30분 소요, 전등크기 20cm 내외",
+        "호이안 야경투어와 씨클로탑승 : * 매너팁 별도",
+        "바구니배(광주리배) : * 매너팁 별도",
+        "바나산국립공원+골든브릿지 : 바나산은 고산지대에 위치하고 있기 때문에 다낭보다 약 10~15도 정도 낮고, 날씨가 시원하거나 추울 수 있습니다. 기온이 낮을 때 입을 수 있는 가벼운 자켓을 준비하는 것이 좋습니다.",
+        "호이안 구시가지 : 유네스코 세계문화유산으로도 등록되어 있는 호이안은 15세기부터 19세기까지 번성한 국제 무역 도시로, 다양한 문화가 융합되었던 중요한 항구였습니다. 그 덕분에 오늘날까지도 다채로운 문화적 영향을 받은 건축물과 거리 풍경을 볼 수 있습니다.",
+        "마블마운틴 : 산 전체가 석회암으로 이루어진 다낭의 대표적인 관광명소"
+    ],
+    "stay": [
+        "래디슨 레드 다낭 : 또는 동급(슈페리어룸)"
+    ],
+    "insurance": [
+        "해외 여행자보험(최대1억원\/KB손해보험)"
+    ],
+    "included_text": [
+        "[왕복항공권]",
+        "[TAX]",
+        "[일정표상의 숙박]2인1실 기준으로 룸타입 및 층수는 랜덤배정입니다.",
+        "[일정표상의 식사]",
+        "[일정표상의 관광지 입장료]",
+        "[전용차량]",
+        "[여행자 보험]KB손해보험 ※ 한국국적이 아닌 고객님은 개별적으로 가입하셔야 합니다."
+    ],
+    "excluded_text": [
+        "[왕복항공권]",
+        "[TAX]",
+        "[일정표상의 숙박]2인1실 기준으로 룸타입 및 층수는 랜덤배정입니다.",
+        "[일정표상의 식사]",
+        "[일정표상의 관광지 입장료]",
+        "[전용차량]",
+        "[여행자 보험]KB손해보험 ※ 한국국적이 아닌 고객님은 개별적으로 가입하셔야 합니다."
+    ],
+    "etcTour": [
+        {
+            "_id": "682e8bd2a34dcba21d3842d0",
+            "title": "전통스톤마사지2시간",
+            "description": "여행 중 피로를 풀기 좋은 스톤마사지",
+            "info_list": [
+                {
+                    "_id": "682e8bd2a34dcba21d3842d1",
+                    "label": "요금",
+                    "value": "성인 : 40USD \/  아동 : 0USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8bd2a34dcba21d3842d2",
+                    "label": "소요시간",
+                    "value": ""
+                },
+                {
+                    "_id": "682e8bd2a34dcba21d3842d3",
+                    "label": "대체일정",
+                    "value": "투어차량내 자유행동시간 \/ 가이드가 동행하지않습니다."
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/b38e4a0c-6205-4759-8f71-eb5e0d0827cf.jpg"
+        },
+        {
+            "_id": "682e8bd2a34dcba21d3842d4",
+            "title": "아오자이쇼",
+            "description": "베트남 전통 공연 및 압살라 공연 등 화려한 퍼포먼스도 즐길 수 있는 있습니다.",
+            "info_list": [
+                {
+                    "_id": "682e8bd2a34dcba21d3842d5",
+                    "label": "요금",
+                    "value": "성인 : 40USD \/  아동 : 40USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8bd2a34dcba21d3842d6",
+                    "label": "소요시간",
+                    "value": "약 1시간 소요"
+                },
+                {
+                    "_id": "682e8bd2a34dcba21d3842d7",
+                    "label": "대체일정",
+                    "value": "현장 또는 차량대기(가이드 미동행)"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/64d256cc-23cb-485f-ba50-9a4e5e418437.jpg"
+        }
+    ],
+    "description_images": [],
+    "featured": false
+}

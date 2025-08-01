@@ -1,0 +1,78 @@
+{
+    "tourReviews": [],
+    "_id": "67fb71b802b6bca449672089",
+    "imgs": [
+        "https:\/\/tourdbzone.b-cdn.net\/product\/34b88e64-d670-4660-8f1b-7b468e10fc45.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/3fa3683f-874b-43dd-b9c0-df624ed96eba.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/5df5f712-6c23-41f5-8fff-7d7bf574390f.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/6bee820b-fb45-468a-96e1-50d9d3a65634.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/2c921e01-f420-45fb-afd6-2f1265d7fdf2.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/c8f79ea8-9774-42b6-b503-ce148de6c3c7.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/752b3d0b-fd6f-4511-bea9-d6fdeb03ba92.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/a26d9863-c4bb-4243-99bf-7a1c39153acb.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/719b9e0d-0efb-4ac6-a4f6-f5de7e2c33c2.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/a8513b6d-9f8d-4405-9c4e-435d481712d6.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/11019c11-2463-4407-8e31-de829013ecf7.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/de2aad33-14b1-4194-919e-25c5688e529d.jpg"
+    ],
+    "title": "[특급PLUS 스기노이] 부산출발 스기노이 호캉스1박 + 후쿠오카 시내호텔1박 VS 온천호텔1박 선택가능 큐슈3일",
+    "price": 909000,
+    "price_k": 909000,
+    "price_b": 150000,
+    "category": [
+        "지방출발",
+        "일본(부산출발)",
+        "대구출발",
+        "큐슈"
+    ],
+    "transportation": [
+        "진에어 : 김해국제공항<->후쿠오카 진에어 이용"
+    ],
+    "meal": [
+        "스기노이 씨다팔래스 뷔폐 : 전세계 다양한 요리를 즐길 수 있는 씨다팔래스 뷔폐"
+    ],
+    "tourism": [
+        "가마도 지옥 : 오이타현 벳푸 온천 중 한 곳",
+        "유노하나 유황재배지 : 명반온천지구의 전통유황재배지",
+        "긴린 호수 : 유후인의 상징 긴린호수",
+        "유후인 민예촌 거리 : 오이타현 중앙부에 자리 잡고 있는 작은 온천 마을",
+        "라라포트 : 대형 건담 모형이 있는 종합쇼핑몰",
+        "태재부천만궁 : 학문의 신을 모신 천만궁",
+        "나카스 크루즈 탑승 : 활기 넘치는 후쿠오카의 풍경 감상을 할 수 있는 나카스크루즈 탑승 (* 약 30분 탑승)"
+    ],
+    "stay": [
+        "스기노이 호텔 니지칸 (2인1실) : 다나유 온천욕 및 아쿠아가든(수영복필수) 이용가능"
+    ],
+    "insurance": [
+        "해외 여행자보험(최대1억원\/KB손해보험)"
+    ],
+    "included_text": [
+        "[왕복항공권]",
+        "[TAX]",
+        "[제세공과금]국내공항세, 전쟁보험료, 관광진흥기금,현지공항세",
+        "[유류할증료]",
+        "[전용차량]",
+        "[일정표상의 관광지 입장료]",
+        "[일정표상의 식사]",
+        "[일정표상의 숙박]",
+        "[여행자 보험]최대 1억원 여행자보험"
+    ],
+    "excluded_text": [
+        "[왕복항공권]",
+        "[TAX]",
+        "[제세공과금]국내공항세, 전쟁보험료, 관광진흥기금,현지공항세",
+        "[유류할증료]",
+        "[전용차량]",
+        "[일정표상의 관광지 입장료]",
+        "[일정표상의 식사]",
+        "[일정표상의 숙박]",
+        "[여행자 보험]최대 1억원 여행자보험"
+    ],
+    "etcTour": [],
+    "description_images": [
+        "https:\/\/tourdbzone.b-cdn.net\/description\/c3352952-a1fc-4ac7-825e-8880e068b70c.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/191e871b-b74c-4bb7-b70d-32ff6cb87027.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/f29b0ac7-14f2-4ea5-949e-4268e46ce7f1.jpg"
+    ],
+    "featured": false
+}

@@ -1,0 +1,55 @@
+{
+    "tourReviews": [],
+    "_id": "67fb71b802b6bca449672263",
+    "imgs": [
+        "https:\/\/tourdbzone.b-cdn.net\/product\/a6f3b2d6-2fbc-4815-8895-4de323bf63cf.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/a9805244-4c0c-469f-ad3d-c4d1a4fd8c8f.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/f05757c0-8caa-4280-b184-c3f8e184e92c.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/0d98c8b9-5fdc-4a3f-bd5d-0f381346b779.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/07d6f530-d033-406c-96cb-208dbdeea939.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/3e955813-cb34-4d7b-8d03-8d6754b162f6.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/272ef71e-5554-49e2-bde0-affa5d226db8.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/b5a05a2f-b21b-46db-bf72-4809ab1ec160.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/12150fc8-14e6-41d1-81ed-6841bd492b9a.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/5182dd8e-2a0d-4c68-aa1b-86cc41cb71f7.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/bb41c7ad-5522-4d5c-bf1b-b5f53489b0b4.jpg"
+    ],
+    "title": "[2인실 1인요금\/2박3일]#대한항공#더그랜드섬오름#렌터카 자유여행",
+    "price": 499000,
+    "price_k": 499000,
+    "price_b": 0,
+    "category": [
+        "자유여행",
+        "제주도",
+        "서귀포\/중문"
+    ],
+    "transportation": [
+        "[김포↔제주] 왕복항공권 : 김포출발 13~14시대 \/ 제주출발 20~21시대",
+        "전일 렌터카 : 전일 렌터카(중형급\/LPG) 제공"
+    ],
+    "meal": [],
+    "tourism": [],
+    "stay": [
+        "더 그랜드 섬오름 : 올레 7코스 앞에 위치한 더 그랜드 섬오름"
+    ],
+    "insurance": [
+        "여행자보험이 적용되지 않는 상품입니다."
+    ],
+    "included_text": [
+        "[왕복항공권]김포-제주 왕복",
+        "[TAX]",
+        "[유류할증료]",
+        "[일정표상의 숙박]더 그랜드 섬오름 투숙",
+        "[전용차량]중형 렌터카(소나타,K5\/LPG)"
+    ],
+    "excluded_text": [
+        "[왕복항공권]김포-제주 왕복",
+        "[TAX]",
+        "[유류할증료]",
+        "[일정표상의 숙박]더 그랜드 섬오름 투숙",
+        "[전용차량]중형 렌터카(소나타,K5\/LPG)"
+    ],
+    "etcTour": [],
+    "description_images": [],
+    "featured": false
+}

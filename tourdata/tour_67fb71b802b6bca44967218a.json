@@ -1,0 +1,61 @@
+{
+    "tourReviews": [],
+    "_id": "67fb71b802b6bca44967218a",
+    "imgs": [
+        "https:\/\/tourdbzone.b-cdn.net\/product\/ef36af32-85bf-4f5e-a235-96f10900bee6.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/fb130a33-2d72-4696-8036-d2f3a1a658f1.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/c1db7f15-6081-4316-8b51-7c010bf5fbbc.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/5d9e066f-4cb2-4fe5-9cb6-8531e2166fe1.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/36215925-b853-4a0f-9f6e-b8bd74cbe70f.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/e4f834f3-b3cc-4af7-9b7c-f19946fb1905.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/a2fcfe57-5f08-4681-9b1c-39442ab556e7.jpg"
+    ],
+    "title": "[사이판 최대 워터파크] TW 3박5일 저녁출발 사이판 월드리조트 슈페리어+골드카드 레이트체크아웃",
+    "price": 1109000,
+    "price_k": 359000,
+    "price_b": 150000,
+    "category": [
+        "해외여행",
+        "괌\/사이판\/하와이",
+        "사이판"
+    ],
+    "transportation": [],
+    "meal": [],
+    "tourism": [],
+    "stay": [
+        "사이판 월드리조트 : 사이판에서 가장 최근에 리모델링이 완료된 올 인크루시브 리조트입니다."
+    ],
+    "insurance": [
+        "해외 여행자보험(최대1억원\/KB손해보험)"
+    ],
+    "included_text": [
+        "[왕복항공권]일정변경 불가 항공권",
+        "[TAX]공항이용료",
+        "[유류할증료]발권시점 기준 변동 가능성 있음",
+        "[제세공과금]",
+        "[공항\/숙소 픽업]15인승 밴",
+        "[일정표상의 숙박]월드리조트 슈페리어룸",
+        "[일정표상의 식사]골드카드(조,중,석식)",
+        "[여행자 보험]KB손해보험 최대 1억원 보장(연령별 차등)"
+    ],
+    "excluded_text": [
+        "[왕복항공권]일정변경 불가 항공권",
+        "[TAX]공항이용료",
+        "[유류할증료]발권시점 기준 변동 가능성 있음",
+        "[제세공과금]",
+        "[공항\/숙소 픽업]15인승 밴",
+        "[일정표상의 숙박]월드리조트 슈페리어룸",
+        "[일정표상의 식사]골드카드(조,중,석식)",
+        "[여행자 보험]KB손해보험 최대 1억원 보장(연령별 차등)"
+    ],
+    "etcTour": [],
+    "description_images": [
+        "https:\/\/tourdbzone.b-cdn.net\/description\/9a357ef4-feec-44fd-affc-85aefab03474.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/0e577b81-5bdd-4976-89f6-3bd2367a50d0.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/6c101bd9-e3b8-4637-8c8c-248acf8988be.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/20716908-3baa-4f14-a802-fe3af9f43bb4.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/b4406593-5be1-44b6-9d3f-82ba3bb82ede.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/35f04511-12f2-4d6e-a587-bd0fbe2173d5.jpg"
+    ],
+    "featured": false
+}

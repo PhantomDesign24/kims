@@ -1,0 +1,104 @@
+{
+    "tourReviews": [],
+    "_id": "67fb71b802b6bca449672096",
+    "imgs": [
+        "https:\/\/tourdbzone.b-cdn.net\/product\/a1890ccd-0529-4b7c-8eff-44f6c17a76ed.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/ca05fa86-d6dc-4d61-8913-e17dd0ed9583.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/dd974e9f-6a1f-43f2-bdb0-2d8558ece925.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/b30174aa-6e2e-4d6d-a8a5-f28e7b774873.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/67c67bd7-b41b-4942-8d76-4429eb00a1c5.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/1ac77272-ab32-41a4-94f5-c38ef6b51b96.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/58083c6a-ae7a-475d-b20b-2341c7e9bf9b.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/2a81d495-663d-4c6d-9608-85ff04dab6a2.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/b3b07502-13f5-4c52-862c-8032df22af62.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/1882ff73-5abf-4ff6-96e3-7bd5159802e7.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/9ec9f386-921e-48e3-a5d2-e6cf647d9fa8.jpg"
+    ],
+    "title": "[부산출발][실속2박3일] 부산출발 오키나와 리조트1박 + 나하시내1박 \/츄라우미수족관 \/ 만좌모 \/ 국제거리\/ 아메리칸빌리지",
+    "price": 1099000,
+    "price_k": 1099000,
+    "price_b": 150000,
+    "category": [
+        "지방출발",
+        "일본(부산출발)",
+        "오키나와"
+    ],
+    "transportation": [
+        "진에어 : 김해국제공항 <->오키나와(나하) 진에어 이용"
+    ],
+    "meal": [],
+    "tourism": [
+        "우미카지 테라스 : 일본의 아기자기한 분위기와 유럽의 감성이 더해진 명소",
+        "국제거리 : 나하 최대의 번화가",
+        "슈리성 : 류큐왕국의 역사가 있는 곳",
+        "아메리칸 빌리지 : 오키나와 속 작은 미국",
+        "만좌모 : 바다를 바라보는 코끼리 바위",
+        "오키나와 츄라우미 수족관 : 세계 최대수조 앞에서 보는 고래상어",
+        "오키나와 엑스포 해양공원 : 1975년 오키나와 해양엑스포를 기념하여 만든 공원",
+        "코우리지마 대교 : 오키나와 북부 섬에 바다색이 예쁘고 길고 긴 다리"
+    ],
+    "stay": [
+        "오키나와 사잔비치 호텔&리조트급 또는 동급(2인1실 트윈) : 숙박은 출발1일전 확정되며 담당자를 통해 안내드립니다.",
+        "퍼시픽 호텔 오키나와 또는 동급(2인1실 트윈기준) : 숙박은 출발1일전 확정되며 담당자를 통해 안내드립니다."
+    ],
+    "insurance": [
+        "해외 여행자보험(최대1억원\/KB손해보험)"
+    ],
+    "included_text": [
+        "[왕복항공권]",
+        "[TAX]",
+        "[현지공항세]",
+        "[제세공과금]",
+        "[유류할증료]",
+        "[일정표상의 숙박]2인1실 기준",
+        "[일정표상의 식사]",
+        "[일정표상의 관광지 입장료]",
+        "[여행자 보험]",
+        "[전용차량]"
+    ],
+    "excluded_text": [
+        "[왕복항공권]",
+        "[TAX]",
+        "[현지공항세]",
+        "[제세공과금]",
+        "[유류할증료]",
+        "[일정표상의 숙박]2인1실 기준",
+        "[일정표상의 식사]",
+        "[일정표상의 관광지 입장료]",
+        "[여행자 보험]",
+        "[전용차량]"
+    ],
+    "etcTour": [
+        {
+            "_id": "682e8bf1a34dcba21d385254",
+            "title": "오키나와 중부투어",
+            "description": "<옵션 투어 : 중부 투어> 9시출발, 4인이상 출발가능, 약 7시간 소요",
+            "info_list": [
+                {
+                    "_id": "682e8bf1a34dcba21d385255",
+                    "label": "요금",
+                    "value": "성인 : 21,000일본엔 \/  아동 : 21,000일본엔 \/  유아 : 0일본엔"
+                },
+                {
+                    "_id": "682e8bf1a34dcba21d385256",
+                    "label": "소요시간",
+                    "value": "7시간"
+                },
+                {
+                    "_id": "682e8bf1a34dcba21d385257",
+                    "label": "대체일정",
+                    "value": "일정 불가시 자유일정으로 진행"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/dcfd7e69-d289-41ff-b468-3482343851c1.jpg"
+        }
+    ],
+    "description_images": [
+        "https:\/\/tourdbzone.b-cdn.net\/description\/456d67d5-054e-4c84-8697-43e60e4fffe5.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/b0acee5d-fee0-44a4-9331-d12779fe3e67.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/6553d78d-f8ad-4229-9677-8cb6d43e3764.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/8fbfeb71-8684-4821-a282-d9831a98bf3f.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/c61afc7a-4432-4727-a871-5ecd7977c148.jpg"
+    ],
+    "featured": false
+}

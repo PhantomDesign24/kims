@@ -1,0 +1,49 @@
+{
+    "tourReviews": [],
+    "_id": "67fb71b802b6bca4496721ad",
+    "imgs": [
+        "https:\/\/tourdbzone.b-cdn.net\/product\/42d73f43-c7a0-4809-bcf8-9600fb540948.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/02b3745b-15bd-4262-9092-5e2758b1ddc6.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/68367649-3cc5-4c8f-bfe3-6d9c7e9b384f.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/37a6c7d1-1288-49b7-a0fb-b68b7d7a178b.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/bc9ab377-2cbd-4718-a36b-135f294e5195.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/4e8862bf-ceae-453f-b511-349a0001ef0b.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/4defa866-e54f-411c-a7d4-bfcd8b8ce6cc.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/7ac5770d-fbe5-4983-8bc7-f72af19f5ae3.jpg"
+    ],
+    "title": "[싱가포르] OZ 왕복항공권 ONLY  5일",
+    "price": 729000,
+    "price_k": 729000,
+    "price_b": 150000,
+    "category": [
+        "해외여행",
+        "동남아",
+        "싱가포르"
+    ],
+    "transportation": [],
+    "meal": [],
+    "tourism": [],
+    "stay": [],
+    "insurance": [
+        "여행자보험이 적용되지 않는 상품입니다."
+    ],
+    "included_text": [
+        "[왕복항공권]",
+        "[유류할증료] 유류할증료는 국제 유가 및 IATA국제항공수송협회의 공시 환율에 따라 매월변동됩니다.  &nbsp;변동에 따라 추가요금이 발생될 수 있으며, 추가요금 발생의 경우 해피콜시 안내드립니다.",
+        "[TAX]"
+    ],
+    "excluded_text": [
+        "[왕복항공권]",
+        "[유류할증료] 유류할증료는 국제 유가 및 IATA국제항공수송협회의 공시 환율에 따라 매월변동됩니다.  &nbsp;변동에 따라 추가요금이 발생될 수 있으며, 추가요금 발생의 경우 해피콜시 안내드립니다.",
+        "[TAX]"
+    ],
+    "etcTour": [],
+    "description_images": [
+        "https:\/\/tourdbzone.b-cdn.net\/description\/e513a3c0-822f-4d99-8185-95c233f1c5e2.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/aa9bd87f-b446-4b78-b4a6-a7207ba2572a.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/cb9d0600-812d-45ad-86ef-f4e694883340.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/7e4df6f6-e231-4e87-9e49-e89d8a662698.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/daa78cf4-6ef1-4962-aa8b-1452ed58cce9.jpg"
+    ],
+    "featured": false
+}

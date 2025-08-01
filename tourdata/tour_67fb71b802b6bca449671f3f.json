@@ -1,0 +1,114 @@
+{
+    "tourReviews": [],
+    "_id": "67fb71b802b6bca449671f3f",
+    "imgs": [
+        "https:\/\/tourdbzone.b-cdn.net\/product\/79b30750-6e8d-456b-82d3-24453061836d.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/667f1c53-3d98-48a6-a824-1e53ca0778ad.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/ef4cfe56-1d8e-4884-a05f-6ab4775589e4.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/ca3c2f00-3fff-4e4d-8ad4-2c374d41ba36.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/20602d05-6b03-4c8f-92d7-057fa4c2d9d8.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/25994f6e-0a29-468c-b0a0-d138e927980b.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/aa2b9a16-ca7a-47c1-999c-9087e9616ce7.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/06382db1-b65c-4f95-b1bf-b52f4d5c1ce3.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/85cf1e58-51fa-423a-be6b-492c36f48553.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/8c269581-6d8d-4908-8f0d-79bd806d8b5d.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/8b23ec6b-88f1-4968-bad6-f10424ed81a4.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/8eedaa30-3de6-4ee3-af0b-131bff2a0129.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/b75fe467-4e2f-45b2-9985-39951e5fae71.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/fd4c2005-69ec-4dfd-bf04-73582a07e4d1.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/c6c7a0b1-e1b8-4f08-84f1-6c1a479f98f7.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/6e726b4d-9de1-4985-8007-8913fc0519a4.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/50b93287-0958-4f36-815a-2719715582c5.jpg"
+    ],
+    "title": "[반자유][스페인 일주 9일] #반자유#공항픽업#가이드투어",
+    "price": 2990000,
+    "price_k": 2790000,
+    "price_b": 0,
+    "category": [
+        "자유여행",
+        "유럽",
+        "스페인\/포르투칼"
+    ],
+    "transportation": [
+        "🛫 대한항공 or 아시아나 : 실시간 항공 예약으로 기본운임 마감시 변동될수 있으며, 리턴 변경 및 추가 가능 합니다."
+    ],
+    "meal": [],
+    "tourism": [
+        "🎨 가우디 투어  : 스페인의 거장 '가우디' 의 숨결을  느껴볼 수 있는 투어",
+        "💃 세비야 시내투어 오전반일  : 스페인 역사의 중심지, 세비야 시내를 구석구석 둘러볼 수 있는 투어"
+    ],
+    "stay": [
+        "🏰 준특급(일급), 준급호텔 : 전 일정 시내중심, 조식 포함, 가성비 좋은 호텔로 진행 됩니다."
+    ],
+    "insurance": [
+        "해외 여행자보험(최대1억원\/DB손해보험)"
+    ],
+    "included_text": [
+        "[왕복항공권]및 유류할증료 , 항공 TAX",
+        "[일정표상의 숙박]전 일정 시내 중심 준급 호텔",
+        "[일정표상의 식사]전 일정 호텔 조식 서비스",
+        "[중간구간 교통]바르셀로나-&gt;그라나다 구간항공 \/ 그라나다-&gt;세비야 구간버스 \/ 세비야-&gt;마드리드-&gt;바르셀로나 구간열차 2등석",
+        "[공항\/숙소 픽업] 바르셀로나 공항 -&gt;호텔 전용차량 픽업서비스",
+        "[자유일정 시 가이드 서비스]바르셀로나 가우디 한국인 가이드 투어 \/ 세비야 시내 반일 투어",
+        "[여행자 보험]"
+    ],
+    "excluded_text": [
+        "[왕복항공권]및 유류할증료 , 항공 TAX",
+        "[일정표상의 숙박]전 일정 시내 중심 준급 호텔",
+        "[일정표상의 식사]전 일정 호텔 조식 서비스",
+        "[중간구간 교통]바르셀로나-&gt;그라나다 구간항공 \/ 그라나다-&gt;세비야 구간버스 \/ 세비야-&gt;마드리드-&gt;바르셀로나 구간열차 2등석",
+        "[공항\/숙소 픽업] 바르셀로나 공항 -&gt;호텔 전용차량 픽업서비스",
+        "[자유일정 시 가이드 서비스]바르셀로나 가우디 한국인 가이드 투어 \/ 세비야 시내 반일 투어",
+        "[여행자 보험]"
+    ],
+    "etcTour": [
+        {
+            "_id": "682e8b97a34dcba21d383c54",
+            "title": "세비야 시내투어 오전반일",
+            "description": "황금의 탑+세비야 알카사르 오렌지정원 → 산타크루즈(유대인) 지구 → 스페인광장 → 대성당과 알카사르 외부설명",
+            "info_list": [
+                {
+                    "_id": "682e8b97a34dcba21d383c55",
+                    "label": "요금",
+                    "value": "성인 : 50,000KRW \/  아동 : 50,000KRW \/  유아 : 0KRW"
+                },
+                {
+                    "_id": "682e8b97a34dcba21d383c56",
+                    "label": "소요시간",
+                    "value": "약 3시간"
+                },
+                {
+                    "_id": "682e8b97a34dcba21d383c57",
+                    "label": "대체일정",
+                    "value": ""
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/42ff5922-51b3-4077-8c5c-48495ffd3c10.jpg"
+        },
+        {
+            "_id": "682e8b97a34dcba21d383c58",
+            "title": "그라나다 알함브라 궁전투어(입장료포함) 오전or오후",
+            "description": "정의의 문 → 알카사바 → 카를로스 5세 궁전 → 나사리 궁전 → 메디나 및 파라도르 → 헤네랄리페",
+            "info_list": [
+                {
+                    "_id": "682e8b97a34dcba21d383c59",
+                    "label": "요금",
+                    "value": "성인 : 105,000KRW \/  아동 : 105,000KRW \/  유아 : 0KRW"
+                },
+                {
+                    "_id": "682e8b97a34dcba21d383c5a",
+                    "label": "소요시간",
+                    "value": "약 4시간"
+                },
+                {
+                    "_id": "682e8b97a34dcba21d383c5b",
+                    "label": "대체일정",
+                    "value": ""
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/81a12fe5-9f24-46f8-8746-1ab093d88592.jpg"
+        }
+    ],
+    "description_images": [],
+    "featured": false
+}

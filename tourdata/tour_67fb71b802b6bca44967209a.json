@@ -1,0 +1,59 @@
+{
+    "tourReviews": [],
+    "_id": "67fb71b802b6bca44967209a",
+    "imgs": [
+        "https:\/\/tourdbzone.b-cdn.net\/product\/779babb4-ae0a-4e57-8314-9d1fe9d6138f.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/337d21a3-fc2f-43a4-9cb9-b866e31cccc0.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/b578acb0-522e-4ef4-8ab2-5a19968df392.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/626a6e5c-cf3f-4e0a-8b2f-b2d0c8487803.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/a591dec1-2a5f-4123-b186-8ca4699a96e6.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/ad0e2835-8284-4eac-840b-41c2040af182.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/251df722-6a70-4789-9e6b-bb0a79019e50.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/053fb742-8600-4a0b-b694-012d71764ede.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/70995650-1ef1-4d7a-8512-a1a07144589c.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/9fef4054-a786-4584-b5ec-9f57b29a684b.jpg"
+    ],
+    "title": "[홈앤쇼핑][부산출발 마츠야마][자유여행] 매력만점 고즈넉한 소도시 여행 ♥ 마쓰야마 자유여행 3일#시내호텔2박 [조식포함] #무료송영 에어텔",
+    "price": 859000,
+    "price_k": 859000,
+    "price_b": 150000,
+    "category": [
+        "지방출발",
+        "일본(부산출발)",
+        "마츠야마"
+    ],
+    "transportation": [
+        "에어부산 : 김해국제공항 <-> 마쓰야마 국제공항 에어부산 이용"
+    ],
+    "meal": [
+        "★예약자 특전★ 전일정 조식 무료 포함!! : 자유여행 예약자에 한함"
+    ],
+    "tourism": [],
+    "stay": [
+        "오카이도 시내 호텔 (비스타 또는 도큐레이 호텔) : 세미더블 2인1실 사용 조건 \/ 출발 2~3일전 확정 예정"
+    ],
+    "insurance": [
+        "해외 여행자보험(최대1억원\/KB손해보험)"
+    ],
+    "included_text": [
+        "[왕복항공권]",
+        "[TAX]",
+        "[제세공과금]",
+        "[현지공항세]",
+        "[유류할증료]",
+        "[일정표상의 숙박]",
+        "[여행자 보험]"
+    ],
+    "excluded_text": [
+        "[왕복항공권]",
+        "[TAX]",
+        "[제세공과금]",
+        "[현지공항세]",
+        "[유류할증료]",
+        "[일정표상의 숙박]",
+        "[여행자 보험]"
+    ],
+    "etcTour": [],
+    "description_images": [],
+    "featured": false
+}

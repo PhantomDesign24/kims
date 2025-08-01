@@ -1,0 +1,104 @@
+{
+    "tourReviews": [],
+    "_id": "67fb71b802b6bca44967211d",
+    "imgs": [
+        "https:\/\/tourdbzone.b-cdn.net\/product\/93d2e082-e7ce-4a3e-97ce-033af1acd083.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/049925f1-fc02-4c32-883f-ed2147df8b81.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/87378d62-7ebe-445d-95e6-321d3e5426ac.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/61560753-5e20-4ba5-8b57-edb523783f11.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/64012211-0db6-485f-958d-44449d19fbb4.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/fd35fd9f-6f0c-4898-80f7-9efc3088a165.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/ced4b7dd-5e6d-4ecb-a1c4-6ec33f31169e.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/076d4c5a-234b-4e9b-9423-55095861fd69.jpg"
+    ],
+    "title": "[김포출발\/8인행사]대만 타이페이 예류 스펀 지우펀 타이페이101 2박3일",
+    "price": 1049000,
+    "price_k": 1049000,
+    "price_b": 150000,
+    "category": [
+        "해외여행",
+        "대만\/홍콩\/마카오",
+        "대만 타이페이"
+    ],
+    "transportation": [],
+    "meal": [
+        "타카오1972 샤브샤브 : 신선한 재료로 즐기는 대만식 샤브샤브"
+    ],
+    "tourism": [],
+    "stay": [
+        "시외 4성급 호텔 또는 동급 : 시외 4성급 호텔"
+    ],
+    "insurance": [
+        "해외 여행자보험(최대1억원\/KB손해보험)"
+    ],
+    "included_text": [
+        "[왕복항공권]",
+        "[TAX]인천공항세, 현지공항세, 관광기금, 제세공과금",
+        "[유류할증료]",
+        "[일정표상의 숙박]2인1실 기준",
+        "[일정표상의 식사]",
+        "[일정표상의 관광지 입장료]",
+        "[여행자 보험]KB손해보험",
+        "[전용차량]"
+    ],
+    "excluded_text": [
+        "[왕복항공권]",
+        "[TAX]인천공항세, 현지공항세, 관광기금, 제세공과금",
+        "[유류할증료]",
+        "[일정표상의 숙박]2인1실 기준",
+        "[일정표상의 식사]",
+        "[일정표상의 관광지 입장료]",
+        "[여행자 보험]KB손해보험",
+        "[전용차량]"
+    ],
+    "etcTour": [
+        {
+            "_id": "682e8c21a34dcba21d3867b0",
+            "title": "서문정시티투어",
+            "description": "대만에서 가장 번화한 대만의 명동거리 관광 및 자유시간 + 망고빙수 시식",
+            "info_list": [
+                {
+                    "_id": "682e8c21a34dcba21d3867b1",
+                    "label": "요금",
+                    "value": "성인 : 20USD \/  아동 : 20USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8c21a34dcba21d3867b2",
+                    "label": "소요시간",
+                    "value": "약 60분 소요"
+                },
+                {
+                    "_id": "682e8c21a34dcba21d3867b3",
+                    "label": "대체일정",
+                    "value": "근처 자유시간(가이드 미동행)"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/4b38dfb7-a78c-4c1f-bb44-8fcf53e040f3.jpg"
+        },
+        {
+            "_id": "682e8c21a34dcba21d3867b4",
+            "title": "발마사지",
+            "description": "여행의 피로를 씻어주는 시원한 발마사지입니다.",
+            "info_list": [
+                {
+                    "_id": "682e8c21a34dcba21d3867b5",
+                    "label": "요금",
+                    "value": "성인 : 30USD \/  아동 : 30USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8c21a34dcba21d3867b6",
+                    "label": "소요시간",
+                    "value": "약 30분 소요"
+                },
+                {
+                    "_id": "682e8c21a34dcba21d3867b7",
+                    "label": "대체일정",
+                    "value": "마사지샵 근처 자유시간(가이드 미동행)"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/f0be7e19-27b0-4cf0-9321-5249b87a49fb.jpg"
+        }
+    ],
+    "description_images": [],
+    "featured": false
+}

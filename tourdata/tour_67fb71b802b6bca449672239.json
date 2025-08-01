@@ -1,0 +1,297 @@
+{
+    "tourReviews": [],
+    "_id": "67fb71b802b6bca449672239",
+    "imgs": [
+        "https:\/\/tourdbzone.b-cdn.net\/product\/07757ec9-cc83-476c-8235-fcf8783b7d17.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/dbdfa534-c684-45ee-829f-653a11dbb2a5.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/b580d9df-e672-4360-9b84-967a3e3ace4e.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/c640d325-c47d-4494-a04e-fb5ee39fe127.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/43854697-e019-4a75-8229-303cf4a2bc14.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/710a36dd-0b35-4d05-91a9-d53991deced9.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/414401f4-24f8-48ad-8ad4-219fe0777a52.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/ee77851e-f861-4b4c-8c5d-b9d0e9cc8759.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/b65d9925-23a1-4734-8ac5-d398190c1d9d.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/605d8197-0589-4380-859c-da299f15cfe7.jpg"
+    ],
+    "title": "[천년의유산] #프놈펜+시엠립 #프놈펜시내관광 #앙코르왓 #전신마사지 1시간# 3박5일",
+    "price": 909000,
+    "price_k": 909000,
+    "price_b": 150000,
+    "category": [
+        "해외여행",
+        "동남아",
+        "캄보디아(씨엠립)"
+    ],
+    "transportation": [],
+    "meal": [],
+    "tourism": [
+        "따프롬 : 영화 '툼레이더'의 촬영지로 유명한 사원",
+        "바이욘 : 캄보디아 앙코르 유적으로, 힌두교, 불교 혼합의 사원",
+        "바푸욘 :  앙코르지역에서 세번째로 지어진 3층 구조의 사원",
+        "앙코르톰 : 큰도시라는 앙코르텀, 남문은 내부로 들어가는 문중 하나",
+        "앙코르왓 : 도시의 사원이란 뜻을 가진 12세기 초에 건립한 건물",
+        "톤레삽 호수 : 1,500명이 거주하고 있으며, 아시아에서 가장 큰호수"
+    ],
+    "stay": [
+        "JD POLMAN HOTEL & RESIDENCE : 2023년 첫 오픈한 호텔로 공항에서 약 15분 거리에 위치한 5성급 호텔",
+        "그랜드 소카라이 호텔 :",
+        "퍼시픽 호텔 앤 스파  : 또는 동급"
+    ],
+    "insurance": [
+        "해외 여행자보험(최대1억원\/KB손해보험)"
+    ],
+    "included_text": [
+        "[왕복항공권]",
+        "[TAX]",
+        "[유류할증료]유류할증료는 출발하는 월에 따라 적용되며 인하되시거나 인상되실 수있습니다.",
+        "[일정표상의 식사]",
+        "[여행자 보험]KB손해보험 1억원 여행자 보험가입",
+        "[일정표상의 숙박]숙박은 2인1실 기준입니다.",
+        "[전용차량]"
+    ],
+    "excluded_text": [
+        "[왕복항공권]",
+        "[TAX]",
+        "[유류할증료]유류할증료는 출발하는 월에 따라 적용되며 인하되시거나 인상되실 수있습니다.",
+        "[일정표상의 식사]",
+        "[여행자 보험]KB손해보험 1억원 여행자 보험가입",
+        "[일정표상의 숙박]숙박은 2인1실 기준입니다.",
+        "[전용차량]"
+    ],
+    "etcTour": [
+        {
+            "_id": "682e8c35a34dcba21d386fb8",
+            "title": "버팔로 파크",
+            "description": "물소트레킹",
+            "info_list": [
+                {
+                    "_id": "682e8c35a34dcba21d386fb9",
+                    "label": "요금",
+                    "value": "성인 : 30USD \/  아동 : 30USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8c35a34dcba21d386fba",
+                    "label": "소요시간",
+                    "value": "약 30~40분 소요"
+                },
+                {
+                    "_id": "682e8c35a34dcba21d386fbb",
+                    "label": "대체일정",
+                    "value": "차량 또는 휴게장소 대기"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/d761f162-2c04-4c4f-9513-d9a3bdd01d93.jpg"
+        },
+        {
+            "_id": "682e8c35a34dcba21d386fbc",
+            "title": "앙코르 유적 박물관",
+            "description": "크메르인의 유적의 해석을 볼수있음",
+            "info_list": [
+                {
+                    "_id": "682e8c35a34dcba21d386fbd",
+                    "label": "요금",
+                    "value": "성인 : 30USD \/  아동 : 30USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8c35a34dcba21d386fbe",
+                    "label": "소요시간",
+                    "value": "약 2시간 소요"
+                },
+                {
+                    "_id": "682e8c35a34dcba21d386fbf",
+                    "label": "대체일정",
+                    "value": "자유행동시간이며 가이드가 동행하지않습니다.(차량대기)"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/601870d3-56e5-4464-90e0-27b34da1491b.jpg"
+        },
+        {
+            "_id": "682e8c35a34dcba21d386fc0",
+            "title": "전신 마사지 2시간",
+            "description": "전신 마사지",
+            "info_list": [
+                {
+                    "_id": "682e8c35a34dcba21d386fc1",
+                    "label": "요금",
+                    "value": "성인 : 40USD \/  아동 : 40USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8c35a34dcba21d386fc2",
+                    "label": "소요시간",
+                    "value": "약 2시간 소요"
+                },
+                {
+                    "_id": "682e8c35a34dcba21d386fc3",
+                    "label": "대체일정",
+                    "value": "차량 또는 휴게장소 대기"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/00ebe609-d613-4d5b-8eee-1c5fb7c60c39.jpg"
+        },
+        {
+            "_id": "682e8c35a34dcba21d386fc4",
+            "title": "트릭아트 미술관",
+            "description": "재미와 예술이 만나는곳",
+            "info_list": [
+                {
+                    "_id": "682e8c35a34dcba21d386fc5",
+                    "label": "요금",
+                    "value": "성인 : 30USD \/  아동 : 30USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8c35a34dcba21d386fc6",
+                    "label": "소요시간",
+                    "value": "약 1시간 소요"
+                },
+                {
+                    "_id": "682e8c35a34dcba21d386fc7",
+                    "label": "대체일정",
+                    "value": "차량 또는 휴게장소 대기"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/4e9415f7-bbaf-4a6a-a936-ef1c6299b338.jpg"
+        },
+        {
+            "_id": "682e8c35a34dcba21d386fc8",
+            "title": "톤레삽호수 쪽배체험",
+            "description": "톤레삽 호수 위에 살고 있는 수상가옥",
+            "info_list": [
+                {
+                    "_id": "682e8c35a34dcba21d386fc9",
+                    "label": "요금",
+                    "value": "성인 : 30USD \/  아동 : 30USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8c35a34dcba21d386fca",
+                    "label": "소요시간",
+                    "value": "약 30분 소요"
+                },
+                {
+                    "_id": "682e8c35a34dcba21d386fcb",
+                    "label": "대체일정",
+                    "value": "차량 또는 휴게장소 대기"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/68345de2-ded9-464a-8f4e-97ea30458d7c.jpg"
+        },
+        {
+            "_id": "682e8c35a34dcba21d386fcc",
+            "title": "깜뽕블럭",
+            "description": "수상마을 깜뽕블럭",
+            "info_list": [
+                {
+                    "_id": "682e8c35a34dcba21d386fcd",
+                    "label": "요금",
+                    "value": "성인 : 50USD \/  아동 : 50USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8c35a34dcba21d386fce",
+                    "label": "소요시간",
+                    "value": "약 3시간소요"
+                },
+                {
+                    "_id": "682e8c35a34dcba21d386fcf",
+                    "label": "대체일정",
+                    "value": "차량 또는 휴게장소 대기"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/b959947a-bbf9-470a-855e-4bd638eac6a5.jpg"
+        },
+        {
+            "_id": "682e8c35a34dcba21d386fd0",
+            "title": "고베일식",
+            "description": "일식철판요리",
+            "info_list": [
+                {
+                    "_id": "682e8c35a34dcba21d386fd1",
+                    "label": "요금",
+                    "value": "성인 : 30USD \/  아동 : 30USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8c35a34dcba21d386fd2",
+                    "label": "소요시간",
+                    "value": "약 1시간소요"
+                },
+                {
+                    "_id": "682e8c35a34dcba21d386fd3",
+                    "label": "대체일정",
+                    "value": "기본 일정 내 식사로 제공됩니다."
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/2a9a1e1b-fdb1-4583-8672-9ee864750380.jpg"
+        },
+        {
+            "_id": "682e8c35a34dcba21d386fd4",
+            "title": "메콩강유람선",
+            "description": "메콩강선상유람",
+            "info_list": [
+                {
+                    "_id": "682e8c35a34dcba21d386fd5",
+                    "label": "요금",
+                    "value": "성인 : 50USD \/  아동 : 50USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8c35a34dcba21d386fd6",
+                    "label": "소요시간",
+                    "value": "약 1시간 30분"
+                },
+                {
+                    "_id": "682e8c35a34dcba21d386fd7",
+                    "label": "대체일정",
+                    "value": "기본 일정 내 식사로 제공됩니다."
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/21e6a11c-bf27-4baf-be73-c2cd3ec677da.jpg"
+        },
+        {
+            "_id": "682e8c35a34dcba21d386fd8",
+            "title": "아로마 마사지",
+            "description": "아로마 마사지",
+            "info_list": [
+                {
+                    "_id": "682e8c35a34dcba21d386fd9",
+                    "label": "요금",
+                    "value": "성인 : 70USD \/  아동 : 70USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8c35a34dcba21d386fda",
+                    "label": "소요시간",
+                    "value": "약 2시간 소요"
+                },
+                {
+                    "_id": "682e8c35a34dcba21d386fdb",
+                    "label": "대체일정",
+                    "value": "차량 또는 휴게장소 대기"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/ceb73df6-696e-4b46-a805-7bb39896f364.jpg"
+        },
+        {
+            "_id": "682e8c35a34dcba21d386fdc",
+            "title": "파레서커스",
+            "description": "화려한 퍼포먼스가 가득한 파레 서커스",
+            "info_list": [
+                {
+                    "_id": "682e8c35a34dcba21d386fdd",
+                    "label": "요금",
+                    "value": "성인 : 60USD \/  아동 : 60USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8c35a34dcba21d386fde",
+                    "label": "소요시간",
+                    "value": "1시간~1시간30분"
+                },
+                {
+                    "_id": "682e8c35a34dcba21d386fdf",
+                    "label": "대체일정",
+                    "value": "차량 또는 휴게장소 대기"
+                }
+            ],
+            "img": ""
+        }
+    ],
+    "description_images": [
+        "https:\/\/tourdbzone.b-cdn.net\/description\/48bbc4fc-0b32-4926-8dc3-89959e57e9ba.jpg"
+    ],
+    "featured": false
+}

@@ -1,0 +1,177 @@
+{
+    "tourReviews": [],
+    "_id": "67fb71b802b6bca44967216f",
+    "imgs": [
+        "https:\/\/tourdbzone.b-cdn.net\/product\/abbc5298-8835-4b4f-836c-b2116d68b3d7.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/50469965-1c40-4665-8fe2-b9b67b509529.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/bc660922-8364-40cf-a628-b340cef24529.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/09b7b798-7945-4643-95b9-1346ca871d1e.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/aca4209b-8ac3-4216-986d-7d1438478c70.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/32e80349-2857-407b-bde8-9fd858881d8d.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/d7371c85-4e6d-4d1b-a964-15f7c1bfed94.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/5d4b7bd4-bc3b-4d2d-84b8-c62e6aabfe39.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/3d7fbeb0-d895-45d8-b3bd-3b6dabcf5ac0.jpg"
+    ],
+    "title": "💓실시간항공💓️대한항공 4박5일- 괌 PIC 슈페리어 +골드패스+ 워터파크",
+    "price": 1619000,
+    "price_k": 609000,
+    "price_b": 150000,
+    "category": [
+        "해외여행",
+        "괌\/사이판\/하와이",
+        "괌"
+    ],
+    "transportation": [],
+    "meal": [
+        "괌 PIC 골드패스 : 괌 PIC 골드패스"
+    ],
+    "tourism": [],
+    "stay": [
+        "괌 PIC : 대형워터파크에 70여가지의 액티비티를 무료로 즐길 수 있는 올 인크루시브 리조트입니다."
+    ],
+    "insurance": [
+        "해외 여행자보험(최대1억원)"
+    ],
+    "included_text": [
+        "[왕복항공권]일정표상 왕복항공권",
+        "[일정표상의 숙박]괌 PIC",
+        "[일정표상의 식사]일정표상의 식사 포함",
+        "[여행자 보험]최대1억원",
+        "[유류할증료]발권일 기준",
+        "[제세공과금]"
+    ],
+    "excluded_text": [
+        "[왕복항공권]일정표상 왕복항공권",
+        "[일정표상의 숙박]괌 PIC",
+        "[일정표상의 식사]일정표상의 식사 포함",
+        "[여행자 보험]최대1억원",
+        "[유류할증료]발권일 기준",
+        "[제세공과금]"
+    ],
+    "etcTour": [
+        {
+            "_id": "682e8bfba34dcba21d385558",
+            "title": "마린크루즈",
+            "description": "아름다운 바다에서 즐기는 선상낚시, 스노클링, 돌핀와칭",
+            "info_list": [
+                {
+                    "_id": "682e8bfba34dcba21d385559",
+                    "label": "요금",
+                    "value": "성인 : 65USD \/  아동 : 50USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8bfba34dcba21d38555a",
+                    "label": "소요시간",
+                    "value": "약 4시간 30분"
+                },
+                {
+                    "_id": "682e8bfba34dcba21d38555b",
+                    "label": "대체일정",
+                    "value": "자유일정"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/637c6f05-220b-4800-9a1b-2e85e59e43bd.jpg"
+        },
+        {
+            "_id": "682e8bfba34dcba21d38555c",
+            "title": "체험다이빙",
+            "description": "아름다운 괌 바다에서 배우고 즐기는 다이빙",
+            "info_list": [
+                {
+                    "_id": "682e8bfba34dcba21d38555d",
+                    "label": "요금",
+                    "value": "성인 : 70USD \/  아동 : 70USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8bfba34dcba21d38555e",
+                    "label": "소요시간",
+                    "value": "3-4시간"
+                },
+                {
+                    "_id": "682e8bfba34dcba21d38555f",
+                    "label": "대체일정",
+                    "value": "자유일정"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/123d3c16-7abb-45a0-9ac3-bc727ca0b638.jpg"
+        },
+        {
+            "_id": "682e8bfba34dcba21d385560",
+            "title": "해양스포츠",
+            "description": "바나나보트,제트스키 등 다양한 액티비티 체험",
+            "info_list": [
+                {
+                    "_id": "682e8bfba34dcba21d385561",
+                    "label": "요금",
+                    "value": "성인 : 110USD \/  아동 : 80USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8bfba34dcba21d385562",
+                    "label": "소요시간",
+                    "value": "2-3시간"
+                },
+                {
+                    "_id": "682e8bfba34dcba21d385563",
+                    "label": "대체일정",
+                    "value": "자유일정"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/804ac15a-e331-45a7-8f2e-7213d798e4d6.jpg"
+        },
+        {
+            "_id": "682e8bfba34dcba21d385564",
+            "title": "스카이 다이브",
+            "description": "괌＆사이판 남태평양 바다에서 펼쳐지는 짜릿한 액티비티",
+            "info_list": [
+                {
+                    "_id": "682e8bfba34dcba21d385565",
+                    "label": "요금",
+                    "value": "성인 : 299USD \/  아동 : 0USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8bfba34dcba21d385566",
+                    "label": "소요시간",
+                    "value": "3-4 시간"
+                },
+                {
+                    "_id": "682e8bfba34dcba21d385567",
+                    "label": "대체일정",
+                    "value": "자유일정"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/fc27a76c-2a1d-4d98-958b-d9a640fd97da.jpg"
+        },
+        {
+            "_id": "682e8bfba34dcba21d385568",
+            "title": "별빛투어",
+            "description": "별이 아름답게 빛나는 괌의 밤하늘의 추억을 만들어보세요.",
+            "info_list": [
+                {
+                    "_id": "682e8bfba34dcba21d385569",
+                    "label": "요금",
+                    "value": "성인 : 55USD \/  아동 : 55USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8bfba34dcba21d38556a",
+                    "label": "소요시간",
+                    "value": "약 2시간"
+                },
+                {
+                    "_id": "682e8bfba34dcba21d38556b",
+                    "label": "대체일정",
+                    "value": "자유일정"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/ac9a5d94-62f1-46d5-98e5-fbcea763bda6.jpg"
+        }
+    ],
+    "description_images": [
+        "https:\/\/tourdbzone.b-cdn.net\/description\/946e6baa-1e1f-4a64-af37-0b2490b2216b.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/2fe75b50-e056-4503-90cc-ba5014b20b32.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/34fd00b8-6d4c-4417-af38-1e6e064234ed.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/1c64c42c-38b5-4c33-84fa-de1ed6e3a6da.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/2e1631cb-6a59-4521-a7cb-911f409e71e8.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/625c164b-d0ba-49b4-88dc-f0a4042d594c.jpg"
+    ],
+    "featured": false
+}

@@ -1,0 +1,248 @@
+{
+    "tourReviews": [],
+    "_id": "67fb71b802b6bca449672060",
+    "imgs": [
+        "https:\/\/tourdbzone.b-cdn.net\/product\/2a292ae9-7b3b-45c7-be1a-8b03057d71aa.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/2797f502-f9ef-49c4-99d0-875d459b08d0.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/aef7fac5-fc6b-4e62-9404-5ce5ab00cec0.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/b51b2c6c-3af2-448b-bd51-8fa1588a0b11.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/6d1e92ef-9da1-4b16-a3c1-617c519267ec.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/c95d5dcb-6f6d-4fcd-a652-b8edb5577328.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/f77a5f79-8e60-4037-8f06-67a9e7ac1154.jpg"
+    ],
+    "title": "[부산출발\/대한항공] 상해 노쇼핑\/메리어트3연박\/백만불짜리야경\/주가각\/스타벅스리저브 3박4일",
+    "price": 519000,
+    "price_k": 519000,
+    "price_b": 150000,
+    "category": [
+        "지방출발",
+        "중국\/몽골(부산출발)",
+        "상해\/북경"
+    ],
+    "transportation": [],
+    "meal": [],
+    "tourism": [
+        "임시정부청사 : 윤봉길 의사의 의거하고 대한민국의 청사로 사용했던 곳",
+        "신텐디 : 서양식 건물들이 즐비하여 독특한 분위기를 느낄수 있는곳",
+        "남경로 : 상해 최고의 번화가이자 한국의 명동과 같은 곳",
+        "주가각 옛거리 : 동양의 베네치아. 중국의 전통가옥을 엿볼 수 있는 수향마을",
+        "우캉루맨션 : 포토존이 가득한 조계지 우캉맨션",
+        "상해 엑스포 박물관 : 전세계에서 엑스포를 주제로 한 유일한 박물관",
+        "상하이 스타벅스 리저브 : 상하이에서 가장 큰 별다방, 스타벅스 리저브 로스터리",
+        "외탄 : 황포 강변을 따라 조성된 서양식 건축물"
+    ],
+    "stay": [
+        "코트야드 바이 메리어트 호텔 또는 동급 : 2018년도 오픈한 월드체인 특급호텔이다."
+    ],
+    "insurance": [
+        "해외 여행자보험(최대1억원\/KB손해보험)"
+    ],
+    "included_text": [
+        "[왕복항공권] 일정표 상 왕복항공권 (여정변경불가)",
+        "[TAX] 김해공항세,현지공항세, 관광기금, 제세공과금",
+        "[유류할증료] 예약 당시 기준 유류할증료",
+        "[일정표상의 숙박] 시외 준5성 호텔 (2인1실 기준)",
+        "[일정표상의 식사] 일정표 상 기재된 식사",
+        "[일정표상의 관광지 입장료] 일정표 상 기재된 관광지 입장료",
+        "[여행자 보험] 최대 1억원",
+        "[전용차량] 인원 수에 맞춰 배정"
+    ],
+    "excluded_text": [
+        "[왕복항공권] 일정표 상 왕복항공권 (여정변경불가)",
+        "[TAX] 김해공항세,현지공항세, 관광기금, 제세공과금",
+        "[유류할증료] 예약 당시 기준 유류할증료",
+        "[일정표상의 숙박] 시외 준5성 호텔 (2인1실 기준)",
+        "[일정표상의 식사] 일정표 상 기재된 식사",
+        "[일정표상의 관광지 입장료] 일정표 상 기재된 관광지 입장료",
+        "[여행자 보험] 최대 1억원",
+        "[전용차량] 인원 수에 맞춰 배정"
+    ],
+    "etcTour": [
+        {
+            "_id": "682e8bd2a34dcba21d384410",
+            "title": "황포강 유람선",
+            "description": "유럽에 와 있는 듯한 느낌을 주는 황포강에서의 유람",
+            "info_list": [
+                {
+                    "_id": "682e8bd2a34dcba21d384411",
+                    "label": "요금",
+                    "value": "성인 : 40USD \/  아동 : 40USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8bd2a34dcba21d384412",
+                    "label": "소요시간",
+                    "value": "약60분"
+                },
+                {
+                    "_id": "682e8bd2a34dcba21d384413",
+                    "label": "대체일정",
+                    "value": "황포강 유람산 부두 쪽 외탄 자유시간"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/96c29ba8-cc68-4c73-9ca9-50ef54c3852b.jpg"
+        },
+        {
+            "_id": "682e8bd2a34dcba21d384414",
+            "title": "발마사지(50분, ※매너팁 별도)",
+            "description": "여행의 피로를 싹 풀어주는 발마사지  (50분, ※매너팁 별도)",
+            "info_list": [
+                {
+                    "_id": "682e8bd2a34dcba21d384415",
+                    "label": "요금",
+                    "value": "성인 : 30USD \/  아동 : 30USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8bd2a34dcba21d384416",
+                    "label": "소요시간",
+                    "value": ""
+                },
+                {
+                    "_id": "682e8bd2a34dcba21d384417",
+                    "label": "대체일정",
+                    "value": "마사지 샵 로비에서 대기"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/5866d235-0c2d-49a4-bf97-6c84625c612b.jpg"
+        },
+        {
+            "_id": "682e8bd2a34dcba21d384418",
+            "title": "발+전신마사지 (90분, ※ 매너팁 별도)",
+            "description": "여행의 피로를 싹~",
+            "info_list": [
+                {
+                    "_id": "682e8bd2a34dcba21d384419",
+                    "label": "요금",
+                    "value": "성인 : 50USD \/  아동 : 50USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8bd2a34dcba21d38441a",
+                    "label": "소요시간",
+                    "value": "약 90분"
+                },
+                {
+                    "_id": "682e8bd2a34dcba21d38441b",
+                    "label": "대체일정",
+                    "value": "주변 자유 시간(가이드 미동행)"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/c7c3579f-3fd3-4bdd-8020-26317dfaedfa.jpg"
+        },
+        {
+            "_id": "682e8bd2a34dcba21d38441c",
+            "title": "주가각 뱃놀이+과식원\/4인이상",
+            "description": "나룻배를 타고 즐기는 주가각 수향마을",
+            "info_list": [
+                {
+                    "_id": "682e8bd2a34dcba21d38441d",
+                    "label": "요금",
+                    "value": "성인 : 20USD \/  아동 : 20USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8bd2a34dcba21d38441e",
+                    "label": "소요시간",
+                    "value": "약40분"
+                },
+                {
+                    "_id": "682e8bd2a34dcba21d38441f",
+                    "label": "대체일정",
+                    "value": "주가각 수향마을 자유 시간"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/870c76f4-d6ef-4b75-82ed-ae2bf87f31ac.jpg"
+        },
+        {
+            "_id": "682e8bd2a34dcba21d384420",
+            "title": "예원(월요일휴식)",
+            "description": "옛모습 그대로 남아있는 가장 오래된 목조건물인 도심속의 전통정원",
+            "info_list": [
+                {
+                    "_id": "682e8bd2a34dcba21d384421",
+                    "label": "요금",
+                    "value": "성인 : 30USD \/  아동 : 30USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8bd2a34dcba21d384422",
+                    "label": "소요시간",
+                    "value": "약60분"
+                },
+                {
+                    "_id": "682e8bd2a34dcba21d384423",
+                    "label": "대체일정",
+                    "value": "주변 자유시간 (가이드 미동행)"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/2d1c163c-849e-4874-ab64-41f6eb5b2e6b.jpg"
+        },
+        {
+            "_id": "682e8bd2a34dcba21d384424",
+            "title": "무비타운",
+            "description": "암살, 밀정 등 영화촬영지로 활용된 곳입니다.",
+            "info_list": [
+                {
+                    "_id": "682e8bd2a34dcba21d384425",
+                    "label": "요금",
+                    "value": "성인 : 50USD \/  아동 : 50USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8bd2a34dcba21d384426",
+                    "label": "소요시간",
+                    "value": ""
+                },
+                {
+                    "_id": "682e8bd2a34dcba21d384427",
+                    "label": "대체일정",
+                    "value": ""
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/c9f233de-bb45-4d74-bd15-3343a75aa243.jpg"
+        },
+        {
+            "_id": "682e8bd2a34dcba21d384428",
+            "title": "천고정쇼 (일반석)",
+            "description": "상해와 중국 전통이야기를 현대 기술과 쇼를 접목한 공연입니다.",
+            "info_list": [
+                {
+                    "_id": "682e8bd2a34dcba21d384429",
+                    "label": "요금",
+                    "value": "성인 : 50USD \/  아동 : 50USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8bd2a34dcba21d38442a",
+                    "label": "소요시간",
+                    "value": "약90분"
+                },
+                {
+                    "_id": "682e8bd2a34dcba21d38442b",
+                    "label": "대체일정",
+                    "value": "천고정 옆 황포강 강변에서 자유시간"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/1cfeb141-a249-49c4-b732-2f17719574fd.jpg"
+        },
+        {
+            "_id": "682e8bd2a34dcba21d38442c",
+            "title": "동방명주타워+역사박물관",
+            "description": "상해의 대표적인 랜드마크로 전경을 감상할수 있는 전망대와 역사박물관 관광",
+            "info_list": [
+                {
+                    "_id": "682e8bd2a34dcba21d38442d",
+                    "label": "요금",
+                    "value": "성인 : 50USD \/  아동 : 50USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8bd2a34dcba21d38442e",
+                    "label": "소요시간",
+                    "value": "약60분"
+                },
+                {
+                    "_id": "682e8bd2a34dcba21d38442f",
+                    "label": "대체일정",
+                    "value": "주변 자유시간"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/492f3540-c877-48d4-aa05-143d74918454.jpg"
+        }
+    ],
+    "description_images": [],
+    "featured": false
+}

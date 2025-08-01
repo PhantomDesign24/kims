@@ -1,0 +1,81 @@
+{
+    "tourReviews": [],
+    "_id": "67fb71b802b6bca44967212b",
+    "imgs": [
+        "https:\/\/tourdbzone.b-cdn.net\/product\/8c06d339-f716-4b4c-b441-b6281eb06f67.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/b8b52057-23dd-43d2-8f6d-4212f68acef4.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/8c750465-e9d4-4a69-8878-6d0febcac121.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/e559e548-477b-4320-b687-d73b1c4cdbba.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/73cba037-48ad-4783-b474-10f256e020af.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/9c5fe8e9-8cda-4f70-8d24-cc3e7346cfb3.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/0d1d46f3-f6ed-455a-80c8-ec89e79eed79.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/a1480a30-770f-41c6-8bfa-fc9e31457690.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/1bd0935a-dee3-4ad7-b0af-78ccc1fe5945.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/85027459-1d6e-4bbd-9afb-2d2d238cd9a1.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/47f0222c-7659-4e8a-9c3d-328a4ec42544.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/7eb8c309-1993-481d-afe1-a22a21a2a978.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/91156527-a4ba-40f6-a304-b77d8b286e82.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/4a446e1c-2df3-4948-b3fd-f31a59ef3968.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/4d208a93-f724-489b-801d-7d9e38ee8280.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/ece56d8a-f51c-4993-831d-ffed093aa565.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/42665d09-8598-4ba1-8e95-e1c642a4461c.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/94c8c0a6-b758-4ca1-865d-b8ac0fb7ce46.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/5f6ccad8-a21c-47a0-962e-3dec7ed411f9.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/1cf41637-9ee1-47c1-8251-790a78ffef69.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/5d353c8e-a1ac-4d39-84ed-3c0fffdeb24c.jpg"
+    ],
+    "title": "[2명출발\/노쇼핑\/노옵션\/노팁] 북해도4일 #삿포로#오타루#비에이#삿포로3연박",
+    "price": 999000,
+    "price_k": 999000,
+    "price_b": 100000,
+    "category": [
+        "해외여행",
+        "일본",
+        "북해도\/아오모리"
+    ],
+    "transportation": [],
+    "meal": [],
+    "tourism": [
+        "오도리 공원 : 눈축제로 유명한 북해도 최대의 시민공원",
+        "기타이치 가라스무라 : 일본 전통 유리 공예 공방으로 이루어진 거리",
+        "오타루 오르골당 : 천상의 소리로 가득 차 있는 일본 최대 규모의 오르골 전시장",
+        "오타루 운하 : 오타루의 랜드마크",
+        "아오이이케 : 화산재 성분이 섞여 청푸른 빛을 뿜어내는 신비로운 호수",
+        "흰수염폭포 : 비에이 강에서 바위 표면을 타고 흘러내리는 모습이 하얀 수염과 같은 폭포",
+        "지다이무라 : 에도시대의 모습을 그대로 재현해 놓은 곳",
+        "노보리베츠 지옥계곡 : 지옥을 연상 시키게 하는 지옥계곡"
+    ],
+    "stay": [
+        "라이포트 삿포로  : 삿포로시의 중심에 위치해, 지하철 나카지마 공원역에서 도보 3분"
+    ],
+    "insurance": [
+        "해외 여행자보험(최대1억원\/KB손해보험)"
+    ],
+    "included_text": [
+        "[왕복항공권]",
+        "[TAX]",
+        "[현지공항세]",
+        "[유류할증료]",
+        "[인천공항세]",
+        "[일정표상의 숙박]2인1실 기준",
+        "[일정표상의 식사]",
+        "[일정표상의 관광지 입장료]",
+        "[여행자 보험]",
+        "[전용차량]"
+    ],
+    "excluded_text": [
+        "[왕복항공권]",
+        "[TAX]",
+        "[현지공항세]",
+        "[유류할증료]",
+        "[인천공항세]",
+        "[일정표상의 숙박]2인1실 기준",
+        "[일정표상의 식사]",
+        "[일정표상의 관광지 입장료]",
+        "[여행자 보험]",
+        "[전용차량]"
+    ],
+    "etcTour": [],
+    "description_images": [],
+    "featured": false
+}

@@ -1,0 +1,79 @@
+{
+    "tourReviews": [],
+    "_id": "67fb71b802b6bca449672138",
+    "imgs": [
+        "https:\/\/tourdbzone.b-cdn.net\/product\/854207a5-7d8f-4de0-9777-ae61ad234d1d.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/8cb9aba0-122f-4cd0-8579-569374e1f72c.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/b9f39942-a838-4e86-87ef-a6fe29b569cc.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/7f346b09-15cf-4cff-9403-3552d897b66c.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/a31cc141-a5ac-413a-a929-3f5a06ec1108.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/7b0a0181-765d-4e65-8579-fbf7b5f57cd3.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/b91ed954-7131-41b2-b1db-195a44916115.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/b793e175-9eec-495e-a222-a8612e5d5699.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/bfa169fb-f9d3-4c8c-b64d-107d3d435567.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/7e576f2a-cc91-42b2-ad94-edf0936a0050.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/6225b06c-db64-4d66-aea7-057fc762cd54.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/829a6602-39db-4c45-94d2-88be111a9802.jpg"
+    ],
+    "title": "▶출발확정◀큐슈 3일 #名品료칸 #특급힐튼 #카이세키 #야나가와뱃놀이 #후쿠오카",
+    "price": 1149000,
+    "price_k": 1149000,
+    "price_b": 100000,
+    "category": [
+        "해외여행",
+        "일본",
+        "큐슈"
+    ],
+    "transportation": [
+        "티웨이항공 : 인천 <->후쿠오카 티웨이항공 이용"
+    ],
+    "meal": [
+        "카이세키 : 일본 전통 요리중 하나인 가이세키(1일차 온천호텔 숙박시)",
+        "힐튼 씨호크 호텔 조식 : 힐튼에서 먹는 푸짐한 호텔 조식",
+        "모츠나베정식 : 후쿠오카의 명물, 담백하고 고소한 대창전골인 모츠나베"
+    ],
+    "tourism": [
+        "가마도 지옥 : 오이타현 벳푸 온천 중 한 곳",
+        "유노하나 유황재배지 : 명반온천지구의 전통유황재배지",
+        "긴린 호수 : 유후인의 상징 긴린호수",
+        "유후인 민예촌 거리 : 오이타현 중앙부에 자리 잡고 있는 작은 온천 마을",
+        "다자이후덴만구 : 학문의 신 스가와라미치자네 공을 모시는 신사",
+        "야나가와 뱃놀이 체험 : ★포토스팟!★ 일본의 베니스 야나가와 뱃놀이 체험 (약 30분 소요)",
+        "라라포트 : 대형 건담 모형이 있는 종합쇼핑몰",
+        "지온노타키 : 이무기가 살고 있다는 전설이 있는 폭포"
+    ],
+    "stay": [
+        "힐튼 후쿠오카 씨호크 또는 동급 (더블 또는 트윈 2인 1실) : 후쿠오카 특급호텔 기준 \/ 트윈 OR 더블룸 기준 (랜덤배정)",
+        "코코노에 류센카쿠 또는 동급(2인1실) : 온천 이용 가능한 호텔 \/ 화실 기준"
+    ],
+    "insurance": [
+        "해외 여행자보험(최대1억원\/KB손해보험)"
+    ],
+    "included_text": [
+        "[왕복항공권]",
+        "[TAX]",
+        "[제세공과금]",
+        "[유류할증료]",
+        "[인천공항세]",
+        "[일정표상의 숙박]2인1실기준(3인실 가능\/ 단, 양실일 경우 엑스트라베드 추가이며 화실일 경우 침구 추가제공됨)",
+        "[일정표상의 식사]",
+        "[일정표상의 관광지 입장료]",
+        "[여행자 보험]",
+        "[전용차량]"
+    ],
+    "excluded_text": [
+        "[왕복항공권]",
+        "[TAX]",
+        "[제세공과금]",
+        "[유류할증료]",
+        "[인천공항세]",
+        "[일정표상의 숙박]2인1실기준(3인실 가능\/ 단, 양실일 경우 엑스트라베드 추가이며 화실일 경우 침구 추가제공됨)",
+        "[일정표상의 식사]",
+        "[일정표상의 관광지 입장료]",
+        "[여행자 보험]",
+        "[전용차량]"
+    ],
+    "etcTour": [],
+    "description_images": [],
+    "featured": false
+}

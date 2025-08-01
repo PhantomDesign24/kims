@@ -1,0 +1,196 @@
+{
+    "tourReviews": [],
+    "_id": "67fb71b802b6bca449672039",
+    "imgs": [],
+    "title": "[부산출발]#나트랑 #달랏 #2명이상출발 #3박5일 #나트랑&달랏의 모든 것👍",
+    "price": 559000,
+    "price_k": 559000,
+    "price_b": 150000,
+    "category": [
+        "지방출발",
+        "동남아(부산출발)",
+        "대구출발",
+        "청주출발",
+        "나트랑\/달랏"
+    ],
+    "transportation": [],
+    "meal": [],
+    "tourism": [
+        "포나가르 사원 : 캄보디아의 앙코르와트 축소판 포나가르사원",
+        "롱선사 : 14M의 거대한 백불상이 있는 불교사원 롱선사",
+        "크레이지하우스 : 10대 건축물 중 하나인 크레이지하우스 관광",
+        "달랏 쓰엉흐엉호수 : 달랏 시내 중심에 있는 호수",
+        "바오다이황제별장 : 응우옌왕조의 마지막황제인 바오다이왕의 여름별장",
+        "죽림선원 : 달랏에서 가장 큰 사원으로 수행을 하는 곳",
+        "다딴라폭포 : 선녀들의 비밀 호수 다딴라폭포 관광",
+        "달랏기차역 : 사진핫플 달랏기차역",
+        "달랏 야시장 : 낮과는 다르게 시끌벅적하게 활기를 띄는 야시장"
+    ],
+    "stay": [
+        "리갈리아골드호텔 또는 동급 : 리게일리어 골드 호텔에 머무는 동안 최고의 편안함을 누려보세요. 도시 중심에 위치하고 있어 나트랑 \/ 나짱의 모든 매력을 둘러보기 편리합니다.",
+        "사이공달랏 호텔 또는 동급(4성) : 달랏 시내 중심지에 자리하고 있는 호텔"
+    ],
+    "insurance": [
+        "해외 여행자보험(최대1억원\/KB손해보험)"
+    ],
+    "included_text": [
+        "[왕복항공권]",
+        "[TAX]",
+        "[일정표상의 숙박]",
+        "[일정표상의 식사]",
+        "[일정표상의 관광지 입장료]",
+        "[여행자 보험]",
+        "[전용차량]"
+    ],
+    "excluded_text": [
+        "[왕복항공권]",
+        "[TAX]",
+        "[일정표상의 숙박]",
+        "[일정표상의 식사]",
+        "[일정표상의 관광지 입장료]",
+        "[여행자 보험]",
+        "[전용차량]"
+    ],
+    "etcTour": [
+        {
+            "_id": "682e8bc9a34dcba21d3840c2",
+            "title": "천국의계단",
+            "description": "천국의계단",
+            "info_list": [
+                {
+                    "_id": "682e8bc9a34dcba21d3840c3",
+                    "label": "요금",
+                    "value": "성인 : 30USD \/  아동 : 30USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8bc9a34dcba21d3840c4",
+                    "label": "소요시간",
+                    "value": "약 1시간"
+                },
+                {
+                    "_id": "682e8bc9a34dcba21d3840c5",
+                    "label": "대체일정",
+                    "value": "주변 대기 및 버스대기"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/f77c3f87-b3ce-4bda-8ef6-59b941f0a8da.jpg"
+        },
+        {
+            "_id": "682e8bc9a34dcba21d3840c6",
+            "title": "나트랑 야간시티투어",
+            "description": "나트랑 야간시티투어(야시장+씨클로+맥주+피자)",
+            "info_list": [
+                {
+                    "_id": "682e8bc9a34dcba21d3840c7",
+                    "label": "요금",
+                    "value": "성인 : 60USD \/  아동 : 60USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8bc9a34dcba21d3840c8",
+                    "label": "소요시간",
+                    "value": "90분"
+                },
+                {
+                    "_id": "682e8bc9a34dcba21d3840c9",
+                    "label": "대체일정",
+                    "value": "주변 대기 및 차량대기"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/311b653c-18bc-403d-a23e-bbc21e0b5c51.jpg"
+        },
+        {
+            "_id": "682e8bc9a34dcba21d3840ca",
+            "title": "쑤엉후언마차투어",
+            "description": "달랏 최대 인공호에서 멋진 야경과 마차",
+            "info_list": [
+                {
+                    "_id": "682e8bc9a34dcba21d3840cb",
+                    "label": "요금",
+                    "value": "성인 : 40USD \/  아동 : 40USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8bc9a34dcba21d3840cc",
+                    "label": "소요시간",
+                    "value": "30분"
+                },
+                {
+                    "_id": "682e8bc9a34dcba21d3840cd",
+                    "label": "대체일정",
+                    "value": "버스대기"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/c86229cb-2c76-4c8d-a244-34045af81448.jpg"
+        },
+        {
+            "_id": "682e8bc9a34dcba21d3840ce",
+            "title": "달랏 관광열차(편도)",
+            "description": "베트남에서 가장 오래된 기차역에서 엔티크한 기차 탑승(편도기준)",
+            "info_list": [
+                {
+                    "_id": "682e8bc9a34dcba21d3840cf",
+                    "label": "요금",
+                    "value": "성인 : 30USD \/  아동 : 30USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8bc9a34dcba21d3840d0",
+                    "label": "소요시간",
+                    "value": "30분"
+                },
+                {
+                    "_id": "682e8bc9a34dcba21d3840d1",
+                    "label": "대체일정",
+                    "value": "주변 대기 및 버스대기"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/552671f8-b97e-4374-99bc-4c9a0d2e94b2.jpg"
+        },
+        {
+            "_id": "682e8bc9a34dcba21d3840d2",
+            "title": "VIP 스파",
+            "description": "VIP 스파",
+            "info_list": [
+                {
+                    "_id": "682e8bc9a34dcba21d3840d3",
+                    "label": "요금",
+                    "value": "성인 : 60USD \/  아동 : 60USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8bc9a34dcba21d3840d4",
+                    "label": "소요시간",
+                    "value": ""
+                },
+                {
+                    "_id": "682e8bc9a34dcba21d3840d5",
+                    "label": "대체일정",
+                    "value": ""
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/c910a2c5-56ea-4f02-9c23-f1abecd9e08c.jpg"
+        },
+        {
+            "_id": "682e8bc9a34dcba21d3840d6",
+            "title": "씨푸드+랍스터 반마리",
+            "description": "씨푸드+랍스터 반마리",
+            "info_list": [
+                {
+                    "_id": "682e8bc9a34dcba21d3840d7",
+                    "label": "요금",
+                    "value": "성인 : 80USD \/  아동 : 80USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8bc9a34dcba21d3840d8",
+                    "label": "소요시간",
+                    "value": "60분"
+                },
+                {
+                    "_id": "682e8bc9a34dcba21d3840d9",
+                    "label": "대체일정",
+                    "value": "일정표내 식사"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/fdac05a3-15de-4517-9162-c19ced07ddf0.jpg"
+        }
+    ],
+    "description_images": [],
+    "featured": false
+}

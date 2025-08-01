@@ -1,0 +1,56 @@
+{
+    "tourReviews": [],
+    "_id": "67fb71b802b6bca449671f6f",
+    "imgs": [
+        "https:\/\/tourdbzone.b-cdn.net\/product\/4d97c527-e9ba-42d5-9088-ebe7ec5655e0.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/7ca53038-bfa6-495b-b327-e3e42974b637.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/e3f6d816-ebc9-45fa-ba26-d7d2164753f2.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/66ba6d7d-47ab-4698-abcd-686a62a0bed2.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/09787a05-a1dc-4273-92a1-0b67907a3971.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/c497b595-f89a-4a61-a14d-dceb4930ed4a.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/51527026-3ca9-4663-92c9-0fe233f09a9e.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/afa0f3cf-5c92-4159-a06a-9dda2404d26f.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/f5b9fe7c-062f-4683-81dd-f2d8c860d894.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/73f8415f-2227-4374-b5c6-f943ca294499.jpg"
+    ],
+    "title": "[치앙마이자유여행] '올드시티 위치호텔' 조식포함+여행자보험 6일",
+    "price": 1209000,
+    "price_k": 1209000,
+    "price_b": 150000,
+    "category": [
+        "자유여행",
+        "태국",
+        "치앙마이"
+    ],
+    "transportation": [
+        "인천↔치앙마이 직항 \/ 저비용항공사 : 위탁수하물15㎏, 기내수하물10㎏ 포함"
+    ],
+    "meal": [],
+    "tourism": [],
+    "stay": [
+        "부리라타나 치앙마이호텔 : 치앙마이 올드 시티 내 모던st 호텔 ★ 호텔 변경 시 1인 10만원 추가 ★",
+        "더림리조트 : 치앙마이 올드시티 내 위치해 있으며, 도보로 수안독 문 및 왓 프라싱에 갈 수 있는 감성숙소"
+    ],
+    "insurance": [
+        "해외 여행자보험(최대1억원\/KB손해보험)"
+    ],
+    "included_text": [
+        "[왕복항공권]위탁수하물15㎏, 기내수하물10㎏ 포함",
+        "[TAX]환율에 따른 변동 가능",
+        "[유류할증료]유가 변동에 따른 매월 변동",
+        "[일정표상의 숙박]더림리조트 또는 올드시티위치 4성 호텔 예정",
+        "[조식]",
+        "[여행자 보험]"
+    ],
+    "excluded_text": [
+        "[왕복항공권]위탁수하물15㎏, 기내수하물10㎏ 포함",
+        "[TAX]환율에 따른 변동 가능",
+        "[유류할증료]유가 변동에 따른 매월 변동",
+        "[일정표상의 숙박]더림리조트 또는 올드시티위치 4성 호텔 예정",
+        "[조식]",
+        "[여행자 보험]"
+    ],
+    "etcTour": [],
+    "description_images": [],
+    "featured": false
+}

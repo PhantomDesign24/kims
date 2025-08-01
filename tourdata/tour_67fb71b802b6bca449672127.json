@@ -1,0 +1,120 @@
+{
+    "tourReviews": [],
+    "_id": "67fb71b802b6bca449672127",
+    "imgs": [
+        "https:\/\/tourdbzone.b-cdn.net\/product\/9cffbf54-d221-4bd3-8fb1-49ad5e676a6a.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/ab474c7a-e25a-4b27-a583-45727f8d2eb4.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/638d1465-4f8d-4c27-a9da-b84835f7d76f.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/b8fbd468-ef0d-4484-9526-5738bf4c82ca.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/abdb4b5a-daa3-4098-ae62-654f0da48747.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/7e00dd23-2b4b-4857-8479-978655eab40a.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/2bcc9f0a-760f-4225-a939-b7819951c957.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/3982fdd7-51da-43b7-9203-3d9bf336d85e.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/d905c26c-94d3-4870-88fb-15ee8af59ca7.jpg"
+    ],
+    "title": "[홍콩+마카오] 풀패키지 2박4일 #아시아나항공 #저녁출발 #빅토리아피크 #소호거리 #성바울성당 #베네시안",
+    "price": 849000,
+    "price_k": 849000,
+    "price_b": 150000,
+    "category": [
+        "해외여행",
+        "대만\/홍콩\/마카오",
+        "홍콩\/마카오"
+    ],
+    "transportation": [
+        "아시아나항공 : 스타얼라이언스 회원사인 대한민국 국적항공사"
+    ],
+    "meal": [
+        "얌차식 : 홍콩식 딤섬"
+    ],
+    "tourism": [
+        "1881헤리티지 in침사추이 : 대대적인 리노베이션을 진행한 쇼핑몰",
+        "헐리우드로드 : 벽에 다양한 그림을 볼 수 있는 개성있는 거리",
+        "소호 거리 : 길거리 예술가들의 화려한 캔버스",
+        "빅토리아 피크 : 홍콩 시내를 한번에 내려다 볼 수 있는곳",
+        "리펄스 베이 : 부유층이 사는 지역으로, 리조트가 많은 곳",
+        "마카오 핵심투어 : 성바울성당\/세나도\/베네시안리조트"
+    ],
+    "stay": [
+        "이즈 츄엔완(Hotel Ease Tsuen Wan) : 츄엔안 구에 위치, 깔끔한인테리어, 24시간 자판기 이용 가능한 호텔",
+        "홍콩 그랜드 베이뷰 호텔(Grand Bay View Hotel & Resort) : 츄엔완 구에 위치하며 멋진 일몰 풍경을 감상할 수 있는 호텔",
+        "코지 오아시스 홍콩(HOTEL COZI OASIS) : 츄엔안구 위치, 주변에 즐길거리가 많은 호텔",
+        "도르셋 쿤통 홍콩(Dorsett Kwun Tong Hong Kong) 또는 동급 : 쿤통지역에 위치, 쿤통역 도보 10분이내 근접 위치",
+        "도르셋 츄엔 완 홍콩(Dorsett Tsuen Wan Hong Kong) : 츄엔안 구의 번화한 지역에 위치, 지하철역 근접한 호텔",
+        "하버 플라자 노스 포인트(Harbour Plaza North Point) : 홍콩섬에 위치하며 지하철역이 근접해 있는 호텔",
+        "코지 하버뷰 호텔 홍콩(HOTEL COZI HARBOUR VIEW) 또는 동급 : 쿤통지역에 위치한 비즈니스 호텔"
+    ],
+    "insurance": [
+        "해외 여행자보험(최대1억원\/KB손해보험)"
+    ],
+    "included_text": [
+        "[왕복항공권]유류할증료 및 TAX",
+        "[일정표상의 숙박]2인1실 기준, 3인 예약시 엑스트라베드 추가",
+        "[일정표상의 식사]",
+        "[일정표상의 관광지 입장료]",
+        "[전용차량]인원수 비례 배정",
+        "[여행자 보험]KB손해보험(만 90세이상 제외)"
+    ],
+    "excluded_text": [
+        "[왕복항공권]유류할증료 및 TAX",
+        "[일정표상의 숙박]2인1실 기준, 3인 예약시 엑스트라베드 추가",
+        "[일정표상의 식사]",
+        "[일정표상의 관광지 입장료]",
+        "[전용차량]인원수 비례 배정",
+        "[여행자 보험]KB손해보험(만 90세이상 제외)"
+    ],
+    "etcTour": [
+        {
+            "_id": "682e8c21a34dcba21d3867b8",
+            "title": "홍콩나이트시티투어",
+            "description": "스타페리, 2층버스, 야시장관광이 포함되어있습니다.(8명 이상 진행시 가능)",
+            "info_list": [
+                {
+                    "_id": "682e8c21a34dcba21d3867b9",
+                    "label": "요금",
+                    "value": "성인 : 30USD \/  아동 : 30USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8c21a34dcba21d3867ba",
+                    "label": "소요시간",
+                    "value": "약 1시간30분 소요"
+                },
+                {
+                    "_id": "682e8c21a34dcba21d3867bb",
+                    "label": "대체일정",
+                    "value": "가이드 미동행 차량(택스 또는 버스)로 호텔 귀가"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/9a0a000f-b5ce-4691-94f1-22bfc8e1550f.jpg"
+        },
+        {
+            "_id": "682e8c21a34dcba21d3867bc",
+            "title": "윈분수쇼 + 마카오타워 + 코타이스트립 야경",
+            "description": "화려한 분수쇼와 세계10대 빌딩을 볼 수 있다.",
+            "info_list": [
+                {
+                    "_id": "682e8c21a34dcba21d3867bd",
+                    "label": "요금",
+                    "value": "성인 : 45USD \/  아동 : 45USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8c21a34dcba21d3867be",
+                    "label": "소요시간",
+                    "value": "약 1시간 30분"
+                },
+                {
+                    "_id": "682e8c21a34dcba21d3867bf",
+                    "label": "대체일정",
+                    "value": "근처 자유시간(가이드 미동행)"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/a8d6afc9-f7c5-47af-bc94-7b2ea9d17c00.jpg"
+        }
+    ],
+    "description_images": [
+        "https:\/\/tourdbzone.b-cdn.net\/description\/9a5bcf92-ba6f-4b4c-be2c-4e30f148fbc2.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/5cc19653-2f42-463f-8adb-398557ac32c7.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/9728db38-87e2-4463-a5bb-4bebbd9992a8.jpg"
+    ],
+    "featured": false
+}

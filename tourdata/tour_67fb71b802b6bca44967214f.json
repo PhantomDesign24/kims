@@ -1,0 +1,80 @@
+{
+    "tourReviews": [],
+    "_id": "67fb71b802b6bca44967214f",
+    "imgs": [
+        "https:\/\/tourdbzone.b-cdn.net\/product\/b046d5e4-8e33-4a55-bc42-59bf5033b142.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/42e2cc9a-a20e-40a6-bbe6-d7ab7ce7ea07.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/8c914ef6-bcc1-4a3c-8b8b-22f3b9968804.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/373bfa30-a768-45da-aa88-b56f0e81ec5e.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/4b3ebc26-b1ba-49a1-bc0a-0df12c3926ca.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/5fcc09b9-3374-43cd-9dac-2085319530fd.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/b96f2a79-4827-49bd-8cba-3e4397344ee2.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/1f072735-d5e7-4073-8277-3e8ca4f2f7b9.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/4038883d-a690-48f5-b9f3-c7e0df485de7.jpg"
+    ],
+    "title": "[태어난 김에 지구 반대편까지] 뉴질랜드 9일 일정 #뉴질랜드남북섬 #밀포드사운드",
+    "price": 3190000,
+    "price_k": 3090000,
+    "price_b": 500000,
+    "category": [
+        "해외여행",
+        "호주\/뉴질랜드",
+        "뉴질랜드"
+    ],
+    "transportation": [
+        "대한항공 : 국적기 이용"
+    ],
+    "meal": [
+        "양고기 바베큐  : 양고기 BBQ",
+        "스테이크 : 스테이크"
+    ],
+    "tourism": [
+        "마운트 빅토리아 : 마운트 빅토리아",
+        "데본포트 시내관광  : 데본포트 시내관광",
+        "오클랜드 시내관광 : 오클랜드 시내 명소 관광(와이테마 항구, 미션베이 등 조망)",
+        "폴리네시안 스파 : 유황의 도시를 느낄 수 있는 폴리네시안 스파 온천욕",
+        "와카레와레와 민속마을 : 마오리 원주민의 생활상을 볼 수 있는 민속마을",
+        "레드우드 수목원 : 아름드리 나무로 가득한 레드우드 수목원",
+        "퀸스타운 명소관광 : 퀸스타운 주요 관광 명소를 관광합니다",
+        "밀포드사운드 : 만년설 빙하가 만들어낸 피요르드의 감동, 밀포드사운드",
+        "밀포드사운드 크루즈 : 밀포드 사운드 크루즈 탑승 후 선상식",
+        "마운트쿡 국립공원 : 마운트쿡 국립공원 주변 관광",
+        "크라이스트처치 시내관광 : 크라이스트처치 시내에 있는 주요 명소"
+    ],
+    "stay": [
+        "Kingsgate Hotel Te Anau : 테아나우에 위치한 호텔",
+        "Rose Park Auckland : 오클랜드 시티에 위치한 호텔",
+        "Swiss Belresort Coronet Peak  : 퀸즈타운에 위치한 스위스 벨리조트 코로네트 픽 호텔",
+        "Ibis Christchurch : 크라이스트처치 지역에 위치한 3성급 호텔"
+    ],
+    "insurance": [
+        "해외 여행자보험(최대1억원\/KB손해보험)"
+    ],
+    "included_text": [
+        "[왕복항공권]",
+        "[유류할증료]변동가(발권 시 기준)",
+        "[TAX]",
+        "[일정표상의 숙박] 또는 동급",
+        "[일정표상의 식사]",
+        "[일정표상의 관광지 입장료]",
+        "[여행자 보험]",
+        "[전용차량]"
+    ],
+    "excluded_text": [
+        "[왕복항공권]",
+        "[유류할증료]변동가(발권 시 기준)",
+        "[TAX]",
+        "[일정표상의 숙박] 또는 동급",
+        "[일정표상의 식사]",
+        "[일정표상의 관광지 입장료]",
+        "[여행자 보험]",
+        "[전용차량]"
+    ],
+    "etcTour": [],
+    "description_images": [
+        "https:\/\/tourdbzone.b-cdn.net\/description\/3715d64d-b26e-4436-ab46-9049b8f646dc.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/7da0cb33-31d4-4c7e-944f-26c08cd61d41.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/1b930e1a-d2d4-4b78-bbf6-716f0269369d.jpg"
+    ],
+    "featured": false
+}

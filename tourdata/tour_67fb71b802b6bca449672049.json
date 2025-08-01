@@ -1,0 +1,224 @@
+{
+    "tourReviews": [],
+    "_id": "67fb71b802b6bca449672049",
+    "imgs": [
+        "https:\/\/tourdbzone.b-cdn.net\/product\/d9e8b9ae-dd8f-4adc-b14f-72f66bdfde03.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/8f3b07ea-5852-4cb1-ad83-7b3ead334dcf.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/59c49e42-ff39-4f62-b989-3b36e61024e2.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/b9bb1759-a57c-4a01-af78-fccb210c5b6d.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/d5ee03ed-a30b-4c21-8113-2a8cd10d124f.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/d8e0c16c-73f5-44ef-889d-916dd7149d27.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/20c83bc3-3e96-4478-958e-e13c07f27443.jpg"
+    ],
+    "title": "[부산출발]보홀 헤난 타왈라\/헤난알로나\/헤난프리미어 코스트리조트 5일",
+    "price": 729000,
+    "price_k": 599000,
+    "price_b": 150000,
+    "category": [
+        "지방출발",
+        "동남아(부산출발)",
+        "보홀"
+    ],
+    "transportation": [],
+    "meal": [],
+    "tourism": [
+        "보홀 시내관광 : 보홀의 시티명소를 만나다",
+        "전신마사지 1시간 : 전신마사지 1시간 제공(만,12세 미만 아동제외)"
+    ],
+    "stay": [
+        "보홀 헤난 타왈라 리조트 : 보홀에 오픈한 헤난계열의 새로운 특급 리조트",
+        "헤난 알로나 비치 리조트 : 헤난계열 중 보홀에서 가장 인기많은 리조트",
+        "헤난 프리미어 코스트 : 2024년 신규 오픈한 헤난계열의  신상 리조트"
+    ],
+    "insurance": [
+        "해외 여행자보험(최대1억원\/DB손해보험)"
+    ],
+    "included_text": [
+        "[왕복항공권] 항공스케쥴 및 편명은 추후 변경될 수 있음을 알려드립니다",
+        "[현지공항세]",
+        "[TAX]",
+        "[제세공과금]",
+        "[유류할증료]",
+        "[일정표상의 숙박]헤난 타왈라 리조트 [디럭스\/풀뷰] 기준 &gt; 알로나&amp;프리미어코스트로 변경 시, 상단의 별도 추가금 발생합니다★★",
+        "[일정표상의 식사]",
+        "[여행자 보험]"
+    ],
+    "excluded_text": [
+        "[왕복항공권] 항공스케쥴 및 편명은 추후 변경될 수 있음을 알려드립니다",
+        "[현지공항세]",
+        "[TAX]",
+        "[제세공과금]",
+        "[유류할증료]",
+        "[일정표상의 숙박]헤난 타왈라 리조트 [디럭스\/풀뷰] 기준 &gt; 알로나&amp;프리미어코스트로 변경 시, 상단의 별도 추가금 발생합니다★★",
+        "[일정표상의 식사]",
+        "[여행자 보험]"
+    ],
+    "etcTour": [
+        {
+            "_id": "682e8bd2a34dcba21d384344",
+            "title": "[추천] 체험다이빙",
+            "description": "스킨스쿠버",
+            "info_list": [
+                {
+                    "_id": "682e8bd2a34dcba21d384345",
+                    "label": "요금",
+                    "value": "성인 : 120USD \/  아동 : 120USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8bd2a34dcba21d384346",
+                    "label": "소요시간",
+                    "value": "약 1시간30분"
+                },
+                {
+                    "_id": "682e8bd2a34dcba21d384347",
+                    "label": "대체일정",
+                    "value": ""
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/60f95cfb-c4cd-47b5-9a9f-9cdf86f81075.jpg"
+        },
+        {
+            "_id": "682e8bd2a34dcba21d384348",
+            "title": "[추천] 스톤 마사지",
+            "description": "스톤을 이용한 지압마사지",
+            "info_list": [
+                {
+                    "_id": "682e8bd2a34dcba21d384349",
+                    "label": "요금",
+                    "value": "성인 : 70USD \/  아동 : 70USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8bd2a34dcba21d38434a",
+                    "label": "소요시간",
+                    "value": "1시간"
+                },
+                {
+                    "_id": "682e8bd2a34dcba21d38434b",
+                    "label": "대체일정",
+                    "value": ""
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/2dc87bc9-1811-4b15-92c4-65087167f274.jpg"
+        },
+        {
+            "_id": "682e8bd2a34dcba21d38434c",
+            "title": "[LF] 보홀 데이투어",
+            "description": "보홀의 명소를 만나다",
+            "info_list": [
+                {
+                    "_id": "682e8bd2a34dcba21d38434d",
+                    "label": "요금",
+                    "value": "성인 : 90USD \/  아동 : 90USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8bd2a34dcba21d38434e",
+                    "label": "소요시간",
+                    "value": "약 5시간"
+                },
+                {
+                    "_id": "682e8bd2a34dcba21d38434f",
+                    "label": "대체일정",
+                    "value": ""
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/333047be-6dba-4673-834a-876b256dfd35.jpg"
+        },
+        {
+            "_id": "682e8bd2a34dcba21d384350",
+            "title": "[LF] 보홀 반딧불 투어",
+            "description": "깨끗한 자연속에서만 만나 볼 수 있는 반딧불 투어",
+            "info_list": [
+                {
+                    "_id": "682e8bd2a34dcba21d384351",
+                    "label": "요금",
+                    "value": "성인 : 70USD \/  아동 : 70USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8bd2a34dcba21d384352",
+                    "label": "소요시간",
+                    "value": ""
+                },
+                {
+                    "_id": "682e8bd2a34dcba21d384353",
+                    "label": "대체일정",
+                    "value": ""
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/a90f8311-ab58-4616-8e7f-ab8082510460.jpg"
+        },
+        {
+            "_id": "682e8bd2a34dcba21d384354",
+            "title": "전신 마사지",
+            "description": "여행의 피로를 풀어줄 마사지 입니다",
+            "info_list": [
+                {
+                    "_id": "682e8bd2a34dcba21d384355",
+                    "label": "요금",
+                    "value": "성인 : 50USD \/  아동 : 0USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8bd2a34dcba21d384356",
+                    "label": "소요시간",
+                    "value": "1시간"
+                },
+                {
+                    "_id": "682e8bd2a34dcba21d384357",
+                    "label": "대체일정",
+                    "value": ""
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/2506100b-8aa6-4762-b1b6-ee5b8d0b43f1.jpg"
+        },
+        {
+            "_id": "682e8bd2a34dcba21d384358",
+            "title": "[추천] 보홀 아일랜드 호핑투어",
+            "description": "아일랜드 호핑투어 (선추가시 1인 5만원)",
+            "info_list": [
+                {
+                    "_id": "682e8bd2a34dcba21d384359",
+                    "label": "요금",
+                    "value": "성인 : 80USD \/  아동 : 80USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8bd2a34dcba21d38435a",
+                    "label": "소요시간",
+                    "value": "약 4시간"
+                },
+                {
+                    "_id": "682e8bd2a34dcba21d38435b",
+                    "label": "대체일정",
+                    "value": "전신 마사지"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/da938447-d4b7-40b5-b2e8-c597dd7bc80d.jpg"
+        },
+        {
+            "_id": "682e8bd2a34dcba21d38435c",
+            "title": "[추천] 보홀 나팔링투어",
+            "description": "나팔링투어(정어리떼 관람) + 중식포함",
+            "info_list": [
+                {
+                    "_id": "682e8bd2a34dcba21d38435d",
+                    "label": "요금",
+                    "value": "성인 : 80USD \/  아동 : 80USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8bd2a34dcba21d38435e",
+                    "label": "소요시간",
+                    "value": "약 4시간"
+                },
+                {
+                    "_id": "682e8bd2a34dcba21d38435f",
+                    "label": "대체일정",
+                    "value": ""
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/5eb83640-7984-401c-b282-6029a570cd16.jpg"
+        }
+    ],
+    "description_images": [
+        "https:\/\/tourdbzone.b-cdn.net\/description\/1ae7cb35-9495-4ddf-8330-4e58f4b5fff4.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/1ba4a6b5-d36f-4ee3-80c3-3969b4607b96.jpg"
+    ],
+    "featured": false
+}

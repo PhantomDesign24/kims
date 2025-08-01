@@ -1,0 +1,53 @@
+{
+    "tourReviews": [],
+    "_id": "67fb71b802b6bca44967225d",
+    "imgs": [
+        "https:\/\/tourdbzone.b-cdn.net\/product\/194e3166-ec35-4271-b0c1-97a09c68f60c.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/9a436924-139e-4ff5-b678-6a0ca2dc9128.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/314cd27d-429e-428b-906d-6bfc42f9f038.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/573536e8-87a5-48bd-aa96-2113dcd77ca5.jpg"
+    ],
+    "title": "[✨호텔형\/2인1실 1인요금]대한항공#캠퍼트리호텔&리조트#렌터카 제주 자유여행",
+    "price": 469000,
+    "price_k": 469000,
+    "price_b": 0,
+    "category": [
+        "자유여행",
+        "제주도",
+        "제주시"
+    ],
+    "transportation": [
+        "[김포↔제주] 왕복항공권 : 김포출발 13~14시대 \/ 제주출발 20~21시대",
+        "전일 렌터카 : 전일 렌터카(중형급\/LPG) 제공"
+    ],
+    "meal": [],
+    "tourism": [],
+    "stay": [
+        "캠퍼트리 호텔앤리조트 : 오래 머물고 싶고, 더 많이 즐길 수 있는 캠퍼트리호텔앤리조트"
+    ],
+    "insurance": [
+        "여행자보험이 적용되지 않는 상품입니다.\n▶국내여행자보험 불포함안내◀ 2014년 8월 7일부터 출발하는 모든 국내여행상품은 개인정보보호법(주민등록번호 처리의 제한)등 관련법률에 의거하여 개인정보(주민번호)수집이 불가함에 따라 국내여행자보험가입이 불포함으로 변경되었습니다. 여행자보험가입을 원하실 경우에는 개별가입을 권장합니다."
+    ],
+    "included_text": [
+        "[왕복항공권]김포-제주 왕복 대한항공",
+        "[일정표상의 숙박]캠퍼트리호텔앤리조트 (호텔 트윈)",
+        "[유류할증료]",
+        "[TAX]",
+        "[전용차량]"
+    ],
+    "excluded_text": [
+        "[왕복항공권]김포-제주 왕복 대한항공",
+        "[일정표상의 숙박]캠퍼트리호텔앤리조트 (호텔 트윈)",
+        "[유류할증료]",
+        "[TAX]",
+        "[전용차량]"
+    ],
+    "etcTour": [],
+    "description_images": [
+        "https:\/\/tourdbzone.b-cdn.net\/description\/d3de2a26-056c-45e9-8808-8f7a01f4b781.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/a502de1f-b73b-4bd4-aca2-d0dcbfeb985e.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/42903895-c2c9-45b8-ae9b-31f64aa614a9.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/2e514bba-74ed-4473-bcc7-3ea8bc164cf3.jpg"
+    ],
+    "featured": false
+}

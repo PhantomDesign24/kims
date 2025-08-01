@@ -1,0 +1,182 @@
+{
+    "tourReviews": [],
+    "_id": "67fb71b802b6bca44967205a",
+    "imgs": [
+        "https:\/\/tourdbzone.b-cdn.net\/product\/a836af35-5970-450c-82ed-2f68e0055ba8.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/72e9a9c8-a146-4de6-8c29-2d7447c9bd38.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/82825f32-135e-4d6e-94b2-09e54e9fae11.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/0fedf696-682e-4c4e-8a71-1484568048ca.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/d3b0ab70-e99c-4f9f-88c3-708b2f148edb.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/506d1d71-5b83-4619-b808-ff884716da2c.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/57c65a84-f38e-4025-8f3c-1faaf4ba2d2b.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/ac305e35-18ac-418e-821f-d4afd5fac830.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/6094a5ee-4fe7-42a2-93be-031b3103e112.jpg"
+    ],
+    "title": "[부산출발] ONLY 홍콩+오후 자유  2박4일",
+    "price": 1229000,
+    "price_k": 1229000,
+    "price_b": 150000,
+    "category": [
+        "지방출발",
+        "동남아(부산출발)",
+        "마카오\/홍콩"
+    ],
+    "transportation": [],
+    "meal": [
+        "딤섬 : 딤섬요리"
+    ],
+    "tourism": [
+        "소호 거리 : 길거리 예술가들의 화려한 캔버스",
+        "미드레벨 에스컬레이터 : 세계에서 가장 긴 에스컬레이터",
+        "복합 문화공간 PMQ : PMQ는 다층적인 역사적 중요성을 가진 장소",
+        "타이쿤 : 옛 중앙경찰청사, 중앙 관공서, 빅토리아 감옥 등 세 곳의 국가지정 기념 건물을 아우르는 타이쿤",
+        "빅토리아 피크 : 홍콩 시내를 한번에 내려다 볼 수 있는곳"
+    ],
+    "stay": [
+        "이즈 츄엔완(Hotel Ease Tsuen Wan) : 츄엔안 구에 위치, 깔끔한인테리어, 24시간 자판기 이용 가능한 호텔",
+        "코지 하버뷰 Hotel Cozi Harbour View(슈페리어룸) : 쿤통지역에 위치한 비즈니스 호텔",
+        "도르셋 쿤통 홍콩(Dorsett Kwun Tong Hong Kong) 또는 동급 : 쿤통지역에 위치, 쿤통역 도보 10분이내 근접 위치"
+    ],
+    "insurance": [
+        "해외 여행자보험(최대1억원\/KB손해보험)"
+    ],
+    "included_text": [
+        "[왕복항공권]일정표 상 왕복항공권 (여정변경불가)",
+        "[일정표상의 숙박]일정표 상 기재된 호텔(2인1실 기준)",
+        "[일정표상의 식사]일정표 상 기재된 식사",
+        "[일정표상의 관광지 입장료]일정표 상 기재된 관광지 입장료",
+        "[유류할증료]예약 당시 기준 유류할증료",
+        "[TAX]김해공항세,현지공항세, 관광기금, 제세공과금",
+        "[여행자 보험]최대 1억원",
+        "[전용차량]인원 수에 맞춰 배정"
+    ],
+    "excluded_text": [
+        "[왕복항공권]일정표 상 왕복항공권 (여정변경불가)",
+        "[일정표상의 숙박]일정표 상 기재된 호텔(2인1실 기준)",
+        "[일정표상의 식사]일정표 상 기재된 식사",
+        "[일정표상의 관광지 입장료]일정표 상 기재된 관광지 입장료",
+        "[유류할증료]예약 당시 기준 유류할증료",
+        "[TAX]김해공항세,현지공항세, 관광기금, 제세공과금",
+        "[여행자 보험]최대 1억원",
+        "[전용차량]인원 수에 맞춰 배정"
+    ],
+    "etcTour": [
+        {
+            "_id": "682e8bdba34dcba21d384c10",
+            "title": "홍콩나이트시티투어",
+            "description": "스타페리, 2층버스, 야시장관광이 포함되어있습니다.(8명 이상 진행시 가능)",
+            "info_list": [
+                {
+                    "_id": "682e8bdba34dcba21d384c11",
+                    "label": "요금",
+                    "value": "성인 : 30USD \/  아동 : 30USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8bdba34dcba21d384c12",
+                    "label": "소요시간",
+                    "value": "약 1시간30분 소요"
+                },
+                {
+                    "_id": "682e8bdba34dcba21d384c13",
+                    "label": "대체일정",
+                    "value": "가이드 미동행 차량(택스 또는 버스)로 호텔 귀가"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/ed7f9c0a-195b-4d08-93b3-9512ca814355.jpg"
+        },
+        {
+            "_id": "682e8bdba34dcba21d384c14",
+            "title": "마카오데이투어",
+            "description": "마카오 핵심관광지 여행할 수 있는 기회입니다. (8명 이상 진행시 가능)",
+            "info_list": [
+                {
+                    "_id": "682e8bdba34dcba21d384c15",
+                    "label": "요금",
+                    "value": "성인 : 150USD \/  아동 : 150USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8bdba34dcba21d384c16",
+                    "label": "소요시간",
+                    "value": "약 7~8시간예정"
+                },
+                {
+                    "_id": "682e8bdba34dcba21d384c17",
+                    "label": "대체일정",
+                    "value": "미참여시 자유일정"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/64103bb1-192a-4247-aa37-ecf9b48fd77b.jpg"
+        },
+        {
+            "_id": "682e8bdba34dcba21d384c18",
+            "title": "심천데이투어(USD180\/인)",
+            "description": "심천데이투어",
+            "info_list": [
+                {
+                    "_id": "682e8bdba34dcba21d384c19",
+                    "label": "요금",
+                    "value": "성인 : 180USD \/  아동 : 180USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8bdba34dcba21d384c1a",
+                    "label": "소요시간",
+                    "value": "약 9~10시간"
+                },
+                {
+                    "_id": "682e8bdba34dcba21d384c1b",
+                    "label": "대체일정",
+                    "value": ""
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/759c3de8-c60b-4c8d-9b66-9c18e62631a3.jpg"
+        },
+        {
+            "_id": "682e8bdba34dcba21d384c1c",
+            "title": "서구룡데이투어",
+            "description": "서구룡일대를 둘러볼 수 있는 데이투어",
+            "info_list": [
+                {
+                    "_id": "682e8bdba34dcba21d384c1d",
+                    "label": "요금",
+                    "value": "성인 : 130USD \/  아동 : 130USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8bdba34dcba21d384c1e",
+                    "label": "소요시간",
+                    "value": ""
+                },
+                {
+                    "_id": "682e8bdba34dcba21d384c1f",
+                    "label": "대체일정",
+                    "value": "미참여시 자유시간"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/f7099d3d-3e21-4bd5-8d0f-db8503cefd90.jpg"
+        },
+        {
+            "_id": "682e8bdba34dcba21d384c20",
+            "title": "옹핑360투어",
+            "description": "옹핑360 관람",
+            "info_list": [
+                {
+                    "_id": "682e8bdba34dcba21d384c21",
+                    "label": "요금",
+                    "value": "성인 : 130USD \/  아동 : 130USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8bdba34dcba21d384c22",
+                    "label": "소요시간",
+                    "value": ""
+                },
+                {
+                    "_id": "682e8bdba34dcba21d384c23",
+                    "label": "대체일정",
+                    "value": "미참여시 자유시간"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/7535055b-60ec-407e-bf91-f15e1ec0b489.jpg"
+        }
+    ],
+    "description_images": [],
+    "featured": false
+}

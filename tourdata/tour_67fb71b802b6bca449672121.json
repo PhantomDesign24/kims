@@ -1,0 +1,80 @@
+{
+    "tourReviews": [],
+    "_id": "67fb71b802b6bca449672121",
+    "imgs": [
+        "https:\/\/tourdbzone.b-cdn.net\/product\/a472c343-6295-40b1-b43d-785d7a83e9b3.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/51fafa2b-0c58-4452-be02-34934efaded2.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/465bbb99-386e-4db4-bb70-4e9eded203e0.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/b86f1411-0ac2-4e2b-b959-f262b8fa0d36.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/4611b12b-321f-4367-a05a-d24b319d9cc5.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/c6be035e-a4b4-4794-9372-f00c81389887.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/ba411b77-2d3d-4d51-a281-db91eb114b84.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/73578312-9e52-4228-85dd-12e0975c2dea.jpg"
+    ],
+    "title": "[티웨이항공\/오후출발] 대만 타이중+난터우 NO쇼핑 3박4일",
+    "price": 899000,
+    "price_k": 899000,
+    "price_b": 150000,
+    "category": [
+        "해외여행",
+        "대만\/홍콩\/마카오",
+        "대만 타이중"
+    ],
+    "transportation": [],
+    "meal": [
+        "칭징저훠궈 : 타이중에 위치한 여행자라면 방문해봐야하는 샤브샤브 식당입니다.",
+        "딘타이펑 : 대만의 샤오롱바오(소룡포)를 즐길 수 있는 식당"
+    ],
+    "tourism": [],
+    "stay": [
+        "시내 4성급 호텔 또는 동급 : 시내 4성급 호텔 또는 동급"
+    ],
+    "insurance": [
+        "해외 여행자보험(최대1억원\/KB손해보험)"
+    ],
+    "included_text": [
+        "[왕복항공권]",
+        "[TAX]인천공항세, 현지공항세, 관광기금, 제세공과금",
+        "[일정표상의 숙박]2인1실 기준",
+        "[일정표상의 식사]",
+        "[일정표상의 관광지 입장료]",
+        "[여행자 보험]KB손해보험",
+        "[전용차량]"
+    ],
+    "excluded_text": [
+        "[왕복항공권]",
+        "[TAX]인천공항세, 현지공항세, 관광기금, 제세공과금",
+        "[일정표상의 숙박]2인1실 기준",
+        "[일정표상의 식사]",
+        "[일정표상의 관광지 입장료]",
+        "[여행자 보험]KB손해보험",
+        "[전용차량]"
+    ],
+    "etcTour": [
+        {
+            "_id": "682e8c04a34dcba21d385cfa",
+            "title": "발마사지",
+            "description": "여행의 피로를 씻어주는 시원한 발마사지입니다.",
+            "info_list": [
+                {
+                    "_id": "682e8c04a34dcba21d385cfb",
+                    "label": "요금",
+                    "value": "성인 : 30USD \/  아동 : 30USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8c04a34dcba21d385cfc",
+                    "label": "소요시간",
+                    "value": "약 30분 소요"
+                },
+                {
+                    "_id": "682e8c04a34dcba21d385cfd",
+                    "label": "대체일정",
+                    "value": "마사지샵 근처 자유시간(가이드 미동행)"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/819b1c6c-fac3-4cc6-a231-348239f1111c.jpg"
+        }
+    ],
+    "description_images": [],
+    "featured": false
+}

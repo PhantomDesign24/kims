@@ -1,0 +1,55 @@
+{
+    "tourReviews": [],
+    "_id": "67fb71b802b6bca449671f51",
+    "imgs": [
+        "https:\/\/tourdbzone.b-cdn.net\/product\/eb2e0ed8-12d5-4665-8779-ae38b2aedff5.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/f65b07a5-c100-4494-8b29-597ef0899f90.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/bf2f8005-3d27-4453-b100-650bcfd213d2.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/9a3855e8-64a6-4481-82da-d937503ba56a.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/b3f5f1d2-cd85-43c1-8eae-c325b5649f8e.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/0f964a61-f9e4-488a-8914-6e679369b8aa.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/60520a36-f236-4a2d-b6e1-35496899c490.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/64df068f-4cae-43c9-b590-9be6570b99bf.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/67ea214d-3c01-4cd6-bb8c-b5b775f07cf2.jpg"
+    ],
+    "title": "[천천히걷다] 마쓰야마 4일 자유여행 (도고온천 차하루 1박 + 레포 차하루 2박)",
+    "price": 999000,
+    "price_k": 999000,
+    "price_b": 100000,
+    "category": [
+        "자유여행",
+        "일본",
+        "마츠야마\/다카마츠"
+    ],
+    "transportation": [],
+    "meal": [],
+    "tourism": [],
+    "stay": [
+        "도고온천 차하루 : 도고 최초의 옥상 노천온천을 즐길 수 있는 온천호텔",
+        "레포 차하루 호텔 : 마쓰야마시의 중심에 위치한 편안한 고급호텔"
+    ],
+    "insurance": [
+        "해외 여행자보험(최대1억원\/KB손해보험)"
+    ],
+    "included_text": [
+        "[왕복항공권] 제주항공",
+        "[유류할증료] 포함",
+        "[TAX] 포함",
+        "[일정표상의 숙박] 도고온천 차하루 1박(양실 또는 화실)+레포 차하루 1박(트윈)",
+        "[일정표상의 식사] 조식3회+석식1회",
+        "[여행자 보험] 최대 1억원 여행자보험\/KB손해보험"
+    ],
+    "excluded_text": [
+        "[왕복항공권] 제주항공",
+        "[유류할증료] 포함",
+        "[TAX] 포함",
+        "[일정표상의 숙박] 도고온천 차하루 1박(양실 또는 화실)+레포 차하루 1박(트윈)",
+        "[일정표상의 식사] 조식3회+석식1회",
+        "[여행자 보험] 최대 1억원 여행자보험\/KB손해보험"
+    ],
+    "etcTour": [],
+    "description_images": [
+        "https:\/\/tourdbzone.b-cdn.net\/description\/305a1615-2382-412d-b961-617abee85e69.jpg"
+    ],
+    "featured": false
+}

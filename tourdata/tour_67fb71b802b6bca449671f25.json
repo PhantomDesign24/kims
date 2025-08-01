@@ -1,0 +1,126 @@
+{
+    "tourReviews": [],
+    "_id": "67fb71b802b6bca449671f25",
+    "imgs": [
+        "https:\/\/tourdbzone.b-cdn.net\/product\/e0ea1c47-57f9-4c02-b7f1-f819da872d02.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/46038616-f1da-43fc-92df-c6c2d58b9d50.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/4a355161-6767-4318-a146-090c475b0b19.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/722f6563-7008-48b3-a3cc-7c6b786ff2ba.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/d646ace3-6c03-403a-8690-2a23722dc714.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/b4d389a0-e61e-4907-883c-3b2e44619f2c.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/b3b6ed7c-be71-405e-8b31-c5fd1d376d4d.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/1c55a28a-a869-4612-8f8a-70927a43bb93.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/bc47f3a5-a513-4920-a195-9366532adef3.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/9ad25f2e-b289-498d-8165-cea5c29e42a1.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/f098bb89-349c-41ba-920e-282f908e89a4.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/ac6a2df5-c8c9-4b5a-898c-b608f21e3672.jpg"
+    ],
+    "title": "[미식+] NO쇼핑,NO옵션 싱가포르 # 미슐랭 +유니버셜스튜디오입장권",
+    "price": 2829200,
+    "price_k": 2829200,
+    "price_b": 0,
+    "category": [
+        "자유여행",
+        "동남아"
+    ],
+    "transportation": [],
+    "meal": [],
+    "tourism": [],
+    "stay": [],
+    "insurance": [
+        "해외 여행자보험(최대1억원\/)"
+    ],
+    "included_text": [
+        "[왕복항공권]",
+        "[유류할증료]유류할증료는 국제 유가 및 IATA국제항공수송협회의 공시 환율에 따라 변동 될 수 있음.  변동에 따라 추가요금이 발생될 수 있으며, 추가요금 발생의 경우 해피콜시 안내드립니다.",
+        "[TAX]",
+        "[일정표상의 숙박]",
+        "[일정표상의 식사]",
+        "[일정표상의 관광지 입장료]",
+        "[여행자 보험]",
+        "[전용차량]"
+    ],
+    "excluded_text": [
+        "[왕복항공권]",
+        "[유류할증료]유류할증료는 국제 유가 및 IATA국제항공수송협회의 공시 환율에 따라 변동 될 수 있음.  변동에 따라 추가요금이 발생될 수 있으며, 추가요금 발생의 경우 해피콜시 안내드립니다.",
+        "[TAX]",
+        "[일정표상의 숙박]",
+        "[일정표상의 식사]",
+        "[일정표상의 관광지 입장료]",
+        "[여행자 보험]",
+        "[전용차량]"
+    ],
+    "etcTour": [
+        {
+            "_id": "682e8baba34dcba21d383e6e",
+            "title": "디스커버리 싱가포르A",
+            "description": "스카이파크전망대+오픈탑버스+리버보트",
+            "info_list": [
+                {
+                    "_id": "682e8baba34dcba21d383e6f",
+                    "label": "요금",
+                    "value": "성인 : 140USD \/  아동 : 140USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8baba34dcba21d383e70",
+                    "label": "소요시간",
+                    "value": "120분"
+                },
+                {
+                    "_id": "682e8baba34dcba21d383e71",
+                    "label": "대체일정",
+                    "value": "대체일정 따로 없음 \/ 가이드 안내에 따라 지정장소 대기"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/34520127-c2f5-4b38-b475-13205a03ee6e.jpg"
+        },
+        {
+            "_id": "682e8baba34dcba21d383e72",
+            "title": "디스커버리 싱가포르B",
+            "description": "스카이파크전망대+오픈탑버스+리버보트+발마사지30분",
+            "info_list": [
+                {
+                    "_id": "682e8baba34dcba21d383e73",
+                    "label": "요금",
+                    "value": "성인 : 180USD \/  아동 : 180USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8baba34dcba21d383e74",
+                    "label": "소요시간",
+                    "value": "150분"
+                },
+                {
+                    "_id": "682e8baba34dcba21d383e75",
+                    "label": "대체일정",
+                    "value": "대체일정 따로 없음 \/ 가이드 안내에 따라 지정장소 대기"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/d14fb03a-c13a-4201-8b99-60db77663e3e.jpg"
+        },
+        {
+            "_id": "682e8baba34dcba21d383e76",
+            "title": "디스커버리 싱가포르C",
+            "description": "스카이파크전망대+오픈탑버스+리버보트+발마사지 30분+플라이어",
+            "info_list": [
+                {
+                    "_id": "682e8baba34dcba21d383e77",
+                    "label": "요금",
+                    "value": "성인 : 240USD \/  아동 : 240USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8baba34dcba21d383e78",
+                    "label": "소요시간",
+                    "value": "185분"
+                },
+                {
+                    "_id": "682e8baba34dcba21d383e79",
+                    "label": "대체일정",
+                    "value": "대체일정 따로 없음 \/ 가이드 안내에 따라 지정장소 대기"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/7f4bee6c-64bc-4ab3-980c-87ba6f3a193a.jpg"
+        }
+    ],
+    "description_images": [],
+    "featured": false
+}

@@ -1,0 +1,205 @@
+{
+    "tourReviews": [],
+    "_id": "67fb71b802b6bca44967205e",
+    "imgs": [
+        "https:\/\/tourdbzone.b-cdn.net\/product\/1547e484-61a2-4563-9d88-a42ea12dacfc.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/1e816e56-9f7c-4a44-a49f-3f396eb6f1b4.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/f2a6e78e-9115-44bf-b36a-5091906c40dd.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/46bf772f-9a02-4c85-8bf6-a5f903ff1207.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/76cf373c-8c20-4da3-9cd4-b1212c0ad268.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/3b81870f-1def-4788-aa66-e2008b6a8f0c.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/652d4793-e9dc-4b31-80ab-b512bae78f64.jpg"
+    ],
+    "title": "[부산출발\/대한항공\/3박4일][노쇼핑] 상해완전정복\/신천지\/판롱티엔디\/스타벅스리저브방문",
+    "price": 569000,
+    "price_k": 569000,
+    "price_b": 150000,
+    "category": [
+        "지방출발",
+        "중국\/몽골(부산출발)",
+        "상해\/북경"
+    ],
+    "transportation": [],
+    "meal": [
+        "삼겹살무제한 : 삼겹살무제한",
+        "사천요리 : 사천요리"
+    ],
+    "tourism": [
+        "임시정부청사 : 윤봉길 의사의 의거하고 대한민국의 청사로 사용했던 곳",
+        "신텐디 : 서양식 건물들이 즐비하여 독특한 분위기를 느낄수 있는곳",
+        "장원 : 상해의 새로운 핫플코스, 전통적인 상하이식의 건물과 여러나라의 문화가 융합된 곳",
+        "상해 옛거리 : 예스러운 풍경을 고스란히 간직하고 있는 곳",
+        "상해 박물관 : 중국 상하이에 있는 대표적인 박물관(★상해박물관 관람 불가시 상해엑스포박물관 일정으로 대체됩니다.)",
+        "남경로 : 상해 최고의 번화가이자 한국의 명동과 같은 곳",
+        "상하이 스타벅스 리저브 : 상하이에서 가장 큰 별다방, 스타벅스 리저브 로스터리",
+        "라오창팡(우도) : 영국인 건축가가 설계한 현대적 도축장"
+    ],
+    "stay": [
+        "상해 삼갑항녹지 더 뷰크 호텔 또는 동급 : 상해 삼갑항녹지 더 뷰크 호텔 또는 동급"
+    ],
+    "insurance": [
+        "해외 여행자보험(최대1억원\/KB손해보험)"
+    ],
+    "included_text": [
+        "[왕복항공권] 일정표 상 왕복항공권 (여정변경불가)",
+        "[TAX] 김해공항세,현지공항세, 관광기금, 제세공과금",
+        "[유류할증료] 예약 당시 기준 유류할증료",
+        "[일정표상의 숙박]",
+        "[일정표상의 식사] 일정표 상 기재된 식사",
+        "[일정표상의 관광지 입장료] 일정표 상 기재된 관광지 입장료",
+        "[여행자 보험] 최대 1억원",
+        "[전용차량] 인원 수에 맞춰 배정"
+    ],
+    "excluded_text": [
+        "[왕복항공권] 일정표 상 왕복항공권 (여정변경불가)",
+        "[TAX] 김해공항세,현지공항세, 관광기금, 제세공과금",
+        "[유류할증료] 예약 당시 기준 유류할증료",
+        "[일정표상의 숙박]",
+        "[일정표상의 식사] 일정표 상 기재된 식사",
+        "[일정표상의 관광지 입장료] 일정표 상 기재된 관광지 입장료",
+        "[여행자 보험] 최대 1억원",
+        "[전용차량] 인원 수에 맞춰 배정"
+    ],
+    "etcTour": [
+        {
+            "_id": "682e8bdba34dcba21d384b34",
+            "title": "황포강 유람선",
+            "description": "유럽에 와 있는 듯한 느낌을 주는 황포강에서의 유람",
+            "info_list": [
+                {
+                    "_id": "682e8bdba34dcba21d384b35",
+                    "label": "요금",
+                    "value": "성인 : 40USD \/  아동 : 40USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8bdba34dcba21d384b36",
+                    "label": "소요시간",
+                    "value": "약60분"
+                },
+                {
+                    "_id": "682e8bdba34dcba21d384b37",
+                    "label": "대체일정",
+                    "value": "황포강 유람산 부두 쪽 외탄 자유시간"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/1380633f-1d96-4697-b0ca-ab6d98118853.jpg"
+        },
+        {
+            "_id": "682e8bdba34dcba21d384b38",
+            "title": "발+전신마사지 (※ 매너팁 별도)",
+            "description": "여행의 피로를 싹 날려주는 발+전신마사지 (※ 매너팁 별도)",
+            "info_list": [
+                {
+                    "_id": "682e8bdba34dcba21d384b39",
+                    "label": "요금",
+                    "value": "성인 : 55USD \/  아동 : 55USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8bdba34dcba21d384b3a",
+                    "label": "소요시간",
+                    "value": ""
+                },
+                {
+                    "_id": "682e8bdba34dcba21d384b3b",
+                    "label": "대체일정",
+                    "value": ""
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/ac1d96a0-6954-4c6b-b610-38969a1352b0.jpg"
+        },
+        {
+            "_id": "682e8bdba34dcba21d384b3c",
+            "title": "동방명주타워",
+            "description": "상해의 대표적인 랜드마크로 전경을 감상할수 있는 전망대",
+            "info_list": [
+                {
+                    "_id": "682e8bdba34dcba21d384b3d",
+                    "label": "요금",
+                    "value": "성인 : 40USD \/  아동 : 40USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8bdba34dcba21d384b3e",
+                    "label": "소요시간",
+                    "value": "약1시간"
+                },
+                {
+                    "_id": "682e8bdba34dcba21d384b3f",
+                    "label": "대체일정",
+                    "value": "주변 자유시간 (가이드 미동행)"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/3a509758-d5a4-4a0c-9e06-d86f844c13c8.jpg"
+        },
+        {
+            "_id": "682e8bdba34dcba21d384b40",
+            "title": "예원(월요일휴식)",
+            "description": "옛모습 그대로 남아있는 가장 오래된 목조건물인 도심속의 전통정원",
+            "info_list": [
+                {
+                    "_id": "682e8bdba34dcba21d384b41",
+                    "label": "요금",
+                    "value": "성인 : 30USD \/  아동 : 30USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8bdba34dcba21d384b42",
+                    "label": "소요시간",
+                    "value": "약60분"
+                },
+                {
+                    "_id": "682e8bdba34dcba21d384b43",
+                    "label": "대체일정",
+                    "value": "주변 자유시간 (가이드 미동행)"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/353147ca-3a80-4a1d-9961-bc7bc5288a86.jpg"
+        },
+        {
+            "_id": "682e8bdba34dcba21d384b44",
+            "title": "마시청 서커스(A\/B석)",
+            "description": "중국의 일반 서커스와 달리 현대적으로 업그레이드된 서커스로 예술성이 느껴지는 아름다운 테마가 있는 서커스",
+            "info_list": [
+                {
+                    "_id": "682e8bdba34dcba21d384b45",
+                    "label": "요금",
+                    "value": "성인 : 60USD \/  아동 : 60USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8bdba34dcba21d384b46",
+                    "label": "소요시간",
+                    "value": "약 90분 소요"
+                },
+                {
+                    "_id": "682e8bdba34dcba21d384b47",
+                    "label": "대체일정",
+                    "value": ""
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/d5f96e66-8ee7-4e84-a2de-5826aa6eef60.jpg"
+        },
+        {
+            "_id": "682e8bdba34dcba21d384b48",
+            "title": "상해타워",
+            "description": "상해타워",
+            "info_list": [
+                {
+                    "_id": "682e8bdba34dcba21d384b49",
+                    "label": "요금",
+                    "value": "성인 : 50USD \/  아동 : 50USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8bdba34dcba21d384b4a",
+                    "label": "소요시간",
+                    "value": ""
+                },
+                {
+                    "_id": "682e8bdba34dcba21d384b4b",
+                    "label": "대체일정",
+                    "value": ""
+                }
+            ],
+            "img": ""
+        }
+    ],
+    "description_images": [],
+    "featured": false
+}

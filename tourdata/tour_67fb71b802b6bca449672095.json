@@ -1,0 +1,82 @@
+{
+    "tourReviews": [],
+    "_id": "67fb71b802b6bca449672095",
+    "imgs": [
+        "https:\/\/tourdbzone.b-cdn.net\/product\/314e3cb7-b37c-4b0c-b578-873922618241.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/ee0cb02f-cdf6-4bb7-b92b-bf829d916f58.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/10d2ffb3-b952-4bc1-9b9d-359243aaac32.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/e9d7e371-74e3-450c-812d-da3ddb4c48ea.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/90ba7448-66f8-4053-9147-fcbe46205830.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/4fcb5a3e-525e-4333-9c24-a1574c643604.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/6971f132-8002-4b47-a74d-0a213e300334.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/0ad589f5-9ae0-48ea-8f05-9bf89e94f471.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/b574bcf5-b748-4c7a-a667-fab617ab1b1a.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/e125ffde-69c5-4766-af03-893c4602e06a.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/01355852-afa1-47c9-b1eb-8113743a7526.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/334b391d-91a9-4d31-8a5e-ae1ddc51629b.jpg"
+    ],
+    "title": "[부산출발][오키나와2박3일][시내호텔1박+리조트1박] 나하시내1박 + 사잔비치 리조트급 1박  \/ 츄라우미수족관\/ 우미카지테라스\/ 국제거리",
+    "price": 1019000,
+    "price_k": 1019000,
+    "price_b": 150000,
+    "category": [
+        "지방출발",
+        "일본(부산출발)",
+        "오키나와"
+    ],
+    "transportation": [
+        "이스타 항공 : 김해국제공항 <->오키나와(나하) 이스타항공 이용"
+    ],
+    "meal": [
+        "철판스테이크 :  철판스테이크로 제공됩니다. (현지사정에 의해 변동될 수 있습니다.)",
+        "타코라이스 유시두부 또는 토반야키 : 타코라이스 유시두부 또는 토반야키로 제공됩니다. (현지사정에 의해 변동될 수 있습니다.)"
+    ],
+    "tourism": [
+        "우미카지 테라스 : 일본의 아기자기한 분위기와 유럽의 감성이 더해진 명소",
+        "슈리성 : 류큐왕국의 역사가 있는 곳",
+        "아메리칸 빌리지 : 오키나와 속 작은 미국",
+        "츄라우미 수족관 : 세계 최대의 츄라우미 수족관에서 돌고래 쇼 관람",
+        "코우리지마 대교 : 오키나와 북부 섬에 바다색이 예쁘고 길고 긴 다리",
+        "만좌모 : 바다를 바라보는 코끼리 바위",
+        "국제거리 : 나하 최대의 번화가"
+    ],
+    "stay": [
+        "사잔비치호텔 : 모든 객실은 발코니에서 바다 전망이 보이는 호텔",
+        "퍼시픽 호텔 오키나와 또는 동급(2인1실 트윈기준) : 숙박은 출발1일전 확정되며 담당자를 통해 안내드립니다."
+    ],
+    "insurance": [
+        "해외 여행자보험(최대1억원\/KB손해보험)"
+    ],
+    "included_text": [
+        "[왕복항공권]",
+        "[TAX]",
+        "[현지공항세]",
+        "[제세공과금]",
+        "[유류할증료]",
+        "[일정표상의 숙박]2인1실 기준",
+        "[일정표상의 식사]",
+        "[일정표상의 관광지 입장료]",
+        "[여행자 보험]",
+        "[전용차량]"
+    ],
+    "excluded_text": [
+        "[왕복항공권]",
+        "[TAX]",
+        "[현지공항세]",
+        "[제세공과금]",
+        "[유류할증료]",
+        "[일정표상의 숙박]2인1실 기준",
+        "[일정표상의 식사]",
+        "[일정표상의 관광지 입장료]",
+        "[여행자 보험]",
+        "[전용차량]"
+    ],
+    "etcTour": [],
+    "description_images": [
+        "https:\/\/tourdbzone.b-cdn.net\/description\/c2cef7eb-8928-4098-b207-810e0d90fca2.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/be20cc6e-3a0c-49e9-9fd2-656e4f30b8df.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/80c70fee-c110-4e9a-802c-c9d7df207f1d.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/d6f4d1e6-a328-4ce7-8492-bb677f881a91.jpg"
+    ],
+    "featured": false
+}

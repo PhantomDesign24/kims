@@ -1,0 +1,126 @@
+{
+    "tourReviews": [],
+    "_id": "67fb71b802b6bca449671f06",
+    "imgs": [
+        "https:\/\/tourdbzone.b-cdn.net\/product\/958a713f-41af-4358-afe0-45dd0933be2e.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/773bcff6-a32b-4164-ba3a-af75c36153c1.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/710a6156-96b3-489f-a7d3-24e45e221cc8.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/dbfe8766-684e-4d81-8fe7-a1858623ab5c.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/98a11526-59d0-40e1-8f26-8424165ad1d6.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/aa948862-5d94-442b-9716-ee176a04a042.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/7d7c586d-ddc9-4113-91dc-f029c85fede2.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/111f433a-2d45-48b0-a40c-11607e36c6bd.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/d5ab2337-9b6c-4516-a366-f9ee0378e6eb.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/ad5f729b-5535-48b0-9d1e-3540c8aab198.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/74cb30c2-8833-4d44-b3fa-d946e1d587e3.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/7b00f8f4-de38-449f-a95b-0c8f8606b6d7.jpg"
+    ],
+    "title": "[여정+][노쇼핑][사랑에 빠지다] 5대 하이라이트 프랑스 일주 7일#NO쇼핑#월드체인4성숙박#보르도#몽생미셀#루아르고성#바르비종 _ HIT",
+    "price": 3990000,
+    "price_k": 3990000,
+    "price_b": 500000,
+    "category": [
+        "자유여행",
+        "여정+"
+    ],
+    "transportation": [
+        "티웨이항공 : 운영항공기 좌석 모니터가 설치되어 있지 않습니다. 개인별 디바이스를 이용하여 즐거운 여행을 즐길 수 있습니다."
+    ],
+    "meal": [
+        "뵈프 부르기뇽 : 소고기 요리로 레드와인, 양파, 버섯 등을 넣은 스튜",
+        "에스카르고 : 프랑스 대표 요리 중 하나로 달팽이 껍질 통째로 파슬리 버터나, 치즈, 와인, 닭육수를 이용한요리"
+    ],
+    "tourism": [
+        "몽생미셸 : 신비로운 아우라를 풍기는 몽생미셸 수도원",
+        "루아르 고성 : 우아하고 기품있는 고성이 많이 남아있는 루아르의 보석",
+        "오르세 미술관 : 다양한 인상파 화가의 작품이 전시된 미술관"
+    ],
+    "stay": [
+        "4성급 호텔 :",
+        "Hotel Inn Paris CDG Airport :",
+        "Novotel Spa Rennes Centre Gare :",
+        "Mercure Bordeaux Centre Chartrons :",
+        "Mercure Tours Centre Gare Hotel  : Mercure Tours Centre Gare Hotel"
+    ],
+    "insurance": [
+        "해외 여행자보험(최대1억원\/KB손해보험)"
+    ],
+    "included_text": [
+        "[왕복항공권] 티웨이항공 일반석",
+        "[유류할증료] 유류할증료는 매달 변동가격이 적용되므로 변경될 수 있습니다.",
+        "[TAX]",
+        "[제세공과금]",
+        "[일정표상의 숙박] 전 일정 4성급 호텔 숙박(2인 1실 기준)",
+        "[일정표상의 식사] 5일차 석식 제외한 전일정 식사",
+        "[일정표상의 관광지 입장료]",
+        "[여행자 보험] 1억원(KB손해보험가입) \/ *여행기간동안만 적용\/연령별 차등적용, *11개월 이하, 81세 이상: 보험가입 제외",
+        "[전용차량] 45인승 전용차량"
+    ],
+    "excluded_text": [
+        "[왕복항공권] 티웨이항공 일반석",
+        "[유류할증료] 유류할증료는 매달 변동가격이 적용되므로 변경될 수 있습니다.",
+        "[TAX]",
+        "[제세공과금]",
+        "[일정표상의 숙박] 전 일정 4성급 호텔 숙박(2인 1실 기준)",
+        "[일정표상의 식사] 5일차 석식 제외한 전일정 식사",
+        "[일정표상의 관광지 입장료]",
+        "[여행자 보험] 1억원(KB손해보험가입) \/ *여행기간동안만 적용\/연령별 차등적용, *11개월 이하, 81세 이상: 보험가입 제외",
+        "[전용차량] 45인승 전용차량"
+    ],
+    "etcTour": [
+        {
+            "_id": "682e8b97a34dcba21d383c7c",
+            "title": "클로뤼세 성",
+            "description": "클로뤼세 성",
+            "info_list": [
+                {
+                    "_id": "682e8b97a34dcba21d383c7d",
+                    "label": "요금",
+                    "value": "성인 : 40유로 \/  아동 : 40유로 \/  유아 : 0유로"
+                },
+                {
+                    "_id": "682e8b97a34dcba21d383c7e",
+                    "label": "소요시간",
+                    "value": "약 1시간30분"
+                },
+                {
+                    "_id": "682e8b97a34dcba21d383c7f",
+                    "label": "대체일정",
+                    "value": "자유시간(가이드 미동행)"
+                }
+            ],
+            "img": ""
+        },
+        {
+            "_id": "682e8b97a34dcba21d383c80",
+            "title": "에펠탑 등정(2층) + 세느강 유람선 탑승",
+            "description": "에펠탑 등정하여 파리 시내 관광 & 세느강 유람선 탑승",
+            "info_list": [
+                {
+                    "_id": "682e8b97a34dcba21d383c81",
+                    "label": "요금",
+                    "value": "성인 : 110유로 \/  아동 : 110유로 \/  유아 : 110유로"
+                },
+                {
+                    "_id": "682e8b97a34dcba21d383c82",
+                    "label": "소요시간",
+                    "value": "약 1시간30분~3시간"
+                },
+                {
+                    "_id": "682e8b97a34dcba21d383c83",
+                    "label": "대체일정",
+                    "value": "호텔로 이동 후 휴식"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/1c5a6c1e-e00c-4457-af23-13e9dce47ab7.jpg"
+        }
+    ],
+    "description_images": [
+        "https:\/\/tourdbzone.b-cdn.net\/description\/8009573a-d1af-4a14-8781-9aa1a9819a72.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/d7fa6e00-a27c-49de-9c26-7f9b74982df5.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/320e0651-e1de-4abe-98ba-864afd0ae946.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/6ac76813-bcd9-4d4c-a98e-e026d8ab60ac.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/d952e25c-9c22-4fdd-9572-aab1e2415992.jpg"
+    ],
+    "featured": false
+}

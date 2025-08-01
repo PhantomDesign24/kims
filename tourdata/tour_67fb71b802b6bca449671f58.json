@@ -1,0 +1,53 @@
+{
+    "tourReviews": [],
+    "_id": "67fb71b802b6bca449671f58",
+    "imgs": [
+        "https:\/\/tourdbzone.b-cdn.net\/product\/255d915b-f0bf-4c85-85cf-bfe96341f8cf.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/bd45cd9c-de0e-4445-862b-ebef6c9b968c.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/b54f70d1-0aac-4efd-ba89-ba3e1eb7dfd0.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/3acf0c7a-ed6d-4f59-9ee3-f514ded307be.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/79e5018a-8a1b-454b-89bc-6d241dc23a4f.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/ebd05177-4b58-4f39-a2a9-e50745587e96.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/96db6ff2-9ae0-4cc5-a778-2547c52f2608.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/99e59c4f-bea3-4873-b77d-522ea7c97777.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/f4beefe0-8dad-4724-8fe5-9779f0d20a3e.jpg"
+    ],
+    "title": "[티웨이항공\/김포출발] 미드타운리처드슨 가오슝 4성급 에어텔 2박3일(조식+여행자보험 포함)",
+    "price": 799000,
+    "price_k": 799000,
+    "price_b": 150000,
+    "category": [
+        "자유여행",
+        "대만\/홍콩\/마카오",
+        "가오슝"
+    ],
+    "transportation": [],
+    "meal": [],
+    "tourism": [],
+    "stay": [
+        "미드타운리처드슨 가오슝 보아이관 : 가오슝 기차역에서 지하철로 1정거장 거리에 있습니다.",
+        "시티스위트 가오슝 진애관 : 고전적으로 꾸며진 객실을 보유하고 있습니다."
+    ],
+    "insurance": [
+        "해외 여행자보험(최대1억원\/KB손해보험)"
+    ],
+    "included_text": [
+        "[왕복항공권]",
+        "[TAX]인천공항세, 현지공항세, 관광기금, 제세공과금",
+        "[유류할증료]",
+        "[일정표상의 숙박]2인1실 기준",
+        "[조식]"
+    ],
+    "excluded_text": [
+        "[왕복항공권]",
+        "[TAX]인천공항세, 현지공항세, 관광기금, 제세공과금",
+        "[유류할증료]",
+        "[일정표상의 숙박]2인1실 기준",
+        "[조식]"
+    ],
+    "etcTour": [],
+    "description_images": [
+        "https:\/\/tourdbzone.b-cdn.net\/description\/53d68cbc-b561-4c40-8731-96440e891fe0.jpg"
+    ],
+    "featured": false
+}

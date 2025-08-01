@@ -1,0 +1,60 @@
+{
+    "tourReviews": [],
+    "_id": "67fb71b802b6bca449671f61",
+    "imgs": [
+        "https:\/\/tourdbzone.b-cdn.net\/product\/ddad54fd-e54e-4d15-bab0-df918fef9e78.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/5b8f07d7-a288-410e-92d1-37b856dafd5c.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/9432e703-7cf1-480f-a9b7-44723769baf8.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/683b3efa-e5bc-435c-ac76-b363f0d940d0.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/c001ac72-3824-4d1d-b451-c57a90a94f1b.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/a2c0dddd-f51a-4f15-ad4e-93a76e2b3ca5.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/693b690f-ef20-4626-829d-856401d44ed4.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/287ec523-fa99-4328-800d-617440c501f3.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/e57505f6-a4cb-4c79-98a9-c9f2cc66d890.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/2cb33a22-899a-4dcb-8c67-4062b6838528.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/4fbcfc61-6435-4ce6-be08-72d70d0a5c15.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/d0d2cce4-17db-43cf-b5d0-902248f5ac21.jpg"
+    ],
+    "title": "[방콕\/자유여행]★18시레이트체크아웃★여류로운 휴양 분위기\/조식맛집\/프랑스식 5성급 유사톤 호텔 5일",
+    "price": 879000,
+    "price_k": 879000,
+    "price_b": 150000,
+    "category": [
+        "자유여행",
+        "태국",
+        "방콕"
+    ],
+    "transportation": [],
+    "meal": [],
+    "tourism": [],
+    "stay": [
+        "유사톤 방콕 호텔 : ★재방문률 1위★ 자연에 둘러싸여 평화로운 휴양지 느낌의 프랑스식 5성급 방콕 호텔"
+    ],
+    "insurance": [
+        "해외 여행자보험(최대1억원\/KB손해보험)"
+    ],
+    "included_text": [
+        "[왕복항공권]인천-방콕 직항 이용 \/ 위탁수하물 포함",
+        "[TAX]인천\/현지 공항 세금",
+        "[유류할증료]발권 당일 유가와 환율에 따라 변동될 수 있습니다",
+        "[조식]전일 호텔 조식",
+        "[일정표상의 숙박]",
+        "[여행자 보험]"
+    ],
+    "excluded_text": [
+        "[왕복항공권]인천-방콕 직항 이용 \/ 위탁수하물 포함",
+        "[TAX]인천\/현지 공항 세금",
+        "[유류할증료]발권 당일 유가와 환율에 따라 변동될 수 있습니다",
+        "[조식]전일 호텔 조식",
+        "[일정표상의 숙박]",
+        "[여행자 보험]"
+    ],
+    "etcTour": [],
+    "description_images": [
+        "https:\/\/tourdbzone.b-cdn.net\/description\/82938d89-4483-40f4-8950-89e4d0731176.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/3aba772d-6612-4f96-b490-e7762ae78792.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/57432c41-c4fc-4027-bba7-c15a0e29ffac.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/1ff33cbc-9c0c-430f-b1c0-da2b96881a4b.jpg"
+    ],
+    "featured": false
+}

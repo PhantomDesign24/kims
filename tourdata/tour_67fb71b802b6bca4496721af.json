@@ -1,0 +1,149 @@
+{
+    "tourReviews": [],
+    "_id": "67fb71b802b6bca4496721af",
+    "imgs": [
+        "https:\/\/tourdbzone.b-cdn.net\/product\/6c32e6fb-8737-4c5a-9ae5-328e53dde06e.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/210bcf68-7af8-4ce5-92c4-f49339eb8b8b.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/94b78a65-98b8-4ff0-9ea2-9fb867749279.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/1303c90e-b829-4412-9e6a-a093f3aa1b76.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/b17b38c7-0c3c-40eb-a0e7-aaecce3128e3.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/77a7c19b-2cea-4103-9ccf-ae0006891a6f.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/61760696-4e6b-44e5-a958-0467a6cc5412.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/2b93d039-800e-49d4-9d9c-52bce562d041.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/e1bca077-f5bc-4c83-85e7-7b96060344eb.jpg"
+    ],
+    "title": "[NO쇼핑\/싱가포르] OZ 전일관광#특급호텔 5일",
+    "price": 1379000,
+    "price_k": 1379000,
+    "price_b": 150000,
+    "category": [
+        "해외여행",
+        "동남아",
+        "싱가포르"
+    ],
+    "transportation": [],
+    "meal": [],
+    "tourism": [],
+    "stay": [],
+    "insurance": [
+        "해외 여행자보험(최대1억원)"
+    ],
+    "included_text": [
+        "[왕복항공권]",
+        "[유류할증료]유류할증료는 국제 유가 및 IATA국제항공수송협회의 공시 환율에 따라 변동 될 수 있음.   &nbsp;변동에 따라 추가요금이 발생될 수 있으며, 추가요금 발생의 경우 해피콜시 안내드립니다.",
+        "[TAX]",
+        "[일정표상의 숙박]2인1실 기준",
+        "[일정표상의 식사]",
+        "[일정표상의 관광지 입장료]",
+        "[전용차량]",
+        "[여행자 보험]"
+    ],
+    "excluded_text": [
+        "[왕복항공권]",
+        "[유류할증료]유류할증료는 국제 유가 및 IATA국제항공수송협회의 공시 환율에 따라 변동 될 수 있음.   &nbsp;변동에 따라 추가요금이 발생될 수 있으며, 추가요금 발생의 경우 해피콜시 안내드립니다.",
+        "[TAX]",
+        "[일정표상의 숙박]2인1실 기준",
+        "[일정표상의 식사]",
+        "[일정표상의 관광지 입장료]",
+        "[전용차량]",
+        "[여행자 보험]"
+    ],
+    "etcTour": [
+        {
+            "_id": "682e8c21a34dcba21d3866d8",
+            "title": "T.디스커버리 싱가포르 1",
+            "description": "리버보트 + 2층버스 + 윙스오브타임",
+            "info_list": [
+                {
+                    "_id": "682e8c21a34dcba21d3866d9",
+                    "label": "요금",
+                    "value": "성인 : 140USD \/  아동 : 140USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8c21a34dcba21d3866da",
+                    "label": "소요시간",
+                    "value": "120분"
+                },
+                {
+                    "_id": "682e8c21a34dcba21d3866db",
+                    "label": "대체일정",
+                    "value": "대체일정 따로 없음 \/ 가이드 안내에 따라 지정장소 대기"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/a1653333-33c5-4b6a-9bf2-e6796fe40312.jpg"
+        },
+        {
+            "_id": "682e8c21a34dcba21d3866dc",
+            "title": "T.디스커버리 싱가포르 2",
+            "description": "리버보트 + 2층버스 + 윙스오브타임 + 스카이파크전망대",
+            "info_list": [
+                {
+                    "_id": "682e8c21a34dcba21d3866dd",
+                    "label": "요금",
+                    "value": "성인 : 180USD \/  아동 : 180USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8c21a34dcba21d3866de",
+                    "label": "소요시간",
+                    "value": "160분"
+                },
+                {
+                    "_id": "682e8c21a34dcba21d3866df",
+                    "label": "대체일정",
+                    "value": "대체일정 따로 없음 \/ 가이드 안내에 따라 지정장소 대기"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/13f6987c-eab5-4e56-bf73-c3f4db07ea87.jpg"
+        },
+        {
+            "_id": "682e8c21a34dcba21d3866e0",
+            "title": "T.디스커버리 싱가포르 3",
+            "description": "리버보트 + 2층버스 + 윙스오브타임 + 플라이어",
+            "info_list": [
+                {
+                    "_id": "682e8c21a34dcba21d3866e1",
+                    "label": "요금",
+                    "value": "성인 : 200USD \/  아동 : 200USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8c21a34dcba21d3866e2",
+                    "label": "소요시간",
+                    "value": "155분"
+                },
+                {
+                    "_id": "682e8c21a34dcba21d3866e3",
+                    "label": "대체일정",
+                    "value": "대체일정 따로 없음 \/ 가이드 안내에 따라 지정장소 대기"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/c0916065-26b9-42db-9ada-01b130ee842b.jpg"
+        },
+        {
+            "_id": "682e8c21a34dcba21d3866e4",
+            "title": "T.디스커버리 싱가포르 4",
+            "description": "리버보트 + 2층버스 + 윙스오브타임 + 플라이어 + 스카이파크전망대",
+            "info_list": [
+                {
+                    "_id": "682e8c21a34dcba21d3866e5",
+                    "label": "요금",
+                    "value": "성인 : 245USD \/  아동 : 245USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8c21a34dcba21d3866e6",
+                    "label": "소요시간",
+                    "value": "240분"
+                },
+                {
+                    "_id": "682e8c21a34dcba21d3866e7",
+                    "label": "대체일정",
+                    "value": "대체일정 따로 없음 \/ 가이드 안내에 따라 지정장소 대기"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/dac18c0f-8353-45cb-b386-f048ed5e37f3.jpg"
+        }
+    ],
+    "description_images": [
+        "https:\/\/tourdbzone.b-cdn.net\/description\/aed93ee2-0a82-485d-98be-3817e9b1c066.jpg"
+    ],
+    "featured": false
+}

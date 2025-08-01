@@ -1,0 +1,64 @@
+{
+    "tourReviews": [],
+    "_id": "67fb71b802b6bca4496721cd",
+    "imgs": [
+        "https:\/\/tourdbzone.b-cdn.net\/product\/e8e79ad7-64aa-458a-ae48-8455a1b3b932.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/0791ffbb-8611-4afd-b0d6-950052a0ddd5.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/0d7eb38a-b0c9-41d6-83d3-8f4161c7df7c.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/00c2c70f-c0f0-4c0c-873e-04ff1d05faa4.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/e787e7a5-c26e-4c18-b799-9c0aed1ca197.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/d6e405f3-2320-491e-8923-6eb7f75084d4.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/7f5632f0-f294-42d9-b03d-f571b681c546.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/cadc051c-179a-41a9-8ace-0c954de0a2c3.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/01626cb7-7b8f-4523-9a25-ae5a0a4eb2c2.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/72093623-310c-4664-b4d3-593db8a09719.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/0c7b99a5-6676-4146-87bb-5fb804681299.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/ebb6cdbb-b02d-4f72-b1c2-bdd6fa1750c6.jpg"
+    ],
+    "title": "[클럽메드 발리] #완벽휴양 #올인클루시브 #왕복항공권+여행자보험 대한항공 6일",
+    "price": 3309000,
+    "price_k": 3009000,
+    "price_b": 150000,
+    "category": [
+        "해외여행",
+        "동남아",
+        "발리"
+    ],
+    "transportation": [
+        "📍 대한항공 참고사항 : 해당 항공사는 실시간 예약조건입니다. 예약시점과 결제시점에 상품가격이 달라질 수 있습니다."
+    ],
+    "meal": [],
+    "tourism": [],
+    "stay": [
+        "클럽메드 발리 : 아름다운 자연과 신비로운 발리니즘 문화"
+    ],
+    "insurance": [
+        "여행자보험이 적용되지 않는 상품입니다."
+    ],
+    "included_text": [
+        "[왕복항공권]",
+        "[TAX]",
+        "[유류할증료]　발권일에 따라 변동될 수 있으며 이에 따른 추가비용이 발생 될 수 있습니다",
+        "[일정표상의 숙박]",
+        "[일정표상의 식사]",
+        "[여행자 보험]"
+    ],
+    "excluded_text": [
+        "[왕복항공권]",
+        "[TAX]",
+        "[유류할증료]　발권일에 따라 변동될 수 있으며 이에 따른 추가비용이 발생 될 수 있습니다",
+        "[일정표상의 숙박]",
+        "[일정표상의 식사]",
+        "[여행자 보험]"
+    ],
+    "etcTour": [],
+    "description_images": [
+        "https:\/\/tourdbzone.b-cdn.net\/description\/7744c12f-a48a-46f7-a3cc-d3f6707e1207.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/c346a85d-87c3-46af-8aee-e5856aea2511.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/bedd1371-1863-4f8b-8690-dbe0fce554ac.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/3c89dc0d-83d0-4449-a100-742a2bd162c1.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/4d0a8ab7-e1f7-4098-81af-e99f16eac96b.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/2683eb77-6145-4eae-aede-bc6a361dbb53.jpg"
+    ],
+    "featured": false
+}

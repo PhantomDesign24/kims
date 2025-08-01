@@ -1,0 +1,277 @@
+{
+    "tourReviews": [],
+    "_id": "67fb71b802b6bca4496720cf",
+    "imgs": [
+        "https:\/\/tourdbzone.b-cdn.net\/product\/95cdc0f5-c379-46ae-bbcb-5e21f14bed0d.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/fdf9b74a-39c7-4828-9574-679aed97e5d5.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/2f22705a-7221-4300-9a82-2454417e9f6a.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/b2d3733c-27bb-47e5-b169-2e0ae9ad20d2.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/0db8085b-56f0-46f0-ad32-b32498678237.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/20745dbc-c47f-4ed3-9eff-eee6fe9e01e1.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/700b880b-bd52-4434-bdef-489ba21b5d4a.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/c9d0aa0f-df67-42fc-88d6-011aca088772.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/dcb605a0-eda2-4eaf-9712-09157c33ae57.jpg"
+    ],
+    "title": "[대구출발\/실속]연길\/백두산 3박4일 북+서파",
+    "price": 809000,
+    "price_k": 809000,
+    "price_b": 150000,
+    "category": [
+        "지방출발",
+        "중국\/몽골(부산출발)",
+        "대구출발",
+        "청주출발",
+        "백두산"
+    ],
+    "transportation": [],
+    "meal": [
+        "냉면+꿔바로우 : 냉면과 함께 즐기는 탕수육과 비슷하지만 얇게 저민 고기를 튀긴 꿔바로우",
+        "연변요리 : 연변에서 맛볼수 있는 연변 전통 요리"
+    ],
+    "tourism": [
+        "천지 : 동북 최고의 고산호, 천지",
+        "백두산 천지(서파코스) : 얕은 계단을 트레킹하며 오르는 코스",
+        "백두산 천지(북파코스)  : 입산 후 셔틀탑승 1시간 이동 =>  등정차량으로 환승 => 천지입구도착 =>  도보 200M 이동",
+        "장백폭포 : 온천수가 흘러 사계절 얼어붙지 않는 백두산 장백폭포",
+        "백두산 온천지대 : 살아숨쉬는 화산 백두산 온천 지대",
+        "두만강 강변공원 : 두만강을 끼고 서로 마주한 중국과 북한을 만날수 있는곳"
+    ],
+    "stay": [
+        "크리스탈 국제 또는 천수 국제호텔 또는 동급 : 크리스탈 국제 또는 천수 국제호텔 또는 동급",
+        "연길 플로랄 또는 풋볼 국제호텔 또는 동급 : 연길 플로랄 또는 풋볼 국제호텔 또는 동급"
+    ],
+    "insurance": [
+        "해외 여행자보험(최대1억원\/KB손해보험)"
+    ],
+    "included_text": [
+        "[왕복항공권]일정표 상 왕복항공권 (여정변경불가)",
+        "[TAX]김해공항세,현지공항세,관광기금,제세공과금",
+        "[유류할증료]예약 당월 유류할증료",
+        "[일정표상의 숙박]2인 1실 기준 (3인 1실 시, 엑스트라 베드 제공)",
+        "[일정표상의 식사]일정표 상 기재된 식사",
+        "[일정표상의 관광지 입장료]일정표 상 기재된 관광지 입장료",
+        "[여행자 보험]최대 1억원 보장",
+        "[전용차량]행사 인원에 따라 배정"
+    ],
+    "excluded_text": [
+        "[왕복항공권]일정표 상 왕복항공권 (여정변경불가)",
+        "[TAX]김해공항세,현지공항세,관광기금,제세공과금",
+        "[유류할증료]예약 당월 유류할증료",
+        "[일정표상의 숙박]2인 1실 기준 (3인 1실 시, 엑스트라 베드 제공)",
+        "[일정표상의 식사]일정표 상 기재된 식사",
+        "[일정표상의 관광지 입장료]일정표 상 기재된 관광지 입장료",
+        "[여행자 보험]최대 1억원 보장",
+        "[전용차량]행사 인원에 따라 배정"
+    ],
+    "etcTour": [
+        {
+            "_id": "682e8be5a34dcba21d384e63",
+            "title": "송이구이",
+            "description": "송이구이",
+            "info_list": [
+                {
+                    "_id": "682e8be5a34dcba21d384e64",
+                    "label": "요금",
+                    "value": "성인 : 40USD \/  아동 : 40USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8be5a34dcba21d384e65",
+                    "label": "소요시간",
+                    "value": ""
+                },
+                {
+                    "_id": "682e8be5a34dcba21d384e66",
+                    "label": "대체일정",
+                    "value": ""
+                }
+            ],
+            "img": ""
+        },
+        {
+            "_id": "682e8be5a34dcba21d384e67",
+            "title": "산천어특식",
+            "description": "산천어특식",
+            "info_list": [
+                {
+                    "_id": "682e8be5a34dcba21d384e68",
+                    "label": "요금",
+                    "value": "성인 : 20USD \/  아동 : 20USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8be5a34dcba21d384e69",
+                    "label": "소요시간",
+                    "value": "약 1시간"
+                },
+                {
+                    "_id": "682e8be5a34dcba21d384e6a",
+                    "label": "대체일정",
+                    "value": "기존 식사 일정 진행"
+                }
+            ],
+            "img": ""
+        },
+        {
+            "_id": "682e8be5a34dcba21d384e6b",
+            "title": "5D플라잉체험",
+            "description": "백두산의 모습을 5D를 통해 체험할 수 있는 상품",
+            "info_list": [
+                {
+                    "_id": "682e8be5a34dcba21d384e6c",
+                    "label": "요금",
+                    "value": "성인 : 40USD \/  아동 : 40USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8be5a34dcba21d384e6d",
+                    "label": "소요시간",
+                    "value": ""
+                },
+                {
+                    "_id": "682e8be5a34dcba21d384e6e",
+                    "label": "대체일정",
+                    "value": ""
+                }
+            ],
+            "img": ""
+        },
+        {
+            "_id": "682e8be5a34dcba21d384e6f",
+            "title": "백두산 북파 VIP통로",
+            "description": "백두산 북파를 더욱 더 빠르게 이용할 수 있는 코스입니다.",
+            "info_list": [
+                {
+                    "_id": "682e8be5a34dcba21d384e70",
+                    "label": "요금",
+                    "value": "성인 : 70USD \/  아동 : 70USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8be5a34dcba21d384e71",
+                    "label": "소요시간",
+                    "value": "약 1~2시간 소요"
+                },
+                {
+                    "_id": "682e8be5a34dcba21d384e72",
+                    "label": "대체일정",
+                    "value": "모든 고객 동의하에 진행 가능"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/4158138d-813f-49ff-8307-2dfac052648c.jpg"
+        },
+        {
+            "_id": "682e8be5a34dcba21d384e73",
+            "title": "발+전신마사지",
+            "description": "여행의 피로를 풀어줄 발+전신마사지 90분",
+            "info_list": [
+                {
+                    "_id": "682e8be5a34dcba21d384e74",
+                    "label": "요금",
+                    "value": "성인 : 50USD \/  아동 : 50USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8be5a34dcba21d384e75",
+                    "label": "소요시간",
+                    "value": "약90분"
+                },
+                {
+                    "_id": "682e8be5a34dcba21d384e76",
+                    "label": "대체일정",
+                    "value": "마사지샵에서 휴식(가이드 미동행)"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/b493f5df-f3a4-48e3-a7a1-8b1908877cc4.jpg"
+        },
+        {
+            "_id": "682e8be5a34dcba21d384e77",
+            "title": "전신마사지",
+            "description": "중국 전통 전신마사지",
+            "info_list": [
+                {
+                    "_id": "682e8be5a34dcba21d384e78",
+                    "label": "요금",
+                    "value": "성인 : 40USD \/  아동 : 40USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8be5a34dcba21d384e79",
+                    "label": "소요시간",
+                    "value": "약 60분"
+                },
+                {
+                    "_id": "682e8be5a34dcba21d384e7a",
+                    "label": "대체일정",
+                    "value": "주변 자유 시간(가이드 미동행)"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/fe2f693e-4e9b-41b9-86d1-af62eef28714.jpg"
+        },
+        {
+            "_id": "682e8be5a34dcba21d384e7b",
+            "title": "미디어아트뮤지엄+연길민속원",
+            "description": "미디어아트뮤지엄+연길민속원",
+            "info_list": [
+                {
+                    "_id": "682e8be5a34dcba21d384e7c",
+                    "label": "요금",
+                    "value": "성인 : 20USD \/  아동 : 20USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8be5a34dcba21d384e7d",
+                    "label": "소요시간",
+                    "value": ""
+                },
+                {
+                    "_id": "682e8be5a34dcba21d384e7e",
+                    "label": "대체일정",
+                    "value": ""
+                }
+            ],
+            "img": ""
+        },
+        {
+            "_id": "682e8be5a34dcba21d384e7f",
+            "title": "왕조성지온천욕 또는 퓨어온천욕",
+            "description": "왕조성지온천욕 또는 퓨어온천욕",
+            "info_list": [
+                {
+                    "_id": "682e8be5a34dcba21d384e80",
+                    "label": "요금",
+                    "value": "성인 : 50USD \/  아동 : 50USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8be5a34dcba21d384e81",
+                    "label": "소요시간",
+                    "value": ""
+                },
+                {
+                    "_id": "682e8be5a34dcba21d384e82",
+                    "label": "대체일정",
+                    "value": ""
+                }
+            ],
+            "img": ""
+        },
+        {
+            "_id": "682e8be5a34dcba21d384e83",
+            "title": "양꼬치무제한+연변특색온면+맥주1병",
+            "description": "양꼬치무제한+연변특색온면+맥주1병",
+            "info_list": [
+                {
+                    "_id": "682e8be5a34dcba21d384e84",
+                    "label": "요금",
+                    "value": "성인 : 40USD \/  아동 : 40USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8be5a34dcba21d384e85",
+                    "label": "소요시간",
+                    "value": ""
+                },
+                {
+                    "_id": "682e8be5a34dcba21d384e86",
+                    "label": "대체일정",
+                    "value": ""
+                }
+            ],
+            "img": ""
+        }
+    ],
+    "description_images": [],
+    "featured": false
+}

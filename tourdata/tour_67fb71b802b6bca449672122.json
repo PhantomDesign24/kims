@@ -1,0 +1,80 @@
+{
+    "tourReviews": [],
+    "_id": "67fb71b802b6bca449672122",
+    "imgs": [
+        "https:\/\/tourdbzone.b-cdn.net\/product\/4b4c7a8f-7832-47ed-b1a2-81b0c535ec33.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/04317796-9c01-4b62-96d4-9b42ee501f71.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/501d92e9-7d7d-47c1-8808-080ca98e4d46.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/71c53fff-4c20-444d-8ef9-44b065b77026.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/b7620235-20fe-4e55-bd35-b7c35b324faf.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/53f6cc29-2b5e-4aeb-958a-51f89b04baf7.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/90a94811-6a0d-4722-93ad-3b3718200aeb.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/fc0d3951-84d1-4049-ae2b-2b1a6c990eed.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/09557538-e26a-4de9-972d-1f67cb2e8bd1.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/df538b6c-b547-48f5-b1a8-b87e3c6217c0.jpg"
+    ],
+    "title": "[티웨이항공\/오후출발] 대만 타이중+아리산 NO쇼핑 3박4일",
+    "price": 1149000,
+    "price_k": 1149000,
+    "price_b": 150000,
+    "category": [
+        "해외여행",
+        "대만\/홍콩\/마카오",
+        "대만 타이중"
+    ],
+    "transportation": [],
+    "meal": [
+        "딘타이펑 : 대만의 샤오롱바오(소룡포)를 즐길 수 있는 식당",
+        "칭징저훠궈 : 타이중에 위치한 여행자라면 방문해봐야하는 샤브샤브 식당입니다."
+    ],
+    "tourism": [],
+    "stay": [],
+    "insurance": [
+        "해외 여행자보험(최대1억원\/KB손해보험)"
+    ],
+    "included_text": [
+        "[왕복항공권]",
+        "[TAX]인천공항세, 현지공항세, 관광기금, 제세공과금",
+        "[일정표상의 숙박]2인1실 기준",
+        "[일정표상의 식사]",
+        "[일정표상의 관광지 입장료]",
+        "[여행자 보험]KB손해보험",
+        "[전용차량]"
+    ],
+    "excluded_text": [
+        "[왕복항공권]",
+        "[TAX]인천공항세, 현지공항세, 관광기금, 제세공과금",
+        "[일정표상의 숙박]2인1실 기준",
+        "[일정표상의 식사]",
+        "[일정표상의 관광지 입장료]",
+        "[여행자 보험]KB손해보험",
+        "[전용차량]"
+    ],
+    "etcTour": [
+        {
+            "_id": "682e8bfba34dcba21d38551c",
+            "title": "발마사지",
+            "description": "여행의 피로를 씻어주는 시원한 발마사지입니다.",
+            "info_list": [
+                {
+                    "_id": "682e8bfba34dcba21d38551d",
+                    "label": "요금",
+                    "value": "성인 : 30USD \/  아동 : 30USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8bfba34dcba21d38551e",
+                    "label": "소요시간",
+                    "value": "약 30분 소요"
+                },
+                {
+                    "_id": "682e8bfba34dcba21d38551f",
+                    "label": "대체일정",
+                    "value": "마사지샵 근처 자유시간(가이드 미동행)"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/8e4f3c55-87d4-4172-b91d-bcde0afff001.jpg"
+        }
+    ],
+    "description_images": [],
+    "featured": false
+}

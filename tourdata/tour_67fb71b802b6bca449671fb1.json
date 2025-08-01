@@ -1,0 +1,60 @@
+{
+    "tourReviews": [],
+    "_id": "67fb71b802b6bca449671fb1",
+    "imgs": [
+        "https:\/\/tourdbzone.b-cdn.net\/product\/05f1a1dd-b191-446e-8faa-cfd8d1918308.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/a759b8ac-f37c-431e-ba7f-db9923401d54.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/d5a8b1f3-0748-4536-8ea6-69fee2e02ff7.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/b5b2d0c5-7971-4b35-9a11-54eee72d1e06.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/fa984e84-be57-4b2e-bca9-fed7bdf5d2a9.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/1c6764fd-15a4-4fe1-adb1-ae61e46b5cb9.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/9df8355a-557a-4ff0-9b21-ff037be06e7b.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/103cb482-8a3a-4219-8796-e8ca65c2ce44.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/a25c012c-e1d7-4c49-82de-5f69ef73863a.jpg"
+    ],
+    "title": "[사랑하니까♥ 스페인일주 9일] #공항픽업#가이드투어#알함브라궁전",
+    "price": 3090000,
+    "price_k": 0,
+    "price_b": 0,
+    "category": [
+        "허니문",
+        "유럽",
+        "스페인\/포르투칼"
+    ],
+    "transportation": [
+        "🛫 대한항공 or 아시아나 : 실시간 항공 예약으로 기본운임 마감시 변동될수 있으며, 리턴 변경 및 추가 가능 합니다."
+    ],
+    "meal": [],
+    "tourism": [
+        "🎨 가우디 투어  : 스페인의 거장 '가우디' 의 숨결을  느껴볼 수 있는 투어",
+        "💃 세비야 시내투어 오전반일  : 스페인 역사의 중심지, 세비야 시내를 구석구석 둘러볼 수 있는 투어",
+        "🛕 알함브라 궁전투어(입장료포함)  : 알함브라 궁전에 얽힌 다양한 이야기를 가이드와 함께 감상할 수 있습니다."
+    ],
+    "stay": [
+        "🏰 준특급(일급), 준급호텔 : 전 일정 시내중심, 조식 포함, 가성비 좋은 호텔로 진행 됩니다."
+    ],
+    "insurance": [
+        "해외 여행자보험(최대1억원\/DB손해보험)"
+    ],
+    "included_text": [
+        "[왕복항공권] 유류할증료 및 텍스",
+        "[일정표상의 숙박] 전 일정 시내중심 준급~준특급 호텔",
+        "[일정표상의 식사] 전 일정 호텔 조식 서비스",
+        "[중간구간 교통]바르셀로나-&gt;그라나다 구간항공 \/ 그라나다-&gt;세비야 구간버스 \/ 세비야-&gt;마드리드-&gt;바르셀로나 구간열차 (2등석)",
+        "[공항\/숙소 픽업] 바르셀로나 공항-&gt;호텔 전용 픽업차량 (편도1회)",
+        "[자유일정 시 가이드 서비스]바르셀로나 가우디 반일투어, 알함브라궁전 반일투어, 세비야 시내 반일투어",
+        "[여행자 보험]"
+    ],
+    "excluded_text": [
+        "[왕복항공권] 유류할증료 및 텍스",
+        "[일정표상의 숙박] 전 일정 시내중심 준급~준특급 호텔",
+        "[일정표상의 식사] 전 일정 호텔 조식 서비스",
+        "[중간구간 교통]바르셀로나-&gt;그라나다 구간항공 \/ 그라나다-&gt;세비야 구간버스 \/ 세비야-&gt;마드리드-&gt;바르셀로나 구간열차 (2등석)",
+        "[공항\/숙소 픽업] 바르셀로나 공항-&gt;호텔 전용 픽업차량 (편도1회)",
+        "[자유일정 시 가이드 서비스]바르셀로나 가우디 반일투어, 알함브라궁전 반일투어, 세비야 시내 반일투어",
+        "[여행자 보험]"
+    ],
+    "etcTour": [],
+    "description_images": [],
+    "featured": false
+}

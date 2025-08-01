@@ -1,0 +1,277 @@
+{
+    "tourReviews": [],
+    "_id": "67fb71b802b6bca449671f18",
+    "imgs": [
+        "https:\/\/tourdbzone.b-cdn.net\/product\/791bf1f3-23d4-449d-8269-c9efb8e7508b.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/00583139-6dd4-4d94-9428-a32038e1d8b1.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/e8cf24d9-300b-414c-8ce3-6f3eeb2f10dd.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/36e9cb0d-8b28-4914-8c44-a5be42bf6c5a.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/455e7465-9ceb-4b1a-8f53-d0bbd6174038.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/ffe9d7b7-04ea-41f0-a406-f9efc7dfa3f0.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/b7afda8a-e3b0-4337-9cf2-5a53e7179635.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/dfb851c9-2b83-4bcb-9685-7755de6a293f.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/8580c43c-5d6e-4600-88b2-5cb6017865ed.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/888915c2-5b1f-4572-ae33-6b19c7e96b3f.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/d1d0b525-dd70-4a72-a698-447427413cc7.jpg"
+    ],
+    "title": "[스테이+대한항공3박5일]치앙마이'월드체인 인터컨티넨탈호텔' SNS핫플카페, 왓우몽 & 2일자유",
+    "price": 1529000,
+    "price_k": 1529000,
+    "price_b": 150000,
+    "category": [
+        "자유여행",
+        "스테이+"
+    ],
+    "transportation": [
+        "대한항공 : Full Service 기내식&음료 제공, 위탁수하물23㎏이용가능, 마일리지 약 3,000 내외 적립",
+        "치앙마이 관광 차량 : 패키지 여행 조인인원 10인까지 승합차, 10인 이상 중\/대형 버스 이용"
+    ],
+    "meal": [
+        "오카쥬 레스토랑 : 치앙마이 유기농 레스토랑 맛집입니다!",
+        "더 뷰 레스토랑  : 치앙마이 타이식 분위기 맛집!"
+    ],
+    "tourism": [
+        "반캉왓 : 치앙마이의 핫플레이스 반캉왓 둘러보기",
+        "왓우몽 : 왕이 기도 하던 전용 공간인 성스러운 터널 사원 왓우몽",
+        "NO.39 또는 춈카페(Chom Cafe) : SNS 핫한 카페 NO.39 또는 아바타카페로 유명한 춈카페"
+    ],
+    "stay": [
+        "인터컨티넨탈 치앙마이 : 인터컨티넨탈 호텔은 유서 깊은 구시가지와 나이트 바자 인근에 있는 5성급 호텔입니다."
+    ],
+    "insurance": [
+        "해외 여행자보험(최대1억원\/KB손해보험)"
+    ],
+    "included_text": [
+        "[왕복항공권]인천-치앙마이 직항 이용",
+        "[TAX]인천\/현지 공항 세금",
+        "[유류할증료]유가 변동에 따라 매월 변동 예정",
+        "[일정표상의 숙박]인터컨티넨탈 치앙마이",
+        "[일정표상의 식사]오카쥬\/더뷰레스토랑",
+        "[일정표상의 관광지 입장료]",
+        "[전용차량]6~9명 진행 시 승합차 이용, 10명 이상 진행 시 중형 버스 이용 예정",
+        "[여행자 보험]KB손해보험",
+        "[가이드\/기사 경비]노팁 상품입니다."
+    ],
+    "excluded_text": [
+        "[왕복항공권]인천-치앙마이 직항 이용",
+        "[TAX]인천\/현지 공항 세금",
+        "[유류할증료]유가 변동에 따라 매월 변동 예정",
+        "[일정표상의 숙박]인터컨티넨탈 치앙마이",
+        "[일정표상의 식사]오카쥬\/더뷰레스토랑",
+        "[일정표상의 관광지 입장료]",
+        "[전용차량]6~9명 진행 시 승합차 이용, 10명 이상 진행 시 중형 버스 이용 예정",
+        "[여행자 보험]KB손해보험",
+        "[가이드\/기사 경비]노팁 상품입니다."
+    ],
+    "etcTour": [
+        {
+            "_id": "682e8baba34dcba21d383dfa",
+            "title": "나이트사파리",
+            "description": "아프리카 열대 동물들과 교감할 수 있습니다.",
+            "info_list": [
+                {
+                    "_id": "682e8baba34dcba21d383dfb",
+                    "label": "요금",
+                    "value": "성인 : 50USD \/  아동 : 50USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8baba34dcba21d383dfc",
+                    "label": "소요시간",
+                    "value": "2시간"
+                },
+                {
+                    "_id": "682e8baba34dcba21d383dfd",
+                    "label": "대체일정",
+                    "value": "개인별 자유시간 OR 전용차량 대기"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/dbc9c597-d191-4afb-90f8-652de3caafbc.jpg"
+        },
+        {
+            "_id": "682e8baba34dcba21d383dfe",
+            "title": "발마사지",
+            "description": "여행중 쌓인 피로를 풀어드립니다.",
+            "info_list": [
+                {
+                    "_id": "682e8baba34dcba21d383dff",
+                    "label": "요금",
+                    "value": "성인 : 30USD \/  아동 : 30USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8baba34dcba21d383e00",
+                    "label": "소요시간",
+                    "value": "1시간"
+                },
+                {
+                    "_id": "682e8baba34dcba21d383e01",
+                    "label": "대체일정",
+                    "value": "개인별 자유시간 OR 전용차량 대기"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/f932d42c-84f5-4781-bcad-cfb38bb5c6cc.jpg"
+        },
+        {
+            "_id": "682e8baba34dcba21d383e02",
+            "title": "전통안마",
+            "description": "수세기에 걸쳐 전해 내려오는 전통 마사지 요법입니다.",
+            "info_list": [
+                {
+                    "_id": "682e8baba34dcba21d383e03",
+                    "label": "요금",
+                    "value": "성인 : 40USD \/  아동 : 40USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8baba34dcba21d383e04",
+                    "label": "소요시간",
+                    "value": "2시간"
+                },
+                {
+                    "_id": "682e8baba34dcba21d383e05",
+                    "label": "대체일정",
+                    "value": "개인별 자유시간 OR 전용차량 대기"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/ca557383-31d8-4aad-9bae-d1b78d54786a.jpg"
+        },
+        {
+            "_id": "682e8baba34dcba21d383e06",
+            "title": "아로마스파",
+            "description": "럭셔리한 고객님들의 건강과 미를 위한 프로그램입니다.",
+            "info_list": [
+                {
+                    "_id": "682e8baba34dcba21d383e07",
+                    "label": "요금",
+                    "value": "성인 : 120USD \/  아동 : 120USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8baba34dcba21d383e08",
+                    "label": "소요시간",
+                    "value": "2시간"
+                },
+                {
+                    "_id": "682e8baba34dcba21d383e09",
+                    "label": "대체일정",
+                    "value": "개인별 자유시간 OR 전용차량 대기"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/abb28e43-a346-4b3e-87ae-fbfeca6674c8.jpg"
+        },
+        {
+            "_id": "682e8baba34dcba21d383e0a",
+            "title": "한방마사지",
+            "description": "한방 약재 허브볼 찜질마사지가 여러분과 함께합니다.",
+            "info_list": [
+                {
+                    "_id": "682e8baba34dcba21d383e0b",
+                    "label": "요금",
+                    "value": "성인 : 50USD \/  아동 : 50USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8baba34dcba21d383e0c",
+                    "label": "소요시간",
+                    "value": "2시간"
+                },
+                {
+                    "_id": "682e8baba34dcba21d383e0d",
+                    "label": "대체일정",
+                    "value": "개인별 자유시간 OR 전용차량 대기"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/6852e419-e53b-4725-8d2c-a51f530eacfa.jpg"
+        },
+        {
+            "_id": "682e8baba34dcba21d383e0e",
+            "title": "카바레쇼",
+            "description": "화려한 트렌스젠더 쇼를 즐길 수 있습니다.",
+            "info_list": [
+                {
+                    "_id": "682e8baba34dcba21d383e0f",
+                    "label": "요금",
+                    "value": "성인 : 30USD \/  아동 : 30USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8baba34dcba21d383e10",
+                    "label": "소요시간",
+                    "value": "1시간"
+                },
+                {
+                    "_id": "682e8baba34dcba21d383e11",
+                    "label": "대체일정",
+                    "value": "개인별 자유시간 OR 전용차량 대기"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/c32b0dba-deff-4cc9-b6af-9ff126c57c03.jpg"
+        },
+        {
+            "_id": "682e8baba34dcba21d383e12",
+            "title": "칸톡디너",
+            "description": "난나왕국의 전통공연+전통음식을 즐길 수 있습니다.",
+            "info_list": [
+                {
+                    "_id": "682e8baba34dcba21d383e13",
+                    "label": "요금",
+                    "value": "성인 : 30USD \/  아동 : 30USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8baba34dcba21d383e14",
+                    "label": "소요시간",
+                    "value": "1시간"
+                },
+                {
+                    "_id": "682e8baba34dcba21d383e15",
+                    "label": "대체일정",
+                    "value": "개인별 자유시간 OR 전용차량 대기"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/3d61d3bc-ba74-4ca0-9f93-195d498dafd8.jpg"
+        },
+        {
+            "_id": "682e8baba34dcba21d383e16",
+            "title": "치앙마이 나이트 시티투어",
+            "description": "옛 란나왕국의 살아있는 생생 체험",
+            "info_list": [
+                {
+                    "_id": "682e8baba34dcba21d383e17",
+                    "label": "요금",
+                    "value": "성인 : 50USD \/  아동 : 50USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8baba34dcba21d383e18",
+                    "label": "소요시간",
+                    "value": "1시간 30분"
+                },
+                {
+                    "_id": "682e8baba34dcba21d383e19",
+                    "label": "대체일정",
+                    "value": "개인별 자유시간 OR 전용차량 대기"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/cef32116-df2f-41e5-b356-bdd28d90bc74.jpg"
+        },
+        {
+            "_id": "682e8baba34dcba21d383e1a",
+            "title": "코끼리&뗏목트래킹",
+            "description": "태국인들이  행운을 가져 다 준다고 믿는 코끼리 등에 타고 산길 유람, 우마차와 뗏목 트레킹까지!!",
+            "info_list": [
+                {
+                    "_id": "682e8baba34dcba21d383e1b",
+                    "label": "요금",
+                    "value": "성인 : 50USD \/  아동 : 50USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8baba34dcba21d383e1c",
+                    "label": "소요시간",
+                    "value": "2시간"
+                },
+                {
+                    "_id": "682e8baba34dcba21d383e1d",
+                    "label": "대체일정",
+                    "value": "차량내 대기 및 캠프내 자유시간"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/356e8088-79cf-4cf0-8f06-f16ae7f0a0ff.jpg"
+        }
+    ],
+    "description_images": [],
+    "featured": false
+}

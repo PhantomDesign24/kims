@@ -1,0 +1,253 @@
+{
+    "tourReviews": [],
+    "_id": "67fb71b802b6bca4496720c9",
+    "imgs": [
+        "https:\/\/tourdbzone.b-cdn.net\/product\/f7f23880-3b55-479e-bcc2-3291dd77d966.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/696f7450-5605-4dd5-bc35-4d3f13291a84.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/58a66425-c6d0-4968-a694-5abb0da27791.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/de176502-0c2b-49c3-93d8-c213ff22c5a0.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/ad509ef4-6564-4088-92d2-f99f870f0299.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/a853d854-92ff-4058-acd4-d7342707013c.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/2e1a38fb-a83c-4ef7-b111-875e801f6dbf.jpg"
+    ],
+    "title": "[💖쉐라톤 1박💖] #대구출발 #비엣젯항공 #전일정 5성급 #나트랑 오전반나절 자유 #달랏 신규호텔 #지프차체험 #메모리쇼 오전출발 5일",
+    "price": 599000,
+    "price_k": 599000,
+    "price_b": 150000,
+    "category": [
+        "지방출발",
+        "동남아(부산출발)",
+        "대구출발",
+        "청주출발",
+        "나트랑\/달랏"
+    ],
+    "transportation": [],
+    "meal": [],
+    "tourism": [
+        "롱선사 : 14M의 거대한 백불상이 있는 불교사원 롱선사",
+        "죽림사원 : 부처님의 휴식 공간인 죽림사원 관광",
+        "크레이지하우스 : 10대 건축물 중 하나인 크레이지하우스 관광",
+        "다딴라폭포 : 선녀들의 비밀 호수 다딴라폭포 관광",
+        "달랏기차역 : 사진핫플 달랏기차역",
+        "바오다이황제별장 : 응우옌왕조의 마지막황제인 바오다이왕의 여름별장",
+        "랑비앙마운틴 : 유네스코 세계생물보존지역으로 공기가 좋고 푸르른 나무들로 녹음진 곳이다",
+        "달랏 쓰엉흐엉호수 : 달랏 시내 중심에 있는 호수"
+    ],
+    "stay": [
+        "쉐라톤 나트랑 호텔 & 스파 : 🤩 쉐라톤 2박 주니어스위트 업그레이드 1인 5만원 추가 (객실 체크 후 가능 여부 안내드립니다)",
+        "머펄 호텔 또는 동급(5성) : 달랏 머펄 호텔은 달랏중심에서 위치한 고급스러운 설계로 5성급 호텔 중 하나입니다"
+    ],
+    "insurance": [
+        "해외 여행자보험(최대1억원\/KB손해보험)"
+    ],
+    "included_text": [
+        "[왕복항공권]기내식제공X",
+        "[일정표상의 숙박]2인 1실 기준 나트랑1박+달랏2박 \/ 더블, 트윈 랜덤 (현지 사정에 따라 동급 호텔로 변경 될 수 있습니다.)",
+        "[일정표상의 식사]",
+        "[일정표상의 관광지 입장료]",
+        "[여행자 보험]최대 1억 보상 보험 (※외국 국적자는 가입 진행 불가능합니다.)",
+        "[전용차량]"
+    ],
+    "excluded_text": [
+        "[왕복항공권]기내식제공X",
+        "[일정표상의 숙박]2인 1실 기준 나트랑1박+달랏2박 \/ 더블, 트윈 랜덤 (현지 사정에 따라 동급 호텔로 변경 될 수 있습니다.)",
+        "[일정표상의 식사]",
+        "[일정표상의 관광지 입장료]",
+        "[여행자 보험]최대 1억 보상 보험 (※외국 국적자는 가입 진행 불가능합니다.)",
+        "[전용차량]"
+    ],
+    "etcTour": [
+        {
+            "_id": "682e8be5a34dcba21d384fa3",
+            "title": "★달랏 야시장 나이트투어+천국의계단",
+            "description": "달랏 야시장 나이트투어(천국의 계단에서 커피 1잔 제공 + 20분가량 쓰엉호수 마차 탑승)",
+            "info_list": [
+                {
+                    "_id": "682e8be5a34dcba21d384fa4",
+                    "label": "요금",
+                    "value": "성인 : 50USD \/  아동 : 50USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8be5a34dcba21d384fa5",
+                    "label": "소요시간",
+                    "value": "60분"
+                },
+                {
+                    "_id": "682e8be5a34dcba21d384fa6",
+                    "label": "대체일정",
+                    "value": "버스대기 및 주변 자유시간"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/5c1eb479-4034-45d3-bc6b-523facc547b4.jpg"
+        },
+        {
+            "_id": "682e8be5a34dcba21d384fa7",
+            "title": "달랏 관광열차(편도)",
+            "description": "베트남에서 가장 오래된 기차역에서 엔티크한 기차 탑승(편도기준)",
+            "info_list": [
+                {
+                    "_id": "682e8be5a34dcba21d384fa8",
+                    "label": "요금",
+                    "value": "성인 : 30USD \/  아동 : 30USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8be5a34dcba21d384fa9",
+                    "label": "소요시간",
+                    "value": "30분"
+                },
+                {
+                    "_id": "682e8be5a34dcba21d384faa",
+                    "label": "대체일정",
+                    "value": "주변 대기 및 버스대기"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/848b4af4-720a-4506-bdb5-f3f85c6fdac8.jpg"
+        },
+        {
+            "_id": "682e8be5a34dcba21d384fab",
+            "title": "달랏 뚜옌람 보트투어+진흙공원",
+            "description": "달랏 최고의 사진명소 진흙으로 만들어 놓은 예술가들의 상상력 넘치는 작품 관광",
+            "info_list": [
+                {
+                    "_id": "682e8be5a34dcba21d384fac",
+                    "label": "요금",
+                    "value": "성인 : 40USD \/  아동 : 40USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8be5a34dcba21d384fad",
+                    "label": "소요시간",
+                    "value": "60분"
+                },
+                {
+                    "_id": "682e8be5a34dcba21d384fae",
+                    "label": "대체일정",
+                    "value": "주변 대기 및 버스대기"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/3f639cea-4fa7-4488-89eb-f9991c84740f.jpg"
+        },
+        {
+            "_id": "682e8be5a34dcba21d384faf",
+            "title": "다탈라 케이블카+레일바이크",
+            "description": "다탈라 케이블카+레일바이크",
+            "info_list": [
+                {
+                    "_id": "682e8be5a34dcba21d384fb0",
+                    "label": "요금",
+                    "value": "성인 : 60USD \/  아동 : 60USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8be5a34dcba21d384fb1",
+                    "label": "소요시간",
+                    "value": ""
+                },
+                {
+                    "_id": "682e8be5a34dcba21d384fb2",
+                    "label": "대체일정",
+                    "value": ""
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/ae36d6c4-b89e-47fd-a326-40f4ecfaef5d.jpg"
+        },
+        {
+            "_id": "682e8be5a34dcba21d384fb3",
+            "title": "프레쉬 가든",
+            "description": "아름다운 꽃이 가득한 정원 프래쉬가든 관광",
+            "info_list": [
+                {
+                    "_id": "682e8be5a34dcba21d384fb4",
+                    "label": "요금",
+                    "value": "성인 : 50USD \/  아동 : 50USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8be5a34dcba21d384fb5",
+                    "label": "소요시간",
+                    "value": "60분~90분"
+                },
+                {
+                    "_id": "682e8be5a34dcba21d384fb6",
+                    "label": "대체일정",
+                    "value": "주변 대기 및 버스대기"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/0fac1d3b-c340-4363-906b-7ee40c0b45f7.jpg"
+        },
+        {
+            "_id": "682e8be5a34dcba21d384fb7",
+            "title": "씨푸드+랍스터 반마리",
+            "description": "씨푸드+랍스터 반마리",
+            "info_list": [
+                {
+                    "_id": "682e8be5a34dcba21d384fb8",
+                    "label": "요금",
+                    "value": "성인 : 80USD \/  아동 : 80USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8be5a34dcba21d384fb9",
+                    "label": "소요시간",
+                    "value": "60분"
+                },
+                {
+                    "_id": "682e8be5a34dcba21d384fba",
+                    "label": "대체일정",
+                    "value": "일정표내 식사"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/9dd457c2-ffa8-43aa-9271-80d49d15f2ff.jpg"
+        },
+        {
+            "_id": "682e8be5a34dcba21d384fbb",
+            "title": "나트랑 야간시티투어",
+            "description": "나트랑 야간시티투어(야시장+씨클로+맥주+피자)",
+            "info_list": [
+                {
+                    "_id": "682e8be5a34dcba21d384fbc",
+                    "label": "요금",
+                    "value": "성인 : 60USD \/  아동 : 60USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8be5a34dcba21d384fbd",
+                    "label": "소요시간",
+                    "value": "90분"
+                },
+                {
+                    "_id": "682e8be5a34dcba21d384fbe",
+                    "label": "대체일정",
+                    "value": "주변 대기 및 차량대기"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/445584fd-7c9f-4e5c-8f7d-19b789fbe027.jpg"
+        },
+        {
+            "_id": "682e8be5a34dcba21d384fbf",
+            "title": "전신마사지 90분",
+            "description": "여행의 피로를 풀어주는 전신마사지",
+            "info_list": [
+                {
+                    "_id": "682e8be5a34dcba21d384fc0",
+                    "label": "요금",
+                    "value": "성인 : 40USD \/  아동 : 40USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8be5a34dcba21d384fc1",
+                    "label": "소요시간",
+                    "value": ""
+                },
+                {
+                    "_id": "682e8be5a34dcba21d384fc2",
+                    "label": "대체일정",
+                    "value": ""
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/bba0fab2-6f61-4f20-aed2-cd06edb96ce4.jpg"
+        }
+    ],
+    "description_images": [
+        "https:\/\/tourdbzone.b-cdn.net\/description\/460825ab-10f5-4c3e-b7dd-bbefe200dd4f.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/fe0743ab-567b-4576-b67d-345f08247630.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/a3485379-45cb-4aff-ab77-8b129b0452c8.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/e8d90be6-f66f-4d10-b746-4df86eefc413.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/3ddef1c1-0064-466a-89af-9e2ef990457c.jpg"
+    ],
+    "featured": false
+}

@@ -1,0 +1,225 @@
+{
+    "tourReviews": [],
+    "_id": "67fb71b802b6bca449672052",
+    "imgs": [
+        "https:\/\/tourdbzone.b-cdn.net\/product\/7aa4f6fc-cfc4-4791-b3d6-208927b4855f.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/1ad34594-ebc9-4590-aaf8-213e0db89309.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/794ad6cf-5592-4ea3-b06e-85d4ca5f1e77.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/8d8042b7-d146-4855-88d4-2e45c96c374d.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/5422d78a-747c-4ac9-8c4f-685dd4bb5698.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/ad22ebdc-3391-4d10-b032-5416e1b594cb.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/177977e3-86b1-4ce0-bb91-6d0bc43d6eef.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/cbaf4275-0120-4bcf-8281-b4650b0149aa.jpg"
+    ],
+    "title": "[부산출발]발리 페어필드 선셋로드 꾸따 #래프팅+SNS핫플'스윙'+마사지2시간 #우붓관광 #4박6일",
+    "price": 1149000,
+    "price_k": 1149000,
+    "price_b": 150000,
+    "category": [
+        "지방출발",
+        "동남아(부산출발)",
+        "청주출발",
+        "발리"
+    ],
+    "transportation": [
+        "BX,에어부산 : 부산 ↔ 발리 직항노선"
+    ],
+    "meal": [],
+    "tourism": [
+        "▶ 발리 시티투어 (꾸따+스미냑 등 핫플레이스\/약 5시간 소요) : - 오전 자유일정 후 12시 픽업 및 일정 진행 (중식 현지식 제공)",
+        "▶ 아융강 래프팅 + 올드카 투어 : 열대우림 속 액티비티와 우붓 근교에서 클래식카 탑승 및 드라이브",
+        "▶ 우붓 관광 : SNS 포토스팟 뜨갈랄랑 계단식 논 \/ 우붓 시장 \/ 우붓 왕궁 관광",
+        "▶ 남부 투어 : 발리 7대 명소 울루와뚜 절벽사원 \/ 인공절벽 따나바락 절벽 관광"
+    ],
+    "stay": [
+        "페어필드 꾸따 선셋로드 by 메리어트 : 꾸따의 중심에 위치하여 편리한 접근성을 제공하는 4성급 호텔"
+    ],
+    "insurance": [
+        "해외 여행자보험(최대1억원\/KB손해보험)"
+    ],
+    "included_text": [
+        "[왕복항공권]",
+        "[TAX]",
+        "[일정표상의 숙박]",
+        "[일정표상의 식사]",
+        "[일정표상의 관광지 입장료]",
+        "[여행자 보험]",
+        "[전용차량]자유시간에는 제공되지 않습니다."
+    ],
+    "excluded_text": [
+        "[왕복항공권]",
+        "[TAX]",
+        "[일정표상의 숙박]",
+        "[일정표상의 식사]",
+        "[일정표상의 관광지 입장료]",
+        "[여행자 보험]",
+        "[전용차량]자유시간에는 제공되지 않습니다."
+    ],
+    "etcTour": [
+        {
+            "_id": "682e8bdba34dcba21d384b0c",
+            "title": "■ 데이 크루즈",
+            "description": "유람선을 타고 바다로 나가 워터슬라이드,바나나보트,스노클링 체험 (중식 제공)",
+            "info_list": [
+                {
+                    "_id": "682e8bdba34dcba21d384b0d",
+                    "label": "요금",
+                    "value": "성인 : 155USD \/  아동 : 155USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8bdba34dcba21d384b0e",
+                    "label": "소요시간",
+                    "value": "약 7시간"
+                },
+                {
+                    "_id": "682e8bdba34dcba21d384b0f",
+                    "label": "대체일정",
+                    "value": "자유시간"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/9f9be082-2b90-405d-8113-38ff3c33cf2d.jpg"
+        },
+        {
+            "_id": "682e8bdba34dcba21d384b10",
+            "title": "■ 선셋 디너 크루즈",
+            "description": "렘봉안섬으로 이동하는 크루즈여행 + 바비큐식사",
+            "info_list": [
+                {
+                    "_id": "682e8bdba34dcba21d384b11",
+                    "label": "요금",
+                    "value": "성인 : 110USD \/  아동 : 110USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8bdba34dcba21d384b12",
+                    "label": "소요시간",
+                    "value": "약 8시간"
+                },
+                {
+                    "_id": "682e8bdba34dcba21d384b13",
+                    "label": "대체일정",
+                    "value": "자유시간"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/dc47939a-6622-4354-b18f-fd0565d65d23.jpg"
+        },
+        {
+            "_id": "682e8bdba34dcba21d384b14",
+            "title": "■ 발리 마사지",
+            "description": "전통마사지\/아로마오일마사지\/아로마스파마사지\/초콜릿스파 등 다양한 마사지",
+            "info_list": [
+                {
+                    "_id": "682e8bdba34dcba21d384b15",
+                    "label": "요금",
+                    "value": "성인 : 50USD \/  아동 : 50USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8bdba34dcba21d384b16",
+                    "label": "소요시간",
+                    "value": "2시간"
+                },
+                {
+                    "_id": "682e8bdba34dcba21d384b17",
+                    "label": "대체일정",
+                    "value": "자유시간"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/5f854860-e930-4e4e-8650-7228a8776d3a.jpg"
+        },
+        {
+            "_id": "682e8bdba34dcba21d384b18",
+            "title": "■ 짐바란 씨푸드",
+            "description": "짐바란 비치에서 아름다운 석양을 감상하며 씨푸드 식사",
+            "info_list": [
+                {
+                    "_id": "682e8bdba34dcba21d384b19",
+                    "label": "요금",
+                    "value": "성인 : 60USD \/  아동 : 60USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8bdba34dcba21d384b1a",
+                    "label": "소요시간",
+                    "value": "약 2시간"
+                },
+                {
+                    "_id": "682e8bdba34dcba21d384b1b",
+                    "label": "대체일정",
+                    "value": "자유시간"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/ab49eec6-01ae-49ec-b3ca-7826708d0e69.jpg"
+        },
+        {
+            "_id": "682e8bdba34dcba21d384b1c",
+            "title": "■ 발리 동부 투어",
+            "description": "렘푸양사원(천국의 문) \/ 띠르다강가(물의 정원) \/ 따만우중(물의 궁전) 관광",
+            "info_list": [
+                {
+                    "_id": "682e8bdba34dcba21d384b1d",
+                    "label": "요금",
+                    "value": "성인 : 80USD \/  아동 : 80USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8bdba34dcba21d384b1e",
+                    "label": "소요시간",
+                    "value": "약 10시간"
+                },
+                {
+                    "_id": "682e8bdba34dcba21d384b1f",
+                    "label": "대체일정",
+                    "value": "자유시간"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/f55e8846-e919-43ca-a4b9-9095dc6c83d7.jpg"
+        },
+        {
+            "_id": "682e8bdba34dcba21d384b20",
+            "title": "■ 사파리",
+            "description": "사파리 투어 \/ 각종 동물쇼",
+            "info_list": [
+                {
+                    "_id": "682e8bdba34dcba21d384b21",
+                    "label": "요금",
+                    "value": "성인 : 100USD \/  아동 : 100USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8bdba34dcba21d384b22",
+                    "label": "소요시간",
+                    "value": "약 5시간"
+                },
+                {
+                    "_id": "682e8bdba34dcba21d384b23",
+                    "label": "대체일정",
+                    "value": "자유시간"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/d714bea2-f288-43b3-a28a-8a0a7e650567.jpg"
+        },
+        {
+            "_id": "682e8bdba34dcba21d384b24",
+            "title": "■ 스냅 촬영",
+            "description": "현지 사진 작가와 사진촬영",
+            "info_list": [
+                {
+                    "_id": "682e8bdba34dcba21d384b25",
+                    "label": "요금",
+                    "value": "성인 : 65USD \/  아동 : 65USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8bdba34dcba21d384b26",
+                    "label": "소요시간",
+                    "value": "약 2시간"
+                },
+                {
+                    "_id": "682e8bdba34dcba21d384b27",
+                    "label": "대체일정",
+                    "value": "자유시간"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/442cf12b-a7b1-4bea-b4d8-54773119da6a.jpg"
+        }
+    ],
+    "description_images": [
+        "https:\/\/tourdbzone.b-cdn.net\/description\/1190b63f-8bc8-45d1-8863-613bb373ad90.jpg"
+    ],
+    "featured": false
+}

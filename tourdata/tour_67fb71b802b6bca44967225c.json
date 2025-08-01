@@ -1,0 +1,55 @@
+{
+    "tourReviews": [],
+    "_id": "67fb71b802b6bca44967225c",
+    "imgs": [
+        "https:\/\/tourdbzone.b-cdn.net\/product\/2c17b6fe-e05d-4fc2-8b8d-1eaa0500d7fa.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/4e705cee-26a2-4151-9192-360c578d5e1f.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/d00a2019-84a8-45f8-bc8a-1cf2168bf075.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/26064291-eb4e-435b-96bd-232024189f8e.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/cb21fba5-b8f0-4cca-b0e5-2cc1c5dbf4fb.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/f08b4ffa-1d2f-465e-8f4d-41de6cda9907.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/9e44a62f-7ee7-4624-b1b0-20c76f3c516e.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/70acf9cb-06ce-410d-9e86-8c82ccf4678d.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/5d0d4956-f0a8-4ac4-b094-cda3a09c1876.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/df4a372f-44be-4e57-9ded-0619e7b9101e.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/f7a19225-d806-4e4b-b12c-6619f8ffce59.jpg"
+    ],
+    "title": "[2인실 1인요금\/에어카텔✨]대한항공#공항근처#리젠트마린호텔#렌터카 2박3일",
+    "price": 459000,
+    "price_k": 459000,
+    "price_b": 0,
+    "category": [
+        "자유여행",
+        "제주도",
+        "제주시"
+    ],
+    "transportation": [
+        "[김포↔제주] 왕복항공권 : 김포출발 13~14시대 \/ 제주출발 20~21시대",
+        "전일 렌터카 : 전일 렌터카(중형급\/LPG) 제공"
+    ],
+    "meal": [],
+    "tourism": [],
+    "stay": [
+        "리젠트마린호텔 : 제주시 탑동광장에 위치한 가성비 좋은 4성급호텔"
+    ],
+    "insurance": [
+        "여행자보험이 적용되지 않는 상품입니다."
+    ],
+    "included_text": [
+        "[왕복항공권]김포-제주 왕복",
+        "[TAX]",
+        "[유류할증료]",
+        "[일정표상의 숙박]리젠트마린호텔 투숙",
+        "[전용차량]중형 렌터카(소나타,K5\/LPG)"
+    ],
+    "excluded_text": [
+        "[왕복항공권]김포-제주 왕복",
+        "[TAX]",
+        "[유류할증료]",
+        "[일정표상의 숙박]리젠트마린호텔 투숙",
+        "[전용차량]중형 렌터카(소나타,K5\/LPG)"
+    ],
+    "etcTour": [],
+    "description_images": [],
+    "featured": false
+}

@@ -1,0 +1,348 @@
+{
+    "tourReviews": [],
+    "_id": "67fb71b802b6bca4496721c9",
+    "imgs": [
+        "https:\/\/tourdbzone.b-cdn.net\/product\/e9698322-712f-4d2e-a1c2-e8dadfb687e7.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/394d36da-d205-4ba9-ac72-afbb03a2ca42.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/66ade3b2-2c54-4411-afcb-c07f158db889.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/cb6feea8-1612-486a-a5b4-b5972a0348df.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/0d6fcf60-caa3-4215-88de-aa144d4ea19c.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/32ce6b33-dbe1-4b96-a28c-faf05609c408.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/925c795e-f50a-4e17-adf1-b75a37dae497.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/9d36f7d3-5130-43e4-a774-108ea7e8d637.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/c7c10914-f10f-4728-b42e-8d30bf7cd0a9.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/cd6b0b45-8067-42f9-ad9e-b946beeba1f1.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/4996ba26-c1db-4c79-9435-b3a012675923.jpg"
+    ],
+    "title": "[대한항공\/4박6일] 발리\/누사두아_웨스틴 리조트 #래프팅+SNS핫플'스윙'+마사지2시간+자유일정+우붓관광+남부투어",
+    "price": 1599000,
+    "price_k": 1599000,
+    "price_b": 150000,
+    "category": [
+        "해외여행",
+        "동남아",
+        "발리"
+    ],
+    "transportation": [
+        "📍 대한항공 참고사항 : 해당 항공사는 실시간 예약조건입니다. 예약시점과 결제시점에 상품가격이 달라질 수 있습니다."
+    ],
+    "meal": [],
+    "tourism": [
+        "▶ 발리 시티투어 (꾸따+스미냑 등 핫플레이스\/약 5시간 소요) : - 오전 자유일정 후 12시 픽업 및 일정 진행 (중식 현지식 제공)",
+        "▶ 아융강 래프팅 + 올드카 투어 : 열대우림 속 액티비티와 우붓 근교에서 클래식카 탑승 및 드라이브",
+        "▶ 우붓 관광 : SNS 포토스팟 뜨갈랄랑 계단식 논 \/ 우붓 시장 \/ 우붓 왕궁 관광",
+        "▶ 남부 투어 : 발리 7대 명소 울루와뚜 절벽사원 \/ 인공절벽 따나바락 절벽 관광"
+    ],
+    "stay": [
+        "더 웨스틴 리조트 누사두아 by 메리어트 : 누사두아에 위치한 현대적이고 편안한 분위기의 5성급 리조트"
+    ],
+    "insurance": [
+        "해외 여행자보험(최대1억원\/KB손해보험)"
+    ],
+    "included_text": [
+        "[왕복항공권]",
+        "[TAX]",
+        "[유류할증료]　발권일에 따라 변동될 수 있으며 이에 따른 추가비용이 발생 될 수 있습니다",
+        "[일정표상의 숙박]",
+        "[일정표상의 식사]",
+        "[일정표상의 관광지 입장료]",
+        "[여행자 보험]",
+        "[전용차량]　(자유시간에는 제공되지 않습니다.)"
+    ],
+    "excluded_text": [
+        "[왕복항공권]",
+        "[TAX]",
+        "[유류할증료]　발권일에 따라 변동될 수 있으며 이에 따른 추가비용이 발생 될 수 있습니다",
+        "[일정표상의 숙박]",
+        "[일정표상의 식사]",
+        "[일정표상의 관광지 입장료]",
+        "[여행자 보험]",
+        "[전용차량]　(자유시간에는 제공되지 않습니다.)"
+    ],
+    "etcTour": [
+        {
+            "_id": "682e8c2ba34dcba21d386a4e",
+            "title": "■ 데이 크루즈",
+            "description": "유람선을 타고 바다로 나가 워터슬라이드,바나나보트,스노클링 체험 (중식 제공)",
+            "info_list": [
+                {
+                    "_id": "682e8c2ba34dcba21d386a4f",
+                    "label": "요금",
+                    "value": "성인 : 155USD \/  아동 : 155USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8c2ba34dcba21d386a50",
+                    "label": "소요시간",
+                    "value": "약 7시간"
+                },
+                {
+                    "_id": "682e8c2ba34dcba21d386a51",
+                    "label": "대체일정",
+                    "value": "자유시간"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/5fa04434-00a5-4ac7-82d1-b869bb9dba44.jpg"
+        },
+        {
+            "_id": "682e8c2ba34dcba21d386a52",
+            "title": "■ 아융강 래프팅",
+            "description": "세계 두번째의 열대우림을 간직한 인도네시아에서 즐기는 래프팅체험",
+            "info_list": [
+                {
+                    "_id": "682e8c2ba34dcba21d386a53",
+                    "label": "요금",
+                    "value": "성인 : 65USD \/  아동 : 65USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8c2ba34dcba21d386a54",
+                    "label": "소요시간",
+                    "value": "약 6시간"
+                },
+                {
+                    "_id": "682e8c2ba34dcba21d386a55",
+                    "label": "대체일정",
+                    "value": "자유시간"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/e1223856-02d9-4239-8080-5ed7cabf4fde.jpg"
+        },
+        {
+            "_id": "682e8c2ba34dcba21d386a56",
+            "title": "■ 선셋 디너 크루즈",
+            "description": "렘봉안섬으로 이동하는 크루즈여행 + 바비큐식사",
+            "info_list": [
+                {
+                    "_id": "682e8c2ba34dcba21d386a57",
+                    "label": "요금",
+                    "value": "성인 : 110USD \/  아동 : 110USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8c2ba34dcba21d386a58",
+                    "label": "소요시간",
+                    "value": "약 8시간"
+                },
+                {
+                    "_id": "682e8c2ba34dcba21d386a59",
+                    "label": "대체일정",
+                    "value": "자유시간"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/745f8b16-8723-4e4e-8d27-5d9c7f8e5ebd.jpg"
+        },
+        {
+            "_id": "682e8c2ba34dcba21d386a5a",
+            "title": "■ 발리 마사지",
+            "description": "전통마사지\/아로마오일마사지\/아로마스파마사지\/초콜릿스파 등 다양한 마사지",
+            "info_list": [
+                {
+                    "_id": "682e8c2ba34dcba21d386a5b",
+                    "label": "요금",
+                    "value": "성인 : 50USD \/  아동 : 50USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8c2ba34dcba21d386a5c",
+                    "label": "소요시간",
+                    "value": "2시간"
+                },
+                {
+                    "_id": "682e8c2ba34dcba21d386a5d",
+                    "label": "대체일정",
+                    "value": "자유시간"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/1769740e-9ee6-4835-8cee-80ba07966583.jpg"
+        },
+        {
+            "_id": "682e8c2ba34dcba21d386a5e",
+            "title": "■ 발리 스윙",
+            "description": "우붓의 절경을 바라보며 스윙 체험",
+            "info_list": [
+                {
+                    "_id": "682e8c2ba34dcba21d386a5f",
+                    "label": "요금",
+                    "value": "성인 : 50USD \/  아동 : 50USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8c2ba34dcba21d386a60",
+                    "label": "소요시간",
+                    "value": "약 2시간"
+                },
+                {
+                    "_id": "682e8c2ba34dcba21d386a61",
+                    "label": "대체일정",
+                    "value": "자유시간"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/9315632f-3cf2-4204-9121-48d7392a8072.jpg"
+        },
+        {
+            "_id": "682e8c2ba34dcba21d386a62",
+            "title": "■ 짐바란 씨푸드",
+            "description": "짐바란 비치에서 아름다운 석양을 감상하며 씨푸드 식사",
+            "info_list": [
+                {
+                    "_id": "682e8c2ba34dcba21d386a63",
+                    "label": "요금",
+                    "value": "성인 : 60USD \/  아동 : 60USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8c2ba34dcba21d386a64",
+                    "label": "소요시간",
+                    "value": "약 2시간"
+                },
+                {
+                    "_id": "682e8c2ba34dcba21d386a65",
+                    "label": "대체일정",
+                    "value": "자유시간"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/b7a74afe-7840-453a-bdd6-207b56fd1b79.jpg"
+        },
+        {
+            "_id": "682e8c2ba34dcba21d386a66",
+            "title": "■ 발리 동부 투어",
+            "description": "렘푸양사원(천국의 문) \/ 띠르다강가(물의 정원) \/ 따만우중(물의 궁전) 관광",
+            "info_list": [
+                {
+                    "_id": "682e8c2ba34dcba21d386a67",
+                    "label": "요금",
+                    "value": "성인 : 80USD \/  아동 : 80USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8c2ba34dcba21d386a68",
+                    "label": "소요시간",
+                    "value": "약 10시간"
+                },
+                {
+                    "_id": "682e8c2ba34dcba21d386a69",
+                    "label": "대체일정",
+                    "value": "자유시간"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/81b8fb3a-797d-4594-a047-b578b6c4ff6d.jpg"
+        },
+        {
+            "_id": "682e8c2ba34dcba21d386a6a",
+            "title": "■ 해양 스포츠",
+            "description": "바나나보트, 제스트키15분,스노클링 (2인이상부터)",
+            "info_list": [
+                {
+                    "_id": "682e8c2ba34dcba21d386a6b",
+                    "label": "요금",
+                    "value": "성인 : 80USD \/  아동 : 80USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8c2ba34dcba21d386a6c",
+                    "label": "소요시간",
+                    "value": "약 2시간"
+                },
+                {
+                    "_id": "682e8c2ba34dcba21d386a6d",
+                    "label": "대체일정",
+                    "value": "자유시간"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/e41fba5a-161c-4a75-8bc4-0bd435b6e962.jpg"
+        },
+        {
+            "_id": "682e8c2ba34dcba21d386a6e",
+            "title": "■ 낀다마니 지프 투어",
+            "description": "낀다마니 지역에 바뚜르 산에서 일출 감상",
+            "info_list": [
+                {
+                    "_id": "682e8c2ba34dcba21d386a6f",
+                    "label": "요금",
+                    "value": "성인 : 65USD \/  아동 : 65USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8c2ba34dcba21d386a70",
+                    "label": "소요시간",
+                    "value": "약 8시간"
+                },
+                {
+                    "_id": "682e8c2ba34dcba21d386a71",
+                    "label": "대체일정",
+                    "value": "자유시간"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/fdbccf96-6a19-4e5e-8c91-466278446970.jpg"
+        },
+        {
+            "_id": "682e8c2ba34dcba21d386a72",
+            "title": "■ 사파리",
+            "description": "사파리 투어 \/ 각종 동물쇼",
+            "info_list": [
+                {
+                    "_id": "682e8c2ba34dcba21d386a73",
+                    "label": "요금",
+                    "value": "성인 : 100USD \/  아동 : 100USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8c2ba34dcba21d386a74",
+                    "label": "소요시간",
+                    "value": "약 5시간"
+                },
+                {
+                    "_id": "682e8c2ba34dcba21d386a75",
+                    "label": "대체일정",
+                    "value": "자유시간"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/1b4a4263-bbb2-4974-bcd1-2b40b6c1ddbe.jpg"
+        },
+        {
+            "_id": "682e8c2ba34dcba21d386a76",
+            "title": "■ 스냅 촬영",
+            "description": "현지 사진 작가와 사진촬영",
+            "info_list": [
+                {
+                    "_id": "682e8c2ba34dcba21d386a77",
+                    "label": "요금",
+                    "value": "성인 : 65USD \/  아동 : 65USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8c2ba34dcba21d386a78",
+                    "label": "소요시간",
+                    "value": "약 2시간"
+                },
+                {
+                    "_id": "682e8c2ba34dcba21d386a79",
+                    "label": "대체일정",
+                    "value": "자유시간"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/4850c97e-b56e-4cf2-97c9-be0893295c43.jpg"
+        },
+        {
+            "_id": "682e8c2ba34dcba21d386a7a",
+            "title": "■ 올드카 (드라이브 체험)",
+            "description": "\"특별한 인생샷!\" 알록달록 색감의 올드카를 타고 외곽 드리이브 체험",
+            "info_list": [
+                {
+                    "_id": "682e8c2ba34dcba21d386a7b",
+                    "label": "요금",
+                    "value": "성인 : 20USD \/  아동 : 20USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8c2ba34dcba21d386a7c",
+                    "label": "소요시간",
+                    "value": "약 30분"
+                },
+                {
+                    "_id": "682e8c2ba34dcba21d386a7d",
+                    "label": "대체일정",
+                    "value": "자유시간"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/086cbb6d-2c15-4aae-88ec-3149d0c41e0f.jpg"
+        }
+    ],
+    "description_images": [
+        "https:\/\/tourdbzone.b-cdn.net\/description\/0374559e-104b-4071-bd68-ed3b617110c9.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/50ff9b9a-f067-41ab-9b1d-4d99ca6310d6.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/3ab9ce4f-5d94-4342-bf89-0dd3a37933a9.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/3a9d34eb-7155-4ba8-a34d-eac709d81a1e.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/32026276-ce4f-46dc-aa0c-eccb842aa245.jpg"
+    ],
+    "featured": false
+}

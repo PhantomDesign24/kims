@@ -1,0 +1,95 @@
+{
+    "tourReviews": [],
+    "_id": "67fb71b802b6bca449672147",
+    "imgs": [
+        "https:\/\/tourdbzone.b-cdn.net\/product\/5baf009d-19b7-44ff-bbd4-8c60abcbe071.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/ee153fc6-5f98-4993-a141-ae5567bd626e.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/a6e52426-bd65-45e7-bd54-5e65f5b6c1fd.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/9c78d04b-2cc1-4968-8240-a55857299737.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/41c2bddd-2a23-4b64-806e-9c30d21e90fa.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/466c0b01-1ea7-41d5-8eb7-ea1e112984c4.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/aa37c1ed-8974-4486-8b90-bfd45162026d.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/f17da2dc-a297-4f48-82b9-fc032dceed78.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/079a8803-e945-4931-9d73-a01a976ffdfb.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/f150cc2a-7112-46d2-ad4a-7d538ca361fb.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/dc223353-b3a8-4062-874b-f27abad4bfa5.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/74e3a524-4dc1-4ddf-b4c6-01c856d3850d.jpg"
+    ],
+    "title": "[매력 속에 풍덩! Under The 𝗦𝘆𝗱𝗻𝗲𝘆 6일] #시드니 #본다이비치 #저비스베이 #하이암스비치 #울릉공 #블루마운틴",
+    "price": 2790000,
+    "price_k": 2690000,
+    "price_b": 300000,
+    "category": [
+        "해외여행",
+        "호주\/뉴질랜드",
+        "시드니"
+    ],
+    "transportation": [
+        "대한항공 : 위탁수하물 23KG 포함 \/ 기내수하물 10KG 포함 \/ 기내식 편도당 2회 제공(*국제선 기준)",
+        "아시아나항공 : 위탁수하물 23KG 포함 \/ 기내수하물 10KG 포함 \/ 기내식 편도당 2회 제공(*국제선 기준)"
+    ],
+    "meal": [
+        "스테이크 : 스테이크",
+        "피쉬앤칩스 : 피쉬앤칩스",
+        "치킨스니첼 : 치킨스니첼",
+        "한식 : 한식"
+    ],
+    "tourism": [
+        "울릉공 : 아름다운 해안가에 위치한 울릉공",
+        "키아마 블로우 홀 : 키아마(Kiama)는 호주 원주민어, Kiaram-a 그 뜻이 \"바다가 소리를 만들어내는 곳\"",
+        "베리타운 : 영화 세트장 같은 느낌, 과거로 돌아간 힐링 여행지 [Berry Town]",
+        "저비스베이 하이암스 비치  : 지구상에서 가장 흰 모래가 있는 해변 저비스베이 하이암스 비치",
+        "화이트 샌드 워크 트레킹  : 화이트 샌드 워크와 스크리블리 검 트랙은 경치 좋은 저비스 베이 국립공원을 순환하는 서로 연결된 산책로",
+        "돌핀크루즈 : 돌핀크루즈 탑승 하여 남태평양의 야생 돌고래 관광",
+        "쿠랑가타 와이너리 와인시음 : 사우스코스트에서 가장 오래된 '쿠랑가타 와이너리'",
+        "시드니 대학 : 호주 최초의 전통있는 시드니 대학",
+        "바랑가루 핫플레이스 : 호주 현지인들이 많이 찾는 브런치와 커피를 즐길수 있는 카페와 다양한 볼거리로 유명한 청춘으로 빛나는 시드니의 가장 힙한 곳!",
+        "시드니 주립 미술관 : 문화 활동의 끝판왕 NSW주립 미술관",
+        "로얄 보타닉 가든 : 주립 미술관 인근에 있는 대형 공원",
+        "록스 거리 (시드니 더 록스, The Rocks) : 모던 시드니의 탄생지가 된 유러피안들의 정착지",
+        "시드니 천문대 공원 : 시드니 포토 스팟, 천문대 공원",
+        "호주 동물원 : 호주의 다향한 동물을 만날 수 있는 호주 동물원 관광",
+        "로라마을 (루라빌리지) : 아기자기한 정원의 마을 '루라빌리지'(Leura Vilage) 산책",
+        "블루마운틴 : 호주의 그랜드캐년이라고 불리우는 블루마운틴 국립공원",
+        "블루마운틴 시닉월드 : 블루마운틴 시닉 레일웨이를 즐길 수 있는 투어",
+        "더들리 페이지 : 본다이비치가 한눈에 들어오는 더들리페이지",
+        "갭 파크 : 아름다운 남태평양 절경이 내려다 보여 바다경치가 멋진 '갭팍'",
+        "본다이 비치 : 주변 경관이 아름다운 본다이 비치",
+        "시드니 하버브릿지 : 세계에서 네번째로 긴 아치형다리의 화려한 조망",
+        "오페라하우스 내부관람(SPOT LIGHT TOUR) : 세계인의 사랑을 받는 호주의 상징 오페라 하우스 내부관람",
+        "미세스 멕콰리 포인트 : 하버 브릿지가 만들어낸 절경 미세스 멕콰리 포인트"
+    ],
+    "stay": [
+        "Nightcap at Archer Hotel : 저비스베이 근처의 호텔 4성급 호텔 (*해당 호텔 예정 또는 동급 내 배정)",
+        "Rydges Parramatta : 시드니에 위치한 4성급 호텔 (*해당 호텔 예정 또는 동급 내 배정)"
+    ],
+    "insurance": [
+        "해외 여행자보험(최대1억원\/KB손해보험)"
+    ],
+    "included_text": [
+        "[왕복항공권]",
+        "[TAX]",
+        "[유류할증료]변동가(발권시 기준)",
+        "[일정표상의 숙박]일정표 상의 호텔 또는 동급",
+        "[일정표상의 식사]",
+        "[일정표상의 관광지 입장료]",
+        "[여행자 보험]"
+    ],
+    "excluded_text": [
+        "[왕복항공권]",
+        "[TAX]",
+        "[유류할증료]변동가(발권시 기준)",
+        "[일정표상의 숙박]일정표 상의 호텔 또는 동급",
+        "[일정표상의 식사]",
+        "[일정표상의 관광지 입장료]",
+        "[여행자 보험]"
+    ],
+    "etcTour": [],
+    "description_images": [
+        "https:\/\/tourdbzone.b-cdn.net\/description\/a308cf66-0849-4e7b-8bba-f5e45a7f1715.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/bd8f4f91-a5f6-4b03-ad8b-5028e7e03489.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/d28795d0-07e5-48be-aea8-c9dbfa10ebf1.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/7a2e6443-72f1-4b3f-aa74-31029e5876b8.jpg"
+    ],
+    "featured": false
+}

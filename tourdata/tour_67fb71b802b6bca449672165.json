@@ -1,0 +1,162 @@
+{
+    "tourReviews": [],
+    "_id": "67fb71b802b6bca449672165",
+    "imgs": [
+        "https:\/\/tourdbzone.b-cdn.net\/product\/4c8eb01b-5eca-49d2-acbc-1d57451d586c.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/4d5bc87c-8a8d-4136-ac94-e966d1d6f3a1.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/81cd39c2-5b66-4fc0-b2bd-42899918730d.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/3a94b831-13cb-49f9-a3d6-76208c21c194.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/b414e72b-bdcb-4f14-90c0-ab3c464f5484.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/66afdf9e-426b-4286-bf26-a0807b524a1d.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/6c0eef42-af60-4855-ba4f-255f9954e758.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/e865cbd1-a742-40b8-bbf2-ced91aaa4aa0.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/ea9d1d46-a174-4e4b-aa3c-423d950ee497.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/fb8df5b4-ba5d-4e0e-971f-6dcbba33df3d.jpg"
+    ],
+    "title": "실시간항공🧸대자연의 로키🧸 밴쿠버 체크인 캐나다 로키 7일",
+    "price": 3390000,
+    "price_k": 3390000,
+    "price_b": 500000,
+    "category": [
+        "해외여행",
+        "미주\/캐나다\/중남미",
+        "캐나다"
+    ],
+    "transportation": [
+        "에어캐나다 : 캐나다의 최대 민영 항공사"
+    ],
+    "meal": [],
+    "tourism": [
+        "로키 대표 3대 국립공원 (로키\/요호\/재스퍼) : 로키 대표 3대 국립공원 (로키\/요호\/재스퍼)",
+        "페이토 호수 :",
+        "밴프 스프링스 호텔 : 720 여개의 객실과 약 120년 역사를 자랑하는 국립공원 최고의 자랑인 밴프 스프링스 호텔 관광",
+        "보우폭포와 보우강 : 마릴린 몬로가 '돌아오지 않는 강`을 찍은 보우폭포와 보우강 등",
+        "레이크루이스 : 레이크루이스",
+        "모레인호수 : 만년설을 뒤덮여 있는 10개의 픽크에 둘러싸여 마치 한 폭의 풍경화 같은 장소",
+        "밴쿠버 차이나타운 : 북미 지역에서 세 번째로 규모가 큰 차이나타운",
+        "스탠리 공원 : 캐나다 밴쿠버에 있는 공원",
+        "개스타운 : 밴쿠버에 있는 올드타운 지역"
+    ],
+    "stay": [],
+    "insurance": [
+        "해외 여행자보험(최대1억원\/KB손해보험)"
+    ],
+    "included_text": [
+        "[왕복항공권]",
+        "[여행자 보험]",
+        "[전용차량]",
+        "[일정표상의 숙박]",
+        "[일정표상의 식사]",
+        "[일정표상의 관광지 입장료]",
+        "[유류할증료]",
+        "[제세공과금]",
+        "[TAX]"
+    ],
+    "excluded_text": [
+        "[왕복항공권]",
+        "[여행자 보험]",
+        "[전용차량]",
+        "[일정표상의 숙박]",
+        "[일정표상의 식사]",
+        "[일정표상의 관광지 입장료]",
+        "[유류할증료]",
+        "[제세공과금]",
+        "[TAX]"
+    ],
+    "etcTour": [
+        {
+            "_id": "682e8c04a34dcba21d385d4e",
+            "title": "로키 헬기투어",
+            "description": "로키 헬기투어",
+            "info_list": [
+                {
+                    "_id": "682e8c04a34dcba21d385d4f",
+                    "label": "요금",
+                    "value": "성인 : 200캐나다달러 \/  아동 : 200캐나다달러 \/  유아 : 0캐나다달러"
+                },
+                {
+                    "_id": "682e8c04a34dcba21d385d50",
+                    "label": "소요시간",
+                    "value": "약 1시간 소요"
+                },
+                {
+                    "_id": "682e8c04a34dcba21d385d51",
+                    "label": "대체일정",
+                    "value": ""
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/53b020c8-2259-45be-9701-9894b7f639d0.jpg"
+        },
+        {
+            "_id": "682e8c04a34dcba21d385d52",
+            "title": "밴프 설파산 곤돌라",
+            "description": "밴프 곤돌라+록키 정상 런치 뷔페(현지식)",
+            "info_list": [
+                {
+                    "_id": "682e8c04a34dcba21d385d53",
+                    "label": "요금",
+                    "value": "성인 : 130캐나다달러 \/  아동 : 130캐나다달러 \/  유아 : 0캐나다달러"
+                },
+                {
+                    "_id": "682e8c04a34dcba21d385d54",
+                    "label": "소요시간",
+                    "value": ""
+                },
+                {
+                    "_id": "682e8c04a34dcba21d385d55",
+                    "label": "대체일정",
+                    "value": ""
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/50cb8f48-c698-4dc4-9712-f5fc670760e5.jpg"
+        },
+        {
+            "_id": "682e8c04a34dcba21d385d56",
+            "title": "설파산 곤돌라 탑승+점심 뷔페",
+            "description": "설파산 정상을 탐험하는 곤돌라 탑승 및 뷔페까지",
+            "info_list": [
+                {
+                    "_id": "682e8c04a34dcba21d385d57",
+                    "label": "요금",
+                    "value": "성인 : 120캐나다달러 \/  아동 : 80캐나다달러 \/  유아 : 0캐나다달러"
+                },
+                {
+                    "_id": "682e8c04a34dcba21d385d58",
+                    "label": "소요시간",
+                    "value": ""
+                },
+                {
+                    "_id": "682e8c04a34dcba21d385d59",
+                    "label": "대체일정",
+                    "value": ""
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/e911e262-a3b1-4789-beba-8b568e1cf2fd.jpg"
+        },
+        {
+            "_id": "682e8c04a34dcba21d385d5a",
+            "title": "아이스필드 설상차",
+            "description": "해발 3,750m 콜롬비아 빙원에서 흘러내린 아싸바스카 빙하를 직접 체험",
+            "info_list": [
+                {
+                    "_id": "682e8c04a34dcba21d385d5b",
+                    "label": "요금",
+                    "value": "성인 : 95캐나다달러 \/  아동 : 95캐나다달러 \/  유아 : 0캐나다달러"
+                },
+                {
+                    "_id": "682e8c04a34dcba21d385d5c",
+                    "label": "소요시간",
+                    "value": ""
+                },
+                {
+                    "_id": "682e8c04a34dcba21d385d5d",
+                    "label": "대체일정",
+                    "value": ""
+                }
+            ],
+            "img": ""
+        }
+    ],
+    "description_images": [],
+    "featured": false
+}

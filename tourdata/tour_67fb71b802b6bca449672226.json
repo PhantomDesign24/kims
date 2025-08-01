@@ -1,0 +1,245 @@
+{
+    "tourReviews": [],
+    "_id": "67fb71b802b6bca449672226",
+    "imgs": [
+        "https:\/\/tourdbzone.b-cdn.net\/product\/341aaabd-ea93-4743-8c70-73899f3433e6.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/3c3beb12-61ae-48ee-aa0b-31e6ede45df7.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/6461f434-c6c8-47fe-af26-da62ff0ea80f.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/cbd4d964-2b55-4a71-944c-792c2c573993.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/1fd7d96f-b8a0-4554-8bcc-6e16b37e281e.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/78f814cb-1da3-4664-8967-ebb262d6adab.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/1d9617ed-2f16-4ec3-a108-05ade83642aa.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/32a1e1b3-787f-4da8-b1e9-266355c4584f.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/2f4a6178-5ca8-4798-8a97-189ea60077f5.jpg"
+    ],
+    "title": "★잔여4석★[취향저격🍰] 스위스\/이탈리아 9일 #2大알프스(리기\/마테호른) #아말피\/포지타노 #친퀘테레 #자유시간 #명품아울렛 #전1급호텔",
+    "price": 3899000,
+    "price_k": 3899000,
+    "price_b": 500000,
+    "category": [
+        "해외여행",
+        "유럽\/아프리카",
+        "서유럽"
+    ],
+    "transportation": [
+        "터키항공 : 터키항공 탑승"
+    ],
+    "meal": [
+        "피오렌티나 T본 스테이크 : 피오렌티나식 T본 스테이크",
+        "해물스파게티 : 경치좋은 서유럽에서 즐겨보는 해물 스파게티",
+        "토마토 스파게티 : 파스타의 본고장 서유럽에서 즐겨보는 토마토 스파게티",
+        "피자 : 역사가 있는 서유럽에서 즐겨보는 피자"
+    ],
+    "tourism": [
+        "루체른 호수 : 스위스 중부 루체른에 있는 호수",
+        "리기산 : 스위스 알프스의 여왕",
+        "체르마트 : 마음까지 깨끗해지는 청정도시 체르마트",
+        "친퀘테레 : 아름다운 해안 마을, 친퀘테레",
+        "피렌체 두오모 성당 : 르네상스의 발상지인 피렌체",
+        "바티칸시국 : 세계에서 제일 작은 나라 바티칸 시국",
+        "트레비 분수 : 영화 로마의 휴일의 배경지 트레비 분수",
+        "베니스 : 물의 도시 베니스",
+        "포지타노 : 아말피 해안에서 가장 아름다운 포지타노"
+    ],
+    "stay": [
+        "HOTEL VILLA IGEA : 또는 동급",
+        "HOTEL POPPI  : 또는 동급",
+        "HOTEL DELLA ROTONDA : 또는 동급",
+        "A1 GRAUHOLZ HOTEL : 또는 동급"
+    ],
+    "insurance": [
+        "해외 여행자보험(최대1억원\/KB손해보험)"
+    ],
+    "included_text": [
+        "[왕복항공권]터키항공 왕복항공권",
+        "[TAX]",
+        "[제세공과금]",
+        "[유류할증료](항공사 발표에 따라 매월 변동 될 수 있습니다.)",
+        "[일정표상의 숙박]전일정 1급 호텔 숙박(이탈리아 4성급, 외 3성급)",
+        "[일정표상의 관광지 입장료]",
+        "[전용차량]45인승 버스 탑승(단 40명 초과 출발시 55인승 버스로 대체)",
+        "[여행자 보험]사망 1억원 보장 단체보험 \/ *여행기간동안 연령별 차등 적용, *11개월 이하, 81세 이상, 외국여권소지자: 보험가입 제외"
+    ],
+    "excluded_text": [
+        "[왕복항공권]터키항공 왕복항공권",
+        "[TAX]",
+        "[제세공과금]",
+        "[유류할증료](항공사 발표에 따라 매월 변동 될 수 있습니다.)",
+        "[일정표상의 숙박]전일정 1급 호텔 숙박(이탈리아 4성급, 외 3성급)",
+        "[일정표상의 관광지 입장료]",
+        "[전용차량]45인승 버스 탑승(단 40명 초과 출발시 55인승 버스로 대체)",
+        "[여행자 보험]사망 1억원 보장 단체보험 \/ *여행기간동안 연령별 차등 적용, *11개월 이하, 81세 이상, 외국여권소지자: 보험가입 제외"
+    ],
+    "etcTour": [
+        {
+            "_id": "682e8c35a34dcba21d386f3c",
+            "title": "루체른 크루즈",
+            "description": "루체른 크루즈",
+            "info_list": [
+                {
+                    "_id": "682e8c35a34dcba21d386f3d",
+                    "label": "요금",
+                    "value": "성인 : 60유로 \/  아동 : 60유로 \/  유아 : 60유로"
+                },
+                {
+                    "_id": "682e8c35a34dcba21d386f3e",
+                    "label": "소요시간",
+                    "value": "약 1시간"
+                },
+                {
+                    "_id": "682e8c35a34dcba21d386f3f",
+                    "label": "대체일정",
+                    "value": "자유시간"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/019cf8a0-cda7-4483-a745-ba01a79eec3e.jpg"
+        },
+        {
+            "_id": "682e8c35a34dcba21d386f40",
+            "title": "베니스 곤돌라",
+            "description": "이탈리아 베니스에서 곤돌라 탑승",
+            "info_list": [
+                {
+                    "_id": "682e8c35a34dcba21d386f41",
+                    "label": "요금",
+                    "value": "성인 : 60유로 \/  아동 : 60유로 \/  유아 : 60유로"
+                },
+                {
+                    "_id": "682e8c35a34dcba21d386f42",
+                    "label": "소요시간",
+                    "value": "약 30분"
+                },
+                {
+                    "_id": "682e8c35a34dcba21d386f43",
+                    "label": "대체일정",
+                    "value": "베니스 자유시간 (인솔자\/가이드미동행)"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/56ca1808-d5a0-4e88-9920-13fca9b999f3.jpg"
+        },
+        {
+            "_id": "682e8c35a34dcba21d386f44",
+            "title": "베니스 수상택시",
+            "description": "이탈리아 베니스에서 수상택시 탑승",
+            "info_list": [
+                {
+                    "_id": "682e8c35a34dcba21d386f45",
+                    "label": "요금",
+                    "value": "성인 : 60유로 \/  아동 : 60유로 \/  유아 : 60유로"
+                },
+                {
+                    "_id": "682e8c35a34dcba21d386f46",
+                    "label": "소요시간",
+                    "value": "약 30분"
+                },
+                {
+                    "_id": "682e8c35a34dcba21d386f47",
+                    "label": "대체일정",
+                    "value": "베니스 본섬 관광 후 인솔자(가이드)와 수상버스를 타고 버스로 이동 또는 대기"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/748c07b4-43b9-4c1f-9872-e02a810111a6.jpg"
+        },
+        {
+            "_id": "682e8c35a34dcba21d386f48",
+            "title": "폼페이 투어",
+            "description": "폼페이 투어",
+            "info_list": [
+                {
+                    "_id": "682e8c35a34dcba21d386f49",
+                    "label": "요금",
+                    "value": "성인 : 70유로 \/  아동 : 70유로 \/  유아 : 70유로"
+                },
+                {
+                    "_id": "682e8c35a34dcba21d386f4a",
+                    "label": "소요시간",
+                    "value": "약 1시간"
+                },
+                {
+                    "_id": "682e8c35a34dcba21d386f4b",
+                    "label": "대체일정",
+                    "value": "근처 자유시간"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/3534d215-701e-4103-9eaf-a8f253369519.jpg"
+        },
+        {
+            "_id": "682e8c35a34dcba21d386f4c",
+            "title": "아말피투어",
+            "description": "아말피투어",
+            "info_list": [
+                {
+                    "_id": "682e8c35a34dcba21d386f4d",
+                    "label": "요금",
+                    "value": "성인 : 70유로 \/  아동 : 70유로 \/  유아 : 70유로"
+                },
+                {
+                    "_id": "682e8c35a34dcba21d386f4e",
+                    "label": "소요시간",
+                    "value": "약 40분"
+                },
+                {
+                    "_id": "682e8c35a34dcba21d386f4f",
+                    "label": "대체일정",
+                    "value": "폼페이 주변 자유시간"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/326af210-f917-41a5-b9b8-b881835e174e.jpg"
+        },
+        {
+            "_id": "682e8c35a34dcba21d386f50",
+            "title": "로마 벤츠(미니밴)투어",
+            "description": "벤츠 차량 탑승 후 이탈리아 로마 시내 관광",
+            "info_list": [
+                {
+                    "_id": "682e8c35a34dcba21d386f51",
+                    "label": "요금",
+                    "value": "성인 : 70유로 \/  아동 : 70유로 \/  유아 : 70유로"
+                },
+                {
+                    "_id": "682e8c35a34dcba21d386f52",
+                    "label": "소요시간",
+                    "value": "약 3시간"
+                },
+                {
+                    "_id": "682e8c35a34dcba21d386f53",
+                    "label": "대체일정",
+                    "value": "인솔자(가이드)와 함께 일정대로 로마 도보 관광 또는 지정장소 대기"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/cd6f1da1-e350-49f6-ba33-ec1a0000d0a9.jpg"
+        },
+        {
+            "_id": "682e8c35a34dcba21d386f54",
+            "title": "고르너그라트 등반열차",
+            "description": "고르너그라트 등반열차",
+            "info_list": [
+                {
+                    "_id": "682e8c35a34dcba21d386f55",
+                    "label": "요금",
+                    "value": "성인 : 130유로 \/  아동 : 130유로 \/  유아 : 130유로"
+                },
+                {
+                    "_id": "682e8c35a34dcba21d386f56",
+                    "label": "소요시간",
+                    "value": "약 2-3시간"
+                },
+                {
+                    "_id": "682e8c35a34dcba21d386f57",
+                    "label": "대체일정",
+                    "value": "체르마트 시내 자유시간"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/4aa29605-8d21-41d1-a261-043aaa367579.jpg"
+        }
+    ],
+    "description_images": [
+        "https:\/\/tourdbzone.b-cdn.net\/description\/bfddec55-0421-43b2-b84e-05f158e61235.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/8148a683-ae63-491d-9ebb-3fe781d07680.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/d921628e-6c18-43f9-b3b5-7ccbb8b527f7.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/6ff04897-2603-41f1-9dd6-5c0d19daa638.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/c826058d-a6b7-454b-b809-e5c25745d9af.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/2f8152dd-3afb-451e-a87d-71031d677c31.jpg"
+    ],
+    "featured": false
+}

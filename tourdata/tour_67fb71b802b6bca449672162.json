@@ -1,0 +1,143 @@
+{
+    "tourReviews": [],
+    "_id": "67fb71b802b6bca449672162",
+    "imgs": [
+        "https:\/\/tourdbzone.b-cdn.net\/product\/dc97fc1a-23c3-4933-9e87-c2f8c8e51838.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/dbc9fe12-6679-444d-b2df-4c76cdf27ed6.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/b6ee31cb-0509-48b4-bed1-3d0fcc91d7e0.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/469b7028-a83f-4c7e-a08b-f1761e055c20.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/5a182a3f-9732-4f9c-9fe6-29ba98607a03.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/621da053-3c13-44fb-9091-16c0365185de.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/b536abe4-0420-4b51-aba1-c6fcffd52af8.jpg"
+    ],
+    "title": "[실시간 항공] 🚕담당자가 가고싶은 뉴욕 9일🚕 #뉴욕핫플 #대표관광지포함 #자유4일",
+    "price": 3441000,
+    "price_k": 2961000,
+    "price_b": 500000,
+    "category": [
+        "해외여행",
+        "미주\/캐나다\/중남미",
+        "미동부"
+    ],
+    "transportation": [
+        "아시아나항공 : 아시아나항공 직항 왕복",
+        "에어프레미아 뉴욕 왕복 : 에어프레미아 뉴욕 왕복"
+    ],
+    "meal": [],
+    "tourism": [
+        "뉴욕 자유의 여신상 : 미국 독립을 기념하는 뉴욕의 대표 관광지",
+        "맨하탄 : 연간 5천만명의 관광객이 방문하는 세계적인 도시",
+        "센트럴 파크 : 미국 뉴욕의 허파이자 가장 유명한 공원 센트럴파크",
+        "엠파이어스테이트빌딩 : 뉴욕하면 빼놓을수 없는 대표건물 1930년에 완공된 랜드마크 엠파이어 스테이트 빌딩",
+        "루즈벨트 아일랜드 : 영화 스파이더맨에 등장한 빨간색 트램을 타고 퀸즈브로 브릿지와 이스트강을 조망해보세요",
+        "그랜드센트럴터미널 : 100년의 역사를 간직한 뉴욕의 중앙역 그랜드 센트럴 터미널",
+        "UN 본부 : 세계 평화와 각국의 자립을 돕는 기구"
+    ],
+    "stay": [],
+    "insurance": [
+        "해외 여행자보험(최대1억원)\n (단, 만80세 이상의 보험은 불포함)"
+    ],
+    "included_text": [
+        "[유류할증료]매달변동",
+        "[왕복항공권]실시간항공료",
+        "[가이드\/기사 경비] 1인 US$45\/인+식사팁 US$14\/인 포함",
+        "[인천공항세]",
+        "[일정표상의 숙박]★4-6일차 숙박 불포함★",
+        "[일정표상의 식사] 자유일정 시 식사 불포함",
+        "[일정표상의 관광지 입장료]",
+        "[여행자 보험]1억원 \/ *여행기간동안만 적용\/연령별 차등적용, *11개월 이하, 81세 이상: 보험가입 제외, *1세~14세,70세~80세]질병사망 보험금 지급불가,  ※여행지에서 상해 또는 사고를 당했을 경우, 보험처리를 위해 증빙서류(병원진단서 또는 폴리스레포트(경찰경위서)를 현지에서 준비해오셔야 하는점 숙지하여주시기 바랍니다.",
+        "[전용차량]인원별 차량 (밴\/중형\/대형)",
+        "[TAX]",
+        "[제세공과금]"
+    ],
+    "excluded_text": [
+        "[유류할증료]매달변동",
+        "[왕복항공권]실시간항공료",
+        "[가이드\/기사 경비] 1인 US$45\/인+식사팁 US$14\/인 포함",
+        "[인천공항세]",
+        "[일정표상의 숙박]★4-6일차 숙박 불포함★",
+        "[일정표상의 식사] 자유일정 시 식사 불포함",
+        "[일정표상의 관광지 입장료]",
+        "[여행자 보험]1억원 \/ *여행기간동안만 적용\/연령별 차등적용, *11개월 이하, 81세 이상: 보험가입 제외, *1세~14세,70세~80세]질병사망 보험금 지급불가,  ※여행지에서 상해 또는 사고를 당했을 경우, 보험처리를 위해 증빙서류(병원진단서 또는 폴리스레포트(경찰경위서)를 현지에서 준비해오셔야 하는점 숙지하여주시기 바랍니다.",
+        "[전용차량]인원별 차량 (밴\/중형\/대형)",
+        "[TAX]",
+        "[제세공과금]"
+    ],
+    "etcTour": [
+        {
+            "_id": "682e8c2ba34dcba21d386cd6",
+            "title": "뉴욕 MOMA 미술관",
+            "description": "MOMA 현대미술관 (또는 메트로폴리탄 박물관)",
+            "info_list": [
+                {
+                    "_id": "682e8c2ba34dcba21d386cd7",
+                    "label": "요금",
+                    "value": "성인 : 40USD \/  아동 : 40USD \/  유아 : 40USD"
+                },
+                {
+                    "_id": "682e8c2ba34dcba21d386cd8",
+                    "label": "소요시간",
+                    "value": "2시간"
+                },
+                {
+                    "_id": "682e8c2ba34dcba21d386cd9",
+                    "label": "대체일정",
+                    "value": "호텔에서 휴식 및 자유시간입니다. (가이드미동행)"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/3a8f723e-3e3e-4a49-a2da-24c26c8ce157.jpg"
+        },
+        {
+            "_id": "682e8c2ba34dcba21d386cda",
+            "title": "뉴욕 야경",
+            "description": "황홀한 뉴욕 야경 감상",
+            "info_list": [
+                {
+                    "_id": "682e8c2ba34dcba21d386cdb",
+                    "label": "요금",
+                    "value": "성인 : 60USD \/  아동 : 60USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8c2ba34dcba21d386cdc",
+                    "label": "소요시간",
+                    "value": "약 1시간 30분"
+                },
+                {
+                    "_id": "682e8c2ba34dcba21d386cdd",
+                    "label": "대체일정",
+                    "value": "호텔로 이동하여 휴식"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/80440b74-db3c-41b9-95e0-9baa2947cd23.jpg"
+        },
+        {
+            "_id": "682e8c2ba34dcba21d386cde",
+            "title": "뉴욕 브로드웨이 뮤지컬",
+            "description": "뉴욕 브로드웨이 뮤지컬  (관람 후 호텔로 개별이동 (한인택시 또는 우버이용))",
+            "info_list": [
+                {
+                    "_id": "682e8c2ba34dcba21d386cdf",
+                    "label": "요금",
+                    "value": "성인 : 180USD \/  아동 : 180USD \/  유아 : 180USD"
+                },
+                {
+                    "_id": "682e8c2ba34dcba21d386ce0",
+                    "label": "소요시간",
+                    "value": "약 2시간"
+                },
+                {
+                    "_id": "682e8c2ba34dcba21d386ce1",
+                    "label": "대체일정",
+                    "value": "호텔에서 휴식"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/1d450646-9383-4101-b322-2263012861a1.jpg"
+        }
+    ],
+    "description_images": [
+        "https:\/\/tourdbzone.b-cdn.net\/description\/036302cd-3b48-4868-9339-4e387a3aca93.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/37775c87-727d-4134-a334-2298ee0e4ca0.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/eb8492d8-12b6-4f0e-84cf-0335e3ce8978.jpg"
+    ],
+    "featured": false
+}

@@ -1,0 +1,52 @@
+{
+    "tourReviews": [],
+    "_id": "67fb71b802b6bca449671f69",
+    "imgs": [
+        "https:\/\/tourdbzone.b-cdn.net\/product\/facf18b0-96fc-4998-8b8b-31b31bd20a81.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/2dd96080-110a-4df1-a883-f60ad56adcce.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/8b9bb4d0-a107-48da-b0ef-1e480fa23c3e.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/e353c0f3-c350-4ab1-8eb8-6d120bcbbfc4.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/e66e974c-4a18-41db-9dcc-0577c3ad7310.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/7262c78d-a4f4-41bc-ad9e-dca9b840acea.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/74fcae00-9641-438d-987b-7d6c6439e781.jpg"
+    ],
+    "title": "[푸켓 자유여행]왕복픽업\/호텔 중식 1회 포함\/5성급 만다라바 리조트 5일",
+    "price": 1699000,
+    "price_k": 1649000,
+    "price_b": 150000,
+    "category": [
+        "자유여행",
+        "태국",
+        "푸켓"
+    ],
+    "transportation": [],
+    "meal": [],
+    "tourism": [],
+    "stay": [
+        "만다라바 리조트 : 까론 해변이 내려다보이는 곳에 위치하며 5개의 수영장과 화려함을 자랑하는 리조트입니다."
+    ],
+    "insurance": [
+        "해외 여행자보험(최대1억원\/KB손해보험)"
+    ],
+    "included_text": [
+        "[왕복항공권]인천공항-푸켓공항 직항이용",
+        "[TAX]",
+        "[유류할증료]발권 당일 유가와 환율에 따라 변동될 수 있습니다.",
+        "[일정표상의 숙박]만다라바 리조트 또는 동급",
+        "[일정표상의 식사]런치 또는 디너 1회 포함(객실당 성인 2인 기준) 제공 \/ 현지 도착후 메뉴 선택",
+        "[여행자 보험]",
+        "[전용차량]"
+    ],
+    "excluded_text": [
+        "[왕복항공권]인천공항-푸켓공항 직항이용",
+        "[TAX]",
+        "[유류할증료]발권 당일 유가와 환율에 따라 변동될 수 있습니다.",
+        "[일정표상의 숙박]만다라바 리조트 또는 동급",
+        "[일정표상의 식사]런치 또는 디너 1회 포함(객실당 성인 2인 기준) 제공 \/ 현지 도착후 메뉴 선택",
+        "[여행자 보험]",
+        "[전용차량]"
+    ],
+    "etcTour": [],
+    "description_images": [],
+    "featured": false
+}

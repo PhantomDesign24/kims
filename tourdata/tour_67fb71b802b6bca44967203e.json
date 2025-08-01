@@ -1,0 +1,137 @@
+{
+    "tourReviews": [],
+    "_id": "67fb71b802b6bca44967203e",
+    "imgs": [
+        "https:\/\/tourdbzone.b-cdn.net\/product\/226f458e-5703-4677-aa7c-31b5cf794f45.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/75d429ae-6968-4c23-903b-93eae53d55d8.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/fc90910a-d9d7-415b-ba55-a71b1107ea35.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/bb9dbc50-e805-4bbb-a0d2-75fc45fc217e.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/b64dcaba-7632-4123-a155-973120157fa7.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/6c1aee51-b719-42ec-801f-b271db1d0962.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/b488db10-340e-41a0-b837-0491eaad0580.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/e84941e6-ff41-49bf-ae8c-d0e87e5d06ab.jpg"
+    ],
+    "title": "[부산출발] 푸꾸옥 무엉탄 럭셔리 호텔 풀패키지 5일",
+    "price": 879000,
+    "price_k": 879000,
+    "price_b": 150000,
+    "category": [
+        "지방출발",
+        "동남아(부산출발)",
+        "청주출발",
+        "푸꾸옥"
+    ],
+    "transportation": [
+        "VJ 비엣젯항공 : 상품에 반영된 요금의 항공 좌석 마감 시, 항공 추가비용 발생 될 수 있음 (출발일별 상이)"
+    ],
+    "meal": [
+        "쌀국수 : 쌀국수"
+    ],
+    "tourism": [
+        "딘커우 사원 : 바다를 지켜주는 그림같은 사원",
+        "후추농장 : 푸꾸옥의 유명한 농장을 둘러보고, 현지 구매 가능 농장",
+        "호국사 사원 관광 : 해수관음상이 있는 유명한 사원",
+        "푸꾸옥 빈펄사파리 : 넓은 사파리에서 다양한 야생동물을 만날수 있습니다.",
+        "푸꾸옥 워터파크 : 푸꾸옥 빈펄 워터파크",
+        "푸꾸옥 빈펄랜드 : 푸꾸옥 빈펄랜드 놀이기구와 수족관 워터파크를 즐길 수 있습니다."
+    ],
+    "stay": [
+        "무엉탄 럭셔리 푸꾸옥 : 푸꾸옥 국제공항에서 6km 떨어진 푸꾸옥 섬 Duong To 공동체의 Bai Truong 단지에 있는 Sonasea Villas & Resort 관광 단지에 위치하고 있습니다."
+    ],
+    "insurance": [
+        "해외 여행자보험(최대1억원\/KB손해보험)"
+    ],
+    "included_text": [
+        "[왕복항공권]",
+        "[일정표상의 숙박]푸꾸옥 무엉탄 럭셔리 호텔 [2인1실 기준] - 아동 노베드 조건",
+        "[일정표상의 식사]",
+        "[여행자 보험]",
+        "[일정표상의 관광지 입장료]",
+        "[가이드\/기사 경비]"
+    ],
+    "excluded_text": [
+        "[왕복항공권]",
+        "[일정표상의 숙박]푸꾸옥 무엉탄 럭셔리 호텔 [2인1실 기준] - 아동 노베드 조건",
+        "[일정표상의 식사]",
+        "[여행자 보험]",
+        "[일정표상의 관광지 입장료]",
+        "[가이드\/기사 경비]"
+    ],
+    "etcTour": [
+        {
+            "_id": "682e8bc9a34dcba21d3840da",
+            "title": "전신마사지 2시간",
+            "description": "전신마사지 2시간 (팁 $5 별도)",
+            "info_list": [
+                {
+                    "_id": "682e8bc9a34dcba21d3840db",
+                    "label": "요금",
+                    "value": "성인 : 40USD \/  아동 : 40USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8bc9a34dcba21d3840dc",
+                    "label": "소요시간",
+                    "value": ""
+                },
+                {
+                    "_id": "682e8bc9a34dcba21d3840dd",
+                    "label": "대체일정",
+                    "value": ""
+                }
+            ],
+            "img": ""
+        },
+        {
+            "_id": "682e8bc9a34dcba21d3840de",
+            "title": "그랜드 월드 나이트 투어(야간투어+전동카탑승)",
+            "description": "그랜드 월드 푸꾸옥은 방문객들이 자유롭게 관람할 수 있도록 연중 내내 2,920개의 주간 미니 쇼와 265개의 야간 쇼를 진행하며, 푸꾸옥 진주 섬 중심에서 잠들지 않는 도시를 즐길 수 있습니다.",
+            "info_list": [
+                {
+                    "_id": "682e8bc9a34dcba21d3840df",
+                    "label": "요금",
+                    "value": "성인 : 30USD \/  아동 : 30USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8bc9a34dcba21d3840e0",
+                    "label": "소요시간",
+                    "value": "약1시간"
+                },
+                {
+                    "_id": "682e8bc9a34dcba21d3840e1",
+                    "label": "대체일정",
+                    "value": ""
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/793a8ff5-355b-42cd-8692-f0805c988a0e.jpg"
+        },
+        {
+            "_id": "682e8bc9a34dcba21d3840e2",
+            "title": "즈엉동 야시장 나이트투어",
+            "description": "항상 많은 사람들로 늦은 시간까지 활기를 띠는 야시장",
+            "info_list": [
+                {
+                    "_id": "682e8bc9a34dcba21d3840e3",
+                    "label": "요금",
+                    "value": "성인 : 20USD \/  아동 : 20USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8bc9a34dcba21d3840e4",
+                    "label": "소요시간",
+                    "value": "약 1시간"
+                },
+                {
+                    "_id": "682e8bc9a34dcba21d3840e5",
+                    "label": "대체일정",
+                    "value": ""
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/31c25431-bcc2-49c9-b29a-304dd2aaa975.jpg"
+        }
+    ],
+    "description_images": [
+        "https:\/\/tourdbzone.b-cdn.net\/description\/2607b74b-1b9a-4e02-8c7a-766a67d05df3.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/a807d726-68e0-4d84-840e-3efc214604d6.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/8e1fcf06-4184-4bba-8f57-18640498fb28.jpg"
+    ],
+    "featured": false
+}

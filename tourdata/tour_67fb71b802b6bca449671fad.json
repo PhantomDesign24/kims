@@ -1,0 +1,79 @@
+{
+    "tourReviews": [],
+    "_id": "67fb71b802b6bca449671fad",
+    "imgs": [
+        "https:\/\/tourdbzone.b-cdn.net\/product\/8ed7f4e5-2c6d-4a00-8347-b4c5c337b9e6.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/e8ff331f-a7de-43eb-8ee0-f07d9ac20073.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/890055d1-4dce-4709-84b3-803913de29b4.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/98e17589-be4b-4370-9f23-c1d738d5215e.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/45f2f44c-9a1b-4b35-8895-6e06b9822ad1.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/827dca80-dd9a-4244-a96c-2655e2d3af75.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/01196602-95f5-4cc8-890a-995e2a97426f.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/47178eeb-2772-4b83-b6ce-26b5f31a9b05.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/18aac3c9-de2f-4164-9982-0902b2607f51.jpg"
+    ],
+    "title": "[사랑하니까♥ 스위스일주(+아델보덴) 6\/7일] #캠브리안호텔#스위스패스",
+    "price": 2790000,
+    "price_k": 0,
+    "price_b": 0,
+    "category": [
+        "허니문",
+        "유럽",
+        "스위스"
+    ],
+    "transportation": [
+        "🛫 유럽 항공권 : 실시간 항공 예약으로 기본운임 마감시 변동될수 있으며, 리턴 변경 및 추가 가능 합니다."
+    ],
+    "meal": [],
+    "tourism": [],
+    "stay": [
+        "🏰 준특급(일급), 준급호텔 : 전 일정 시내중심, 조식 포함, 가성비 좋은 호텔로 진행 됩니다.",
+        "🏰 더 캠브리안 아델보덴 (The Cambrian Adelboden) : 세계에서 아름다운 수영장 베스트10에 선정된 더 캠브리안 아델보덴 호텔"
+    ],
+    "insurance": [
+        "해외 여행자보험(최대1억원\/DB손해보험)"
+    ],
+    "included_text": [
+        "[왕복항공권] 및 유류할증료, TAX",
+        "[일정표상의 숙박] 시내중심 준급호텔 3박, 아델보덴 준특급호텔 1박",
+        "[일정표상의 식사] 전 일정 호텔 조식 서비스",
+        "[중간구간 교통] 취리히-인터라켄-아델보덴-루체른-취리히 열차티켓(2등석)",
+        "[기타 관광 비용] 융프라우요흐 전망대 산악열차 할인쿠폰",
+        "[여행자 보험]"
+    ],
+    "excluded_text": [
+        "[왕복항공권] 및 유류할증료, TAX",
+        "[일정표상의 숙박] 시내중심 준급호텔 3박, 아델보덴 준특급호텔 1박",
+        "[일정표상의 식사] 전 일정 호텔 조식 서비스",
+        "[중간구간 교통] 취리히-인터라켄-아델보덴-루체른-취리히 열차티켓(2등석)",
+        "[기타 관광 비용] 융프라우요흐 전망대 산악열차 할인쿠폰",
+        "[여행자 보험]"
+    ],
+    "etcTour": [
+        {
+            "_id": "682e8bb5a34dcba21d383f1f",
+            "title": "융프라우요흐 오전 반일투어",
+            "description": "가이드와 함께 인터라켄에서부터 융프라우 전망대까지 이동하는 반일투어",
+            "info_list": [
+                {
+                    "_id": "682e8bb5a34dcba21d383f20",
+                    "label": "요금",
+                    "value": "성인 : 50,000KRW \/  아동 : 50,000KRW \/  유아 : 0KRW"
+                },
+                {
+                    "_id": "682e8bb5a34dcba21d383f21",
+                    "label": "소요시간",
+                    "value": "약 3시간"
+                },
+                {
+                    "_id": "682e8bb5a34dcba21d383f22",
+                    "label": "대체일정",
+                    "value": "*해당투어는 현지에서 결정하는 선택관광이 아니며, 여행 출발 전 예약시 투어 추가 원하시는 분에 한해 안내 됩니다"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/2fbd0256-15ee-444f-b2df-02b3f8efff36.jpg"
+        }
+    ],
+    "description_images": [],
+    "featured": false
+}

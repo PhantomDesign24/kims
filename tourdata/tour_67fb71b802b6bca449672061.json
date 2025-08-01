@@ -1,0 +1,158 @@
+{
+    "tourReviews": [],
+    "_id": "67fb71b802b6bca449672061",
+    "imgs": [
+        "https:\/\/tourdbzone.b-cdn.net\/product\/e9e01da9-e76c-4bcb-9adc-87d24a831985.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/7347d8d0-5055-4152-b5db-e62c79d91b2d.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/465a8001-e0ef-4285-a091-6d9bfaebd72f.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/26b12652-568b-47e4-a08d-f352d4ac6108.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/e121979d-7b32-4418-af84-7d480f395c0d.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/0d1d154c-5dfd-4076-ba9f-474e47e2bf7b.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/911c9029-b584-45c0-8a7f-921897a26130.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/aa10fa04-b3e3-4fa3-83d6-37e11ba2e0f9.jpg"
+    ],
+    "title": "[부산출발\/알뜰] 북경 \/ 만리장성 3박4일",
+    "price": 419000,
+    "price_k": 419000,
+    "price_b": 150000,
+    "category": [
+        "지방출발",
+        "중국\/몽골(부산출발)",
+        "상해\/북경"
+    ],
+    "transportation": [],
+    "meal": [
+        "오리구이 : 오리구이"
+    ],
+    "tourism": [
+        "북경서커스 : 세계 최고의 수준을 자랑하는 중국서커스 단원들의 공연",
+        "만리장성(거용관,도보) : 세계문화유산으로 등록되어 있는 중국 최대의 건축물",
+        "이화원 : 중국에서 가장 규모가 큰 아름다운 황실 정원",
+        "올림픽경기장(차창관광) : 2008년 8월 8일 열렸던 북경 올림픽대회의 주경기장",
+        "천안문광장(차창관광) : 중국사람들의 드넓은 기개를 대표하는 명소",
+        "경산공원 (자금성 조망) : 자금성과 시내를 내려다 볼 수 있는 포토존"
+    ],
+    "stay": [
+        "춘휘원\/온두수성동구호텔 또는 동급 : 춘휘원\/온두수성동구호텔 또는 동급",
+        "복영국제 또는 국문데이즈 또는 동급 :"
+    ],
+    "insurance": [
+        "해외 여행자보험(최대1억원\/KB손해보험)"
+    ],
+    "included_text": [
+        "[왕복항공권]일정표 상 왕복항공권 (여정변경불가)",
+        "[TAX]김해공항세,현지공항세, 관광기금, 제세공과금",
+        "[유류할증료]예약 당시 기준 유류할증료",
+        "[일정표상의 숙박]일정표 상 기재된 호텔(2인1실 기준)",
+        "[일정표상의 식사]일정표 상 기재된 식사",
+        "[일정표상의 관광지 입장료]일정표 상 기재된 관광지 입장료",
+        "[여행자 보험]최대 1억원",
+        "[전용차량]인원 수에 맞춰 배정"
+    ],
+    "excluded_text": [
+        "[왕복항공권]일정표 상 왕복항공권 (여정변경불가)",
+        "[TAX]김해공항세,현지공항세, 관광기금, 제세공과금",
+        "[유류할증료]예약 당시 기준 유류할증료",
+        "[일정표상의 숙박]일정표 상 기재된 호텔(2인1실 기준)",
+        "[일정표상의 식사]일정표 상 기재된 식사",
+        "[일정표상의 관광지 입장료]일정표 상 기재된 관광지 입장료",
+        "[여행자 보험]최대 1억원",
+        "[전용차량]인원 수에 맞춰 배정"
+    ],
+    "etcTour": [
+        {
+            "_id": "682e8bdba34dcba21d384a5c",
+            "title": "금면왕조 C\/D석",
+            "description": "북경 최고의 초대형 뮤지컬 공연(금면왕조 공연 안될시 자금성으로 대체 됩니다)",
+            "info_list": [
+                {
+                    "_id": "682e8bdba34dcba21d384a5d",
+                    "label": "요금",
+                    "value": "성인 : 60USD \/  아동 : 60USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8bdba34dcba21d384a5e",
+                    "label": "소요시간",
+                    "value": "약 1시간"
+                },
+                {
+                    "_id": "682e8bdba34dcba21d384a5f",
+                    "label": "대체일정",
+                    "value": "주변 자유시간 (가이드 미동행)"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/db8aaf07-6745-47b4-bcda-061681827daa.jpg"
+        },
+        {
+            "_id": "682e8bdba34dcba21d384a60",
+            "title": "용경협",
+            "description": "북경의 4대 명소 중 하나로 작은 계림이라 불리 움",
+            "info_list": [
+                {
+                    "_id": "682e8bdba34dcba21d384a61",
+                    "label": "요금",
+                    "value": "성인 : 70USD \/  아동 : 70USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8bdba34dcba21d384a62",
+                    "label": "소요시간",
+                    "value": "약 1시간"
+                },
+                {
+                    "_id": "682e8bdba34dcba21d384a63",
+                    "label": "대체일정",
+                    "value": "주변 자유시간 (가이드 미동행)"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/e243bcdf-13e4-4c7c-9271-f64e778261b1.jpg"
+        },
+        {
+            "_id": "682e8bdba34dcba21d384a64",
+            "title": "인력거 투어",
+            "description": "스치하이 옛거리에서 인력거 투어",
+            "info_list": [
+                {
+                    "_id": "682e8bdba34dcba21d384a65",
+                    "label": "요금",
+                    "value": "성인 : 30USD \/  아동 : 30USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8bdba34dcba21d384a66",
+                    "label": "소요시간",
+                    "value": "약 30분"
+                },
+                {
+                    "_id": "682e8bdba34dcba21d384a67",
+                    "label": "대체일정",
+                    "value": "주변 자유시간 (가이드 미동행)"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/db6d29ad-94f6-4937-b709-6152d47ef6bc.jpg"
+        },
+        {
+            "_id": "682e8bdba34dcba21d384a68",
+            "title": "발마사지(50분, ※매너팁 별도)",
+            "description": "여행의 피로를 싹 풀어주는 발마사지  (50분, ※매너팁 별도)",
+            "info_list": [
+                {
+                    "_id": "682e8bdba34dcba21d384a69",
+                    "label": "요금",
+                    "value": "성인 : 30USD \/  아동 : 30USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8bdba34dcba21d384a6a",
+                    "label": "소요시간",
+                    "value": ""
+                },
+                {
+                    "_id": "682e8bdba34dcba21d384a6b",
+                    "label": "대체일정",
+                    "value": "마사지 샵 로비에서 대기"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/34ecc22b-78e1-4e2e-a03c-c4d091a07c61.jpg"
+        }
+    ],
+    "description_images": [],
+    "featured": false
+}

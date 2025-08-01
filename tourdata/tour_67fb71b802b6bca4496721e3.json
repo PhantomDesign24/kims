@@ -1,0 +1,246 @@
+{
+    "tourReviews": [],
+    "_id": "67fb71b802b6bca4496721e3",
+    "imgs": [
+        "https:\/\/tourdbzone.b-cdn.net\/product\/0f5d096d-177e-436e-95ce-8993b79a9d84.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/e1a78daa-522e-41aa-a754-a32e2c787025.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/5519dbb4-6f1b-45b6-8e7e-53e991ac1ac6.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/c570c64c-189f-4c79-b82e-1af77836197f.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/867473d2-e406-496f-ac8f-7f9be39e65b2.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/3b4eba68-a57d-44bd-bdec-049d2f73f6c4.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/709a31c7-65ed-4d95-9f83-0971b7f7918b.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/5baa2bb8-de72-4921-8383-aff2b0393141.jpg"
+    ],
+    "title": "[유럽의 품격] 서유럽 4국(영\/프\/스\/이) 10일 #미슐랭#자유시간2회#융프라우#나폼쏘 #3대박물관_HIT",
+    "price": 5490000,
+    "price_k": 5490000,
+    "price_b": 500000,
+    "category": [
+        "해외여행",
+        "유럽\/아프리카",
+        "영국\/아이슬란드"
+    ],
+    "transportation": [
+        "아시아나항공 또는 대한항공  : - 기내 좌석 배정은 항공사의 고유 권한으로, 일행과 좌석이 분리 될 수 있습니다. - 출발 1~3일 전 예약 번호 및 항공권 번호(E-티켓)을 안내드립니다. 출발 48시간전부터  웹 체크인을 통해 일부 좌석 지정이 가능(전세기 제외) 하며, 출국 당일 인천공항 카운터(오전6시 오픈)에서 배정받으실 수 있습니다.",
+        "마일리지(KE\/OZ) : 그룹-약 50~80% 적립(좌석에 따라 상이), 1. 탑승 전 회원가입. 2. 공항 탑승 수속 시 항공사 회원번호 전달 3.귀국 후★탑승권과, 전자 항공권★ 지참 후 항공사로 별도 요청-신청기한: 탑승일로부터 8일 이후~6개월 이내\/ 처리기간: 약 4주 소요. 대한항공( 1588-2001) 아시아나항공(1588-8000)"
+    ],
+    "meal": [
+        "피오렌티나 T본 스테이크 : 피오렌티나식 T본 스테이크",
+        "에스카르고 : 프랑스 대표 요리 중 하나로 달팽이 껍질 통째로 파슬리 버터나, 치즈, 와인, 닭육수를 이용한요리",
+        "뵈프 부르기뇽 : 소고기 요리로 레드와인, 양파, 버섯 등을 넣은 스튜",
+        "해물스파게티 : 경치좋은 서유럽에서 즐겨보는 해물 스파게티",
+        "피자 : 역사가 있는 서유럽에서 즐겨보는 피자"
+    ],
+    "tourism": [
+        "바티칸시국 : 세계에서 제일 작은 나라 바티칸 시국",
+        "루브르 박물관 : 한 해 동안 세계에서 가장 많은 사람들이 찾는 루브르",
+        "융프라우 : 아름다운 설경으로 잘 알려진 알프스 산맥의 고봉",
+        "루체른 호수 : 스위스 중부 루체른에 있는 호수",
+        "런던 브리지 : 독특한 외관이 인상적인 런던의 랜드마크",
+        "대영박물관 : 세계 최초의 국립 박물관"
+    ],
+    "stay": [
+        "HOTEL TIFFANY MILANO : 캐주얼한 분위기의 호텔",
+        "Hotel Crystal Interlaken ★★★ : 인터라켄 서역에서 도보로 5분 거리에 있습니다.",
+        "CAMPANILE CHAVILLE : CAMPANILE CHAVILLE"
+    ],
+    "insurance": [
+        "해외 여행자보험(최대1억원\/KB손해보험)"
+    ],
+    "included_text": [
+        "[왕복항공권]국적기 왕복 직항",
+        "[TAX]",
+        "[제세공과금]",
+        "[유류할증료]매달 변경됩니다",
+        "[일정표상의 숙박]",
+        "[일정표상의 식사]1회 불포함(루체른)",
+        "[일정표상의 관광지 입장료]",
+        "[전용차량]45인승 대형버스",
+        "[여행자 보험]80세 이상은 단체 여행자 보험가입불가 \/별도가입요망"
+    ],
+    "excluded_text": [
+        "[왕복항공권]국적기 왕복 직항",
+        "[TAX]",
+        "[제세공과금]",
+        "[유류할증료]매달 변경됩니다",
+        "[일정표상의 숙박]",
+        "[일정표상의 식사]1회 불포함(루체른)",
+        "[일정표상의 관광지 입장료]",
+        "[전용차량]45인승 대형버스",
+        "[여행자 보험]80세 이상은 단체 여행자 보험가입불가 \/별도가입요망"
+    ],
+    "etcTour": [
+        {
+            "_id": "682e8c0fa34dcba21d386250",
+            "title": "카프리섬 투어 OR 아말피 투어",
+            "description": "이탈리아 남부 여행의 필수 코스인 카프리섬, 아말피유람선",
+            "info_list": [
+                {
+                    "_id": "682e8c0fa34dcba21d386251",
+                    "label": "요금",
+                    "value": "성인 : 130유로 \/  아동 : 130유로 \/  유아 : 130유로"
+                },
+                {
+                    "_id": "682e8c0fa34dcba21d386252",
+                    "label": "소요시간",
+                    "value": "3시간"
+                },
+                {
+                    "_id": "682e8c0fa34dcba21d386253",
+                    "label": "대체일정",
+                    "value": "소렌토 조망 후 폼페이 주변 자유시간"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/9cc813d1-cf16-4280-bb74-63bc580c892d.jpg"
+        },
+        {
+            "_id": "682e8c0fa34dcba21d386254",
+            "title": "로마 벤츠(미니밴)투어",
+            "description": "벤츠 차량 탑승 후 이탈리아 로마 시내 관광",
+            "info_list": [
+                {
+                    "_id": "682e8c0fa34dcba21d386255",
+                    "label": "요금",
+                    "value": "성인 : 70유로 \/  아동 : 70유로 \/  유아 : 70유로"
+                },
+                {
+                    "_id": "682e8c0fa34dcba21d386256",
+                    "label": "소요시간",
+                    "value": "약 3시간"
+                },
+                {
+                    "_id": "682e8c0fa34dcba21d386257",
+                    "label": "대체일정",
+                    "value": "인솔자(가이드)와 함께 일정대로 로마 도보 관광 또는 지정장소 대기"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/fa608815-3ed2-41e5-86ac-3bcb909bcb6d.jpg"
+        },
+        {
+            "_id": "682e8c0fa34dcba21d386258",
+            "title": "베니스 곤돌라",
+            "description": "이탈리아 베니스에서 곤돌라 탑승",
+            "info_list": [
+                {
+                    "_id": "682e8c0fa34dcba21d386259",
+                    "label": "요금",
+                    "value": "성인 : 60유로 \/  아동 : 60유로 \/  유아 : 60유로"
+                },
+                {
+                    "_id": "682e8c0fa34dcba21d38625a",
+                    "label": "소요시간",
+                    "value": "약 30분"
+                },
+                {
+                    "_id": "682e8c0fa34dcba21d38625b",
+                    "label": "대체일정",
+                    "value": "베니스 자유시간 (인솔자\/가이드미동행)"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/ea77ee39-1397-4df3-bac0-aa4cbfdab620.jpg"
+        },
+        {
+            "_id": "682e8c0fa34dcba21d38625c",
+            "title": "베니스 수상택시",
+            "description": "이탈리아 베니스에서 수상택시 탑승",
+            "info_list": [
+                {
+                    "_id": "682e8c0fa34dcba21d38625d",
+                    "label": "요금",
+                    "value": "성인 : 60유로 \/  아동 : 60유로 \/  유아 : 60유로"
+                },
+                {
+                    "_id": "682e8c0fa34dcba21d38625e",
+                    "label": "소요시간",
+                    "value": "약 30분"
+                },
+                {
+                    "_id": "682e8c0fa34dcba21d38625f",
+                    "label": "대체일정",
+                    "value": "베니스 본섬 관광 후 인솔자(가이드)와 수상버스를 타고 버스로 이동 또는 대기"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/ad6baf0d-cf7a-4dde-9709-4709cb4f175b.jpg"
+        },
+        {
+            "_id": "682e8c0fa34dcba21d386260",
+            "title": "에펠탑 등정(2층) + 세느강 유람선 탑승",
+            "description": "에펠탑 등정하여 파리 시내 관광 & 세느강 유람선 탑승",
+            "info_list": [
+                {
+                    "_id": "682e8c0fa34dcba21d386261",
+                    "label": "요금",
+                    "value": "성인 : 110유로 \/  아동 : 110유로 \/  유아 : 110유로"
+                },
+                {
+                    "_id": "682e8c0fa34dcba21d386262",
+                    "label": "소요시간",
+                    "value": "약 1시간30분~3시간"
+                },
+                {
+                    "_id": "682e8c0fa34dcba21d386263",
+                    "label": "대체일정",
+                    "value": "호텔로 이동 후 휴식"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/9092a65b-d5f2-4eea-9018-6a93ca3c55c8.jpg"
+        },
+        {
+            "_id": "682e8c0fa34dcba21d386264",
+            "title": "몽마르뜨 언덕",
+            "description": "몽마르뜨 언덕",
+            "info_list": [
+                {
+                    "_id": "682e8c0fa34dcba21d386265",
+                    "label": "요금",
+                    "value": "성인 : 40유로 \/  아동 : 40유로 \/  유아 : 40유로"
+                },
+                {
+                    "_id": "682e8c0fa34dcba21d386266",
+                    "label": "소요시간",
+                    "value": "약 1시간"
+                },
+                {
+                    "_id": "682e8c0fa34dcba21d386267",
+                    "label": "대체일정",
+                    "value": "자유시간"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/93381767-2f61-456d-b0e0-4a216fcb7389.jpg"
+        },
+        {
+            "_id": "682e8c0fa34dcba21d386268",
+            "title": "템즈강 유람선",
+            "description": "템즈강 유람선",
+            "info_list": [
+                {
+                    "_id": "682e8c0fa34dcba21d386269",
+                    "label": "요금",
+                    "value": "성인 : 40유로 \/  아동 : 40유로 \/  유아 : 0유로"
+                },
+                {
+                    "_id": "682e8c0fa34dcba21d38626a",
+                    "label": "소요시간",
+                    "value": "약 40분"
+                },
+                {
+                    "_id": "682e8c0fa34dcba21d38626b",
+                    "label": "대체일정",
+                    "value": "자유시간"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/9f76cf06-c3b1-4217-b686-9b37f56dd71a.jpg"
+        }
+    ],
+    "description_images": [
+        "https:\/\/tourdbzone.b-cdn.net\/description\/50b27b8c-99bc-4db2-8711-08e6136ed1e3.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/ac60f5ba-aefa-474b-b7be-4f0071103c9e.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/12690854-3d22-42f7-9f68-ad36ae1fda9d.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/45a917e6-0125-450a-b8e6-df81cf23bc1b.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/2be7ef5a-d380-4992-a8c5-c6cebcf77c09.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/d1bc987e-8455-4d75-a07d-dfe0415c9aaa.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/38b184c3-a5a1-40c6-9838-9909119ca6d2.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/4c8f7708-21e8-4fe4-ad99-c2aa79164e5a.jpg"
+    ],
+    "featured": false
+}

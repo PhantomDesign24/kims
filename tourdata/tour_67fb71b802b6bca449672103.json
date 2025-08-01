@@ -1,0 +1,276 @@
+{
+    "tourReviews": [],
+    "_id": "67fb71b802b6bca449672103",
+    "imgs": [
+        "https:\/\/tourdbzone.b-cdn.net\/product\/7c7f5219-bf53-4102-be79-b29eb930f694.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/38dd3929-a2aa-4520-9a33-88cfcc6e24fa.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/881adb0a-8e35-4eaf-9a72-78d472494012.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/39d73959-f467-43b5-bfa0-946897801300.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/97d034c2-a627-442a-83dd-e378123b3c73.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/9563c2be-1506-41eb-8996-b7f856dc330b.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/d81d2ba5-072b-4ea1-9092-8dda7700d286.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/c48df7bb-827a-4a90-a61b-40fbd811bd68.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/73c8e6ce-c7b2-4439-8e7b-df911a8227c7.jpg"
+    ],
+    "title": "[RF신규취항 초특가] 제남\/태항산4박5일 #보천대협곡#천계산#오지산#선착순특가",
+    "price": 99000,
+    "price_k": 99000,
+    "price_b": 99000,
+    "category": [
+        "해외여행",
+        "중국\/몽골\/중앙아시아",
+        "태항산\/망산"
+    ],
+    "transportation": [
+        "VIP 리무진 버스  : 이동 피로도를 최소화 해 줄 VIP 리무진 버스(단, 10명 미만일 경우 일반 차량으로 배정 될 수 있습니다.)"
+    ],
+    "meal": [
+        "샤브샤브 무제한. 삼겹살 무제한  : 한국인 입맛에 맞는 샤브샤브.삼겹살 특식",
+        "다양한 현지식 제공 : 호남식.농가요리.하남식.산동식 등  각 지역의 특색을 느낄 수 있는 현지식"
+    ],
+    "tourism": [
+        "황하(차창관광) :  중국에서 두 번째로 큰 강",
+        "보천대협곡 (케이블카 등정-엘리베이터 하산) :  울창한 산림과 수려한 폭포로 절경을 이루는 보천대협곡",
+        "천계산 (빵차왕복+ 백리화랑) : 하늘과 산의 경계라고 불려지는 태항산 풍경구의 하이라이트",
+        "태항산 고량주 박물관 : 중국의 주속 문화 체험이 가능한 박물관",
+        "오지산(전동카왕복-조선의용군 옛터-공중초원) : 부처님의 다섯손가락과 비슷하다고 이름 붙여진 오지산",
+        "적수만올드타운 : 적수만고진 올드타운"
+    ],
+    "stay": [
+        "임주 니하오 호텔 또는 동급 :  2022년도에 오픈한 호텔로, 태항산대협곡, 홍기거풍경구, 만천호풍경구와 1시간이내 거리에 위치"
+    ],
+    "insurance": [
+        "해외 여행자보험(최대1억원\/KB손해보험)"
+    ],
+    "included_text": [
+        "[왕복항공권]",
+        "[유류할증료]",
+        "[TAX] 인천공항세, 현지공항세, 관광기금, 제세공과금",
+        "[일정표상의 숙박](2인1실 기준)",
+        "[일정표상의 식사]",
+        "[일정표상의 관광지 입장료]",
+        "[전용차량]",
+        "[여행자 보험]KB손해보험"
+    ],
+    "excluded_text": [
+        "[왕복항공권]",
+        "[유류할증료]",
+        "[TAX] 인천공항세, 현지공항세, 관광기금, 제세공과금",
+        "[일정표상의 숙박](2인1실 기준)",
+        "[일정표상의 식사]",
+        "[일정표상의 관광지 입장료]",
+        "[전용차량]",
+        "[여행자 보험]KB손해보험"
+    ],
+    "etcTour": [
+        {
+            "_id": "682e8c2ba34dcba21d386bfe",
+            "title": "보천대협곡(빵차+전동카+산악모노레일+전기마차+유리전망대)",
+            "description": "다양한 교통편을 통해 태항산의 절경을 감상할 수 있는 코스",
+            "info_list": [
+                {
+                    "_id": "682e8c2ba34dcba21d386bff",
+                    "label": "요금",
+                    "value": "성인 : 70USD \/  아동 : 70USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8c2ba34dcba21d386c00",
+                    "label": "소요시간",
+                    "value": "120"
+                },
+                {
+                    "_id": "682e8c2ba34dcba21d386c01",
+                    "label": "대체일정",
+                    "value": "미참여시 입구에서 자유시간(가이드 미동행)"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/0d5a7c97-b78f-4e88-b18b-0d6440e6d320.jpg"
+        },
+        {
+            "_id": "682e8c2ba34dcba21d386c02",
+            "title": "천계산(운동화랑전동카 일주+노야정케이블카)",
+            "description": "천계산을 돌면서 멋진 절경을 볼 수 있는 코스",
+            "info_list": [
+                {
+                    "_id": "682e8c2ba34dcba21d386c03",
+                    "label": "요금",
+                    "value": "성인 : 60USD \/  아동 : 60USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8c2ba34dcba21d386c04",
+                    "label": "소요시간",
+                    "value": "약 180분"
+                },
+                {
+                    "_id": "682e8c2ba34dcba21d386c05",
+                    "label": "대체일정",
+                    "value": "미참여시 입구 휴게소에서 자유시간(가이드 미동행)"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/13a75464-9b97-41d1-a086-1654f3310472.jpg"
+        },
+        {
+            "_id": "682e8c2ba34dcba21d386c06",
+            "title": "오지산(케이블카왕복+손오공동상+재선전(사찰)+전망대)",
+            "description": "부처님의 다섯손가락과 비슷하다고 이름 붙여진 오지산을 더욱 알차게 즐기는 코스",
+            "info_list": [
+                {
+                    "_id": "682e8c2ba34dcba21d386c07",
+                    "label": "요금",
+                    "value": "성인 : 70USD \/  아동 : 70USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8c2ba34dcba21d386c08",
+                    "label": "소요시간",
+                    "value": "약 120분"
+                },
+                {
+                    "_id": "682e8c2ba34dcba21d386c09",
+                    "label": "대체일정",
+                    "value": "미참여시 입구에서 자유시간(가이드 미동행)"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/73e8e4da-9ee2-4003-b4bd-9be0602bf961.jpg"
+        },
+        {
+            "_id": "682e8c2ba34dcba21d386c0a",
+            "title": "팔리구(전동카)",
+            "description": "산과 물이 어우러진 절경. 팔리구를 전동카를 타고 편하게 둘러보는 코스",
+            "info_list": [
+                {
+                    "_id": "682e8c2ba34dcba21d386c0b",
+                    "label": "요금",
+                    "value": "성인 : 60USD \/  아동 : 60USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8c2ba34dcba21d386c0c",
+                    "label": "소요시간",
+                    "value": "약 90분"
+                },
+                {
+                    "_id": "682e8c2ba34dcba21d386c0d",
+                    "label": "대체일정",
+                    "value": "입구 휴게소에서 자유시간 (가이드 미동행)"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/1a37d1b7-958b-4c58-9455-89dd46551741.jpg"
+        },
+        {
+            "_id": "682e8c2ba34dcba21d386c0e",
+            "title": "발마사지",
+            "description": "여행의 피로를 풀어주는 마사지",
+            "info_list": [
+                {
+                    "_id": "682e8c2ba34dcba21d386c0f",
+                    "label": "요금",
+                    "value": "성인 : 30USD \/  아동 : 30USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8c2ba34dcba21d386c10",
+                    "label": "소요시간",
+                    "value": "약60분"
+                },
+                {
+                    "_id": "682e8c2ba34dcba21d386c11",
+                    "label": "대체일정",
+                    "value": "마사지샵에서 휴식(가이드 미동행)"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/2c510787-e70b-473e-9720-ef895e43ea60.jpg"
+        },
+        {
+            "_id": "682e8c2ba34dcba21d386c12",
+            "title": "발+전신마사지",
+            "description": "여행의 피로를 풀어줄 발+전신마사지 90분",
+            "info_list": [
+                {
+                    "_id": "682e8c2ba34dcba21d386c13",
+                    "label": "요금",
+                    "value": "성인 : 50USD \/  아동 : 50USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8c2ba34dcba21d386c14",
+                    "label": "소요시간",
+                    "value": "약90분"
+                },
+                {
+                    "_id": "682e8c2ba34dcba21d386c15",
+                    "label": "대체일정",
+                    "value": "마사지샵에서 휴식(가이드 미동행)"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/7536cf2c-0ca0-43f3-8a3e-932139413750.jpg"
+        },
+        {
+            "_id": "682e8c2ba34dcba21d386c16",
+            "title": "오지산 유리다리",
+            "description": "",
+            "info_list": [
+                {
+                    "_id": "682e8c2ba34dcba21d386c17",
+                    "label": "요금",
+                    "value": "성인 : 30USD \/  아동 : 30USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8c2ba34dcba21d386c18",
+                    "label": "소요시간",
+                    "value": "약 30분"
+                },
+                {
+                    "_id": "682e8c2ba34dcba21d386c19",
+                    "label": "대체일정",
+                    "value": "주변 자유시간(가이드 미동행)"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/8d714048-2740-4ac3-816f-caa7d1c6252c.jpg"
+        },
+        {
+            "_id": "682e8c2ba34dcba21d386c1a",
+            "title": "대협곡",
+            "description": "중국의 그랜드캐년으로 불리는 태항대협곡 코스",
+            "info_list": [
+                {
+                    "_id": "682e8c2ba34dcba21d386c1b",
+                    "label": "요금",
+                    "value": "성인 : 100USD \/  아동 : 100USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8c2ba34dcba21d386c1c",
+                    "label": "소요시간",
+                    "value": "약 120분"
+                },
+                {
+                    "_id": "682e8c2ba34dcba21d386c1d",
+                    "label": "대체일정",
+                    "value": "입구 자유시간 (가이드 미동행)"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/a91be581-83ac-4082-b036-355d8e4f94ae.jpg"
+        },
+        {
+            "_id": "682e8c2ba34dcba21d386c1e",
+            "title": "통천협 풍경구 (케이블카 +유람선)",
+            "description": "'하늘을 통하는 요새'라는 별명을 가지고있는 곳",
+            "info_list": [
+                {
+                    "_id": "682e8c2ba34dcba21d386c1f",
+                    "label": "요금",
+                    "value": "성인 : 100USD \/  아동 : 100USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8c2ba34dcba21d386c20",
+                    "label": "소요시간",
+                    "value": "약 120분"
+                },
+                {
+                    "_id": "682e8c2ba34dcba21d386c21",
+                    "label": "대체일정",
+                    "value": "주변 자유시간(가이드 미동행)"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/1cd02a61-822f-42d3-a2cc-4305b2628713.jpg"
+        }
+    ],
+    "description_images": [],
+    "featured": false
+}

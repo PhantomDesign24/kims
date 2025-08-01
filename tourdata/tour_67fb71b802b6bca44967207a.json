@@ -1,0 +1,295 @@
+{
+    "tourReviews": [],
+    "_id": "67fb71b802b6bca44967207a",
+    "imgs": [
+        "https:\/\/tourdbzone.b-cdn.net\/product\/57653462-fa38-4a55-9395-ab0bdcfa2695.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/257b3cb2-e3fe-4474-a3fe-a4df6fd6aa19.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/11d3d6b3-68d6-468c-ab4e-d3a92654c121.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/6b43866a-da94-440b-9137-9fe3df71ea23.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/d26fc33e-ef81-4236-803d-0bae8c5d6167.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/7ae35b40-e12f-428b-88bc-cdb65864b408.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/6acf2a66-627f-47f1-9a15-f9c8e4edbfdb.jpg"
+    ],
+    "title": "[부산출발\/실속][제주항공] 석가장+태항산+천계산 리무진버스 4박5일",
+    "price": 509000,
+    "price_k": 509000,
+    "price_b": 0,
+    "category": [
+        "지방출발",
+        "중국\/몽골(부산출발)",
+        "태항산"
+    ],
+    "transportation": [],
+    "meal": [],
+    "tourism": [
+        "천계산 풍경구 : 하늘과 산의 경계라고 불려지는 태항산 풍경구의 하이라이트",
+        "태항대협곡 : 동양의 그랜드캐년 태항산대협곡",
+        "조운묘 : 중국 후한 말 ~ 중국 삼국시대 촉한(蜀漢)의 무장 조자룡의 묘"
+    ],
+    "stay": [
+        "신향 성성로하스\/오룡산 호텔 또는 동급 (준4성) : 신향 성성로하스\/오룡산 호텔 또는 동급",
+        "임주 한정 호텔 동급 (준4성) : 임주 한정 호텔 동급 (준4성)",
+        "석가장 라벤더\/홀리데이 호텔 동급 (준4성) : 석가장 라벤더\/홀리데이 호텔 동급 (준4성)"
+    ],
+    "insurance": [
+        "여행자보험이 적용되지 않는 상품입니다."
+    ],
+    "included_text": [
+        "[왕복항공권]일정표 상 왕복항공료",
+        "[TAX]김해공항세, 현지공항세, 관광기금, 제세공과금",
+        "[유류할증료]예약 당시 기준 유류할증료",
+        "[일정표상의 숙박]일정표 상 기재된 숙소",
+        "[일정표상의 식사]일정표 상 기재된 식사",
+        "[일정표상의 관광지 입장료]일정표 상 기재된 관광지",
+        "[여행자 보험]최대 1억원",
+        "[전용차량]리무진 버스 예정"
+    ],
+    "excluded_text": [
+        "[왕복항공권]일정표 상 왕복항공료",
+        "[TAX]김해공항세, 현지공항세, 관광기금, 제세공과금",
+        "[유류할증료]예약 당시 기준 유류할증료",
+        "[일정표상의 숙박]일정표 상 기재된 숙소",
+        "[일정표상의 식사]일정표 상 기재된 식사",
+        "[일정표상의 관광지 입장료]일정표 상 기재된 관광지",
+        "[여행자 보험]최대 1억원",
+        "[전용차량]리무진 버스 예정"
+    ],
+    "etcTour": [
+        {
+            "_id": "682e8bf1a34dcba21d38522c",
+            "title": "왕망령풍경구",
+            "description": "아름다운 일출과 운해를 조망하기에 가장 적합한 곳입니다.",
+            "info_list": [
+                {
+                    "_id": "682e8bf1a34dcba21d38522d",
+                    "label": "요금",
+                    "value": "성인 : 80USD \/  아동 : 80USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8bf1a34dcba21d38522e",
+                    "label": "소요시간",
+                    "value": "약2시간"
+                },
+                {
+                    "_id": "682e8bf1a34dcba21d38522f",
+                    "label": "대체일정",
+                    "value": "주변 자유관광(가이드 비동행)"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/44c4d812-1860-4a26-83a6-1315032294d8.jpg"
+        },
+        {
+            "_id": "682e8bf1a34dcba21d385230",
+            "title": "노야정 케이블카",
+            "description": "천계산 정상 풍경 관광",
+            "info_list": [
+                {
+                    "_id": "682e8bf1a34dcba21d385231",
+                    "label": "요금",
+                    "value": "성인 : 30USD \/  아동 : 30USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8bf1a34dcba21d385232",
+                    "label": "소요시간",
+                    "value": "약 1시간 30분"
+                },
+                {
+                    "_id": "682e8bf1a34dcba21d385233",
+                    "label": "대체일정",
+                    "value": "주변에서 자유시간(가이드 미동행)"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/9ed00967-1fde-4fe3-9a52-da2df41c70b6.jpg"
+        },
+        {
+            "_id": "682e8bf1a34dcba21d385234",
+            "title": "비나리길",
+            "description": "바위를 뚫어서 만든 괘벽공로",
+            "info_list": [
+                {
+                    "_id": "682e8bf1a34dcba21d385235",
+                    "label": "요금",
+                    "value": "성인 : 30USD \/  아동 : 30USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8bf1a34dcba21d385236",
+                    "label": "소요시간",
+                    "value": "약 30분"
+                },
+                {
+                    "_id": "682e8bf1a34dcba21d385237",
+                    "label": "대체일정",
+                    "value": "차량에서 대기"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/2472fb14-4844-40c1-acdb-b516ab8519af.jpg"
+        },
+        {
+            "_id": "682e8bf1a34dcba21d385238",
+            "title": "팔천협",
+            "description": "태항풍경구의 최고의 관광지",
+            "info_list": [
+                {
+                    "_id": "682e8bf1a34dcba21d385239",
+                    "label": "요금",
+                    "value": "성인 : 120USD \/  아동 : 120USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8bf1a34dcba21d38523a",
+                    "label": "소요시간",
+                    "value": "약 4시간"
+                },
+                {
+                    "_id": "682e8bf1a34dcba21d38523b",
+                    "label": "대체일정",
+                    "value": "입구 휴게소에서 자유시간 (가이드 미동행)"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/f476a98a-4559-4b4a-9cc9-e5ab903a3c76.jpg"
+        },
+        {
+            "_id": "682e8bf1a34dcba21d38523c",
+            "title": "통천협",
+            "description": "'하늘로 통하는 요새'라는 별명을 가지고 있는 곳",
+            "info_list": [
+                {
+                    "_id": "682e8bf1a34dcba21d38523d",
+                    "label": "요금",
+                    "value": "성인 : 100USD \/  아동 : 100USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8bf1a34dcba21d38523e",
+                    "label": "소요시간",
+                    "value": "약 2시간"
+                },
+                {
+                    "_id": "682e8bf1a34dcba21d38523f",
+                    "label": "대체일정",
+                    "value": "입구 자유시간 (가이드 미동행)"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/46fabdb3-b1db-442e-92b2-23ebac67da5d.jpg"
+        },
+        {
+            "_id": "682e8bf1a34dcba21d385240",
+            "title": "팔리구(전동카)",
+            "description": "산과 물이 어우러진 절경. 팔리구를 전동카를 타고 편하게 둘러보는 코스",
+            "info_list": [
+                {
+                    "_id": "682e8bf1a34dcba21d385241",
+                    "label": "요금",
+                    "value": "성인 : 60USD \/  아동 : 60USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8bf1a34dcba21d385242",
+                    "label": "소요시간",
+                    "value": "약 90분"
+                },
+                {
+                    "_id": "682e8bf1a34dcba21d385243",
+                    "label": "대체일정",
+                    "value": "입구 휴게소에서 자유시간 (가이드 미동행)"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/32de7c64-f979-4a10-adcb-18129915304e.jpg"
+        },
+        {
+            "_id": "682e8bf1a34dcba21d385244",
+            "title": "만선산",
+            "description": "산서성과 인접해 있는 하남성 태행대협곡의 기슭에 위치한 신선의 산",
+            "info_list": [
+                {
+                    "_id": "682e8bf1a34dcba21d385245",
+                    "label": "요금",
+                    "value": "성인 : 80USD \/  아동 : 80USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8bf1a34dcba21d385246",
+                    "label": "소요시간",
+                    "value": ""
+                },
+                {
+                    "_id": "682e8bf1a34dcba21d385247",
+                    "label": "대체일정",
+                    "value": ""
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/7a5f4a54-abf9-4b4a-946a-33c76d025c18.jpg"
+        },
+        {
+            "_id": "682e8bf1a34dcba21d385248",
+            "title": "전신마사지",
+            "description": "중국 전통 마사지 체험",
+            "info_list": [
+                {
+                    "_id": "682e8bf1a34dcba21d385249",
+                    "label": "요금",
+                    "value": "성인 : 40USD \/  아동 : 40USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8bf1a34dcba21d38524a",
+                    "label": "소요시간",
+                    "value": "약 60분"
+                },
+                {
+                    "_id": "682e8bf1a34dcba21d38524b",
+                    "label": "대체일정",
+                    "value": "주변 자유 시간(가이드 미동행)"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/ce03ab57-0747-456f-a5f0-b4af2de8d32a.jpg"
+        },
+        {
+            "_id": "682e8bf1a34dcba21d38524c",
+            "title": "발마사지",
+            "description": "여행의 피로를 풀어주는 마사지 체험",
+            "info_list": [
+                {
+                    "_id": "682e8bf1a34dcba21d38524d",
+                    "label": "요금",
+                    "value": "성인 : 30USD \/  아동 : 30USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8bf1a34dcba21d38524e",
+                    "label": "소요시간",
+                    "value": "약 50분"
+                },
+                {
+                    "_id": "682e8bf1a34dcba21d38524f",
+                    "label": "대체일정",
+                    "value": "주변 자유 시간(가이드 미동행)"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/a449f661-a630-496b-bac7-20c1e671a55b.jpg"
+        },
+        {
+            "_id": "682e8bf1a34dcba21d385250",
+            "title": "발+전신마사지",
+            "description": "중국 전통 마사지 체험",
+            "info_list": [
+                {
+                    "_id": "682e8bf1a34dcba21d385251",
+                    "label": "요금",
+                    "value": "성인 : 50USD \/  아동 : 50USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8bf1a34dcba21d385252",
+                    "label": "소요시간",
+                    "value": "약 80분"
+                },
+                {
+                    "_id": "682e8bf1a34dcba21d385253",
+                    "label": "대체일정",
+                    "value": "마사지샵에서 휴식(가이드 미동행)"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/77851968-90f2-4cb8-abea-1477e6f87599.jpg"
+        }
+    ],
+    "description_images": [
+        "https:\/\/tourdbzone.b-cdn.net\/description\/250b485a-feba-4163-bdb2-114054e78cc0.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/9fa81099-d0f1-472a-bd13-61f7fe0c66e3.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/4ac3166f-1a7a-4ce0-8027-ac2e1036e871.jpg"
+    ],
+    "featured": false
+}

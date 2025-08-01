@@ -1,0 +1,323 @@
+{
+    "tourReviews": [],
+    "_id": "67fb71b802b6bca4496720d1",
+    "imgs": [
+        "https:\/\/tourdbzone.b-cdn.net\/product\/f4730ff1-bb06-4a24-84f9-111d4f703f6c.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/a8683ceb-845a-4249-96c7-040626ada5fd.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/29a0ed01-253d-47e0-b1da-3492e982a0df.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/43920abd-99da-45af-9d76-5070e8edb40e.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/19239192-e932-463a-b99c-1cad06ba049f.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/920aafe4-1443-4fd2-a1ea-35bd60c6f089.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/579ca745-331b-49d8-ab38-e552e7dce1c3.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/e7905565-273b-4b28-8a47-c5a48f33e53b.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/124f08d5-c9e8-407f-80b4-b4c4c5b04f9b.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/e955f671-0367-4028-9d46-c63324093b38.jpg"
+    ],
+    "title": "[소원등 띄워봤다낭] #티웨이 #소원등체험 #청주출발 #4대특식 #미케비치 #전신마사지 #실속 #다낭 #호이안 오후출발 3박5일",
+    "price": 499000,
+    "price_k": 499000,
+    "price_b": 150000,
+    "category": [
+        "지방출발",
+        "대구출발",
+        "청주출발",
+        "다낭"
+    ],
+    "transportation": [],
+    "meal": [],
+    "tourism": [
+        "손짜반도-영흥사(비밀의사원) 관광 :  손짜반도에 위치한 비밀의 사원 영흥사",
+        "미케비치 : 세계 6대 해변인 미케비치 해변관광",
+        "바나산국립공원+골든브릿지 : 바나산은 고산지대에 위치하고 있기 때문에 다낭보다 약 10~15도 정도 낮고, 날씨가 시원하거나 추울 수 있습니다. 기온이 낮을 때 입을 수 있는 가벼운 자켓을 준비하는 것이 좋습니다.",
+        "호이안 구시가지 : 유네스코 세계문화유산으로도 등록되어 있는 호이안은 15세기부터 19세기까지 번성한 국제 무역 도시로, 다양한 문화가 융합되었던 중요한 항구였습니다. 그 덕분에 오늘날까지도 다채로운 문화적 영향을 받은 건축물과 거리 풍경을 볼 수 있습니다.",
+        "투본강 보트투어 : 베트남 중부 다낭 인근을 흐르는 주요한 강",
+        "마블마운틴 : 산 전체가 석회암으로 이루어진 다낭의 대표적인 관광명소",
+        "다낭 대성당 : 다낭 시내의 중심에 위치해 있는 핑크 대성당"
+    ],
+    "stay": [
+        "민 토안 사피 오션 호텔 : 또는 동급(4성급)"
+    ],
+    "insurance": [
+        "해외 여행자보험(최대1억원\/KB손해보험) \n※ 한국국적이 아닌 고객님은 개별적으로 가입하셔야 합니다."
+    ],
+    "included_text": [
+        "[왕복항공권]",
+        "[TAX]",
+        "[유류할증료]",
+        "[일정표상의 숙박]2인1실 기준으로 룸타입 및 층수는 랜덤배정입니다.",
+        "[일정표상의 식사]",
+        "[일정표상의 관광지 입장료]",
+        "[전용차량]",
+        "[여행자 보험]KB손해보험 ※ 한국국적이 아닌 고객님은 개별적으로 가입하셔야 합니다."
+    ],
+    "excluded_text": [
+        "[왕복항공권]",
+        "[TAX]",
+        "[유류할증료]",
+        "[일정표상의 숙박]2인1실 기준으로 룸타입 및 층수는 랜덤배정입니다.",
+        "[일정표상의 식사]",
+        "[일정표상의 관광지 입장료]",
+        "[전용차량]",
+        "[여행자 보험]KB손해보험 ※ 한국국적이 아닌 고객님은 개별적으로 가입하셔야 합니다."
+    ],
+    "etcTour": [
+        {
+            "_id": "682e8be5a34dcba21d384f77",
+            "title": "씨푸드",
+            "description": "베트남 현지 해산물을 푸짐하게 즐길 수 있습니다.",
+            "info_list": [
+                {
+                    "_id": "682e8be5a34dcba21d384f78",
+                    "label": "요금",
+                    "value": "성인 : 60USD \/  아동 : 60USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8be5a34dcba21d384f79",
+                    "label": "소요시간",
+                    "value": "약 1시간"
+                },
+                {
+                    "_id": "682e8be5a34dcba21d384f7a",
+                    "label": "대체일정",
+                    "value": "기본 식사제공(가이드 미동행)"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/e3760153-3f00-4922-836e-5323d8398332.jpg"
+        },
+        {
+            "_id": "682e8be5a34dcba21d384f7b",
+            "title": "한강유람선",
+            "description": "다낭의 한강에서 유람선을 타고 야경을 즐길 수 있습니다.",
+            "info_list": [
+                {
+                    "_id": "682e8be5a34dcba21d384f7c",
+                    "label": "요금",
+                    "value": "성인 : 30USD \/  아동 : 30USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8be5a34dcba21d384f7d",
+                    "label": "소요시간",
+                    "value": "약 40~50분"
+                },
+                {
+                    "_id": "682e8be5a34dcba21d384f7e",
+                    "label": "대체일정",
+                    "value": "현장 또는 차량대기(가이드 미동행)"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/bd2b079d-5947-4969-951a-817075eeeb50.jpg"
+        },
+        {
+            "_id": "682e8be5a34dcba21d384f7f",
+            "title": "전신마사지1시간 (팁별도\/아동제외)",
+            "description": "※ 해당 마사지는 기본 일정에 포함된 마사지외에 추가로 받으실때 금액입니다.",
+            "info_list": [
+                {
+                    "_id": "682e8be5a34dcba21d384f80",
+                    "label": "요금",
+                    "value": "성인 : 20USD \/  아동 : 20USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8be5a34dcba21d384f81",
+                    "label": "소요시간",
+                    "value": "1시간"
+                },
+                {
+                    "_id": "682e8be5a34dcba21d384f82",
+                    "label": "대체일정",
+                    "value": "마사지샵 또는 차량대기(가이드 미동행)"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/18b5a7fc-e5f2-434c-9baf-b40fbdb1f008.jpg"
+        },
+        {
+            "_id": "682e8be5a34dcba21d384f83",
+            "title": "전신마사지2시간 (팁별도\/아동제외)",
+            "description": "※ 해당 마사지는 기본 일정에 포함된 마사지외에 추가로 받으실때 금액입니다.",
+            "info_list": [
+                {
+                    "_id": "682e8be5a34dcba21d384f84",
+                    "label": "요금",
+                    "value": "성인 : 40USD \/  아동 : 40USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8be5a34dcba21d384f85",
+                    "label": "소요시간",
+                    "value": "2시간"
+                },
+                {
+                    "_id": "682e8be5a34dcba21d384f86",
+                    "label": "대체일정",
+                    "value": "마사지샵 또는 차량대기(가이드 미동행)"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/db11313b-aaac-4f7b-a6fa-add9eb150a3b.jpg"
+        },
+        {
+            "_id": "682e8be5a34dcba21d384f87",
+            "title": "럭셔리 전동카",
+            "description": "전동카를 타고 다낭의 시내를 돌며 아름다운 경치와 예쁜 건물들을 관람하실 수 있습니다.",
+            "info_list": [
+                {
+                    "_id": "682e8be5a34dcba21d384f88",
+                    "label": "요금",
+                    "value": "성인 : 30USD \/  아동 : 30USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8be5a34dcba21d384f89",
+                    "label": "소요시간",
+                    "value": "약 30분"
+                },
+                {
+                    "_id": "682e8be5a34dcba21d384f8a",
+                    "label": "대체일정",
+                    "value": "현장 또는 차량대기(가이드 미동행)"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/29d0b49d-c777-4b53-9dbe-07ba8b4a4f58.jpg"
+        },
+        {
+            "_id": "682e8be5a34dcba21d384f8b",
+            "title": "호이안 야간시티투어",
+            "description": "호이안의 아름다운 야경을 즐길 수 있는 시간입니다.",
+            "info_list": [
+                {
+                    "_id": "682e8be5a34dcba21d384f8c",
+                    "label": "요금",
+                    "value": "성인 : 30USD \/  아동 : 30USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8be5a34dcba21d384f8d",
+                    "label": "소요시간",
+                    "value": "약 1시간"
+                },
+                {
+                    "_id": "682e8be5a34dcba21d384f8e",
+                    "label": "대체일정",
+                    "value": "현장 또는 차량대기(가이드 미동행)"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/9ab9ae1e-0ad8-4899-b4cf-f42b0cc75036.jpg"
+        },
+        {
+            "_id": "682e8be5a34dcba21d384f8f",
+            "title": "바구니배(광주리배)",
+            "description": "흔들흔들 대는 바구니배 안에서 짜릿한 모험",
+            "info_list": [
+                {
+                    "_id": "682e8be5a34dcba21d384f90",
+                    "label": "요금",
+                    "value": "성인 : 40USD \/  아동 : 40USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8be5a34dcba21d384f91",
+                    "label": "소요시간",
+                    "value": "약 30분"
+                },
+                {
+                    "_id": "682e8be5a34dcba21d384f92",
+                    "label": "대체일정",
+                    "value": "현장 또는 차량대기(가이드 미동행)"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/a360028a-c8e4-497a-8b05-dc55ea4b98ba.jpg"
+        },
+        {
+            "_id": "682e8be5a34dcba21d384f93",
+            "title": "스톤마사지 2시간",
+            "description": "※ 해당 마사지는 기본 일정에 포함된 마사지외에 추가로 받으실때 금액입니다.",
+            "info_list": [
+                {
+                    "_id": "682e8be5a34dcba21d384f94",
+                    "label": "요금",
+                    "value": "성인 : 60USD \/  아동 : 60USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8be5a34dcba21d384f95",
+                    "label": "소요시간",
+                    "value": "2시간"
+                },
+                {
+                    "_id": "682e8be5a34dcba21d384f96",
+                    "label": "대체일정",
+                    "value": "마사지샵 또는 차량대기(가이드 미동행)"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/3575641a-3051-48c3-959a-4dc8199ef5d5.jpg"
+        },
+        {
+            "_id": "682e8be5a34dcba21d384f97",
+            "title": "호이안 씨클로",
+            "description": "기사가 끌어주는 씨클로에 탑승하고 호이안을 구경할 수 있습니다.",
+            "info_list": [
+                {
+                    "_id": "682e8be5a34dcba21d384f98",
+                    "label": "요금",
+                    "value": "성인 : 20USD \/  아동 : 20USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8be5a34dcba21d384f99",
+                    "label": "소요시간",
+                    "value": "약20분"
+                },
+                {
+                    "_id": "682e8be5a34dcba21d384f9a",
+                    "label": "대체일정",
+                    "value": "현장 또는 차량대기(가이드 미동행)"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/c0fb9f67-37c3-454c-ba09-8c8fb2e6cb2c.jpg"
+        },
+        {
+            "_id": "682e8be5a34dcba21d384f9b",
+            "title": "차밍쇼",
+            "description": "베트남 전통음악과 퍼포먼스를 통한 문화와 역사 체험",
+            "info_list": [
+                {
+                    "_id": "682e8be5a34dcba21d384f9c",
+                    "label": "요금",
+                    "value": "성인 : 40USD \/  아동 : 30USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8be5a34dcba21d384f9d",
+                    "label": "소요시간",
+                    "value": "약 1시간 소요"
+                },
+                {
+                    "_id": "682e8be5a34dcba21d384f9e",
+                    "label": "대체일정",
+                    "value": "현장 또는 차량대기(가이드 미동행)"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/b34122e8-d7fe-420d-b579-1112f52ffb43.jpg"
+        },
+        {
+            "_id": "682e8be5a34dcba21d384f9f",
+            "title": "이발소",
+            "description": "발세척,면도,오이팩,귀청소,손\/발톱 손질,샴푸실에서 전신안마&샴푸&두피마사지를 받을 수 있습니다.",
+            "info_list": [
+                {
+                    "_id": "682e8be5a34dcba21d384fa0",
+                    "label": "요금",
+                    "value": "성인 : 40USD \/  아동 : 40USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8be5a34dcba21d384fa1",
+                    "label": "소요시간",
+                    "value": "90분"
+                },
+                {
+                    "_id": "682e8be5a34dcba21d384fa2",
+                    "label": "대체일정",
+                    "value": "이발소 내 대기 또는 차량대기(가이드 미동행)"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/35ed7ed3-3575-4bf3-92be-66f0f608ef78.jpg"
+        }
+    ],
+    "description_images": [
+        "https:\/\/tourdbzone.b-cdn.net\/description\/c1b780f5-e38e-441d-ac62-6857bbd2f3a6.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/00615aac-03dd-41da-a2ff-fabb8eae603d.jpg"
+    ],
+    "featured": false
+}

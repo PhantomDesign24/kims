@@ -1,0 +1,313 @@
+/*
+ * 파일명: navbar-redesign.css
+ * 위치: /var/www/html/travel/assets/css/navbar-redesign.css
+ * 기능: 네비게이션바 재디자인 스타일
+ * 작성일: 2025-05-28
+ */
+
+/* ===================================
+ * 네비게이션바 재디자인
+ * ===================================
+ */
+
+/* 네비게이션 컨테이너 */
+.navbar {
+  background: linear-gradient(to bottom, #ffffff 0%, #f8fafc 100%) !important;
+  border-bottom: none;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+  padding: 0;
+  position: relative;
+}
+
+/* 네비게이션 아이템 컨테이너 */
+.navbar-nav {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+/* 네비게이션 링크 - 버튼 스타일 */
+.navbar-nav .nav-link {
+  color: #475569;
+  font-weight: 500;
+  padding: 0.5rem 1.25rem;
+  transition: all 0.2s ease;
+  position: relative;
+  font-size: 0.9rem;
+  background-color: transparent;
+  border: 2px solid transparent;
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+/* 드롭다운 아이콘 */
+.navbar-nav .nav-link .bi-chevron-down {
+  font-size: 0.75rem;
+  transition: transform 0.2s ease;
+}
+
+/* 호버 효과 */
+.navbar-nav .nav-link:hover {
+  color: #10b981;
+  background-color: #eff6ff;
+  border-color: #dbeafe;
+  transform: translateY(-1px);
+}
+
+.navbar-nav .nav-link:hover .bi-chevron-down {
+  transform: rotate(180deg);
+}
+
+/* 특별 메뉴 아이템 스타일링 */
+.nav-item:last-child .nav-link { /* 포인트 충전 */
+  background-color: #fef3c7;
+  color: #92400e;
+  border-color: #fde68a;
+  font-weight: 600;
+}
+
+.nav-item:last-child .nav-link:hover {
+  background-color: #fde68a;
+  border-color: #fbbf24;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 6px -1px rgba(251, 191, 36, 0.2);
+}
+
+.nav-item:nth-last-child(2) .nav-link { /* 추천여행 */
+  color: #dc2626;
+  font-weight: 600;
+}
+
+.nav-item:nth-last-child(2) .nav-link:hover {
+  background-color: #fef2f2;
+  border-color: #fecaca;
+}
+
+/* ===================================
+ * 메가메뉴 재디자인
+ * ===================================
+ */
+
+/* 메가메뉴 컨테이너 */
+.mega-menu {
+  position: absolute;
+  width: 100%;
+  left: 0;
+  top: 100%;
+  display: none;
+  z-index: 1000;
+  background: linear-gradient(to bottom, #ffffff 0%, #f8fafc 100%);
+  border: none;
+  border-radius: 0 0 16px 16px;
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+  overflow: hidden;
+  margin-top: -1px;
+}
+
+/* 메가메뉴 내부 패딩 */
+.mega-menu-content {
+  padding: 2rem 0;
+}
+
+/* 메가메뉴 로우 간격 */
+.mega-menu .row {
+  margin: 0;
+}
+
+
+
+.mega-menu .col-md-3:first-child img:hover {
+  transform: scale(1.05);
+}
+
+/* 메뉴 컨텐츠 영역 */
+.mega-menu .col-md-9 {
+  padding: 0 2rem;
+}
+
+/* 메뉴 카테고리 카드 스타일 */
+.mega-menu .col-md-4,
+.mega-menu .col-md-3 {
+  padding: 0.5rem;
+}
+
+.mega-menu-category {
+  background-color: #f8fafc;
+  border-radius: 12px;
+  padding: 1.25rem;
+  height: 100%;
+  transition: all 0.2s ease;
+  border: 1px solid transparent;
+}
+
+.mega-menu-category:hover {
+  background-color: #ffffff;
+  border-color: #e2e8f0;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+}
+
+/* 메뉴 제목 스타일 */
+.menu-title {
+  color: #1e293b;
+  font-weight: 700;
+  font-size: 0.95rem;
+  margin-bottom: 0.75rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 2px solid #10b981;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+/* 메뉴 아이템 리스트 */
+.mega-menu .list-unstyled {
+  margin: 0;
+  padding: 0;
+}
+
+.mega-menu .list-unstyled li {
+  padding: 0;
+  margin-bottom: 0.25rem;
+}
+
+.mega-menu .list-unstyled li a {
+  color: #64748b;
+  text-decoration: none;
+  font-size: 0.875rem;
+  padding: 0.375rem 0.5rem;
+  display: block;
+  border-radius: 6px;
+  transition: all 0.2s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.mega-menu .list-unstyled li a::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 50%;
+  width: 3px;
+  height: 0;
+  background-color: #10b981;
+  transition: height 0.2s ease;
+  transform: translateY(-50%);
+}
+
+.mega-menu .list-unstyled li a:hover {
+  color: #10b981;
+  background-color: #eff6ff;
+  padding-left: 1rem;
+}
+
+.mega-menu .list-unstyled li a:hover::before {
+  height: 70%;
+}
+
+/* 인기 태그 스타일 */
+.popular-tag {
+  display: inline-block;
+  background-color: #fee2e2;
+  color: #dc2626;
+  font-size: 0.625rem;
+  padding: 0.125rem 0.375rem;
+  border-radius: 9999px;
+  margin-left: 0.25rem;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+/* ===================================
+ * 모바일 네비게이션
+ * ===================================
+ */
+
+@media (max-width: 991.98px) {
+  /* 모바일 네비게이션 */
+  .navbar-nav {
+    flex-direction: column;
+    gap: 0.25rem;
+    padding: 1rem 0;
+  }
+  
+  .navbar-nav .nav-link {
+    width: 100%;
+    justify-content: space-between;
+    border-radius: 8px;
+    padding: 0.75rem 1rem;
+  }
+  
+  /* 모바일 메가메뉴 */
+  .mega-menu {
+    position: static;
+    box-shadow: none;
+    background: transparent;
+    border-radius: 0;
+    margin-top: 0;
+  }
+  
+  .mega-menu-content {
+    padding: 0.5rem 0;
+  }
+  
+  .mega-menu .col-md-3:first-child {
+    display: none; /* 모바일에서 이미지 숨김 */
+  }
+  
+  .mega-menu .col-md-9 {
+    padding: 0;
+  }
+  
+  .mega-menu-category {
+    background-color: transparent;
+    padding: 0.5rem;
+    margin-bottom: 0.5rem;
+  }
+  
+  .menu-title {
+    font-size: 0.9rem;
+    border-bottom-width: 1px;
+  }
+}
+
+/* ===================================
+ * 특수 효과
+ * ===================================
+ */
+
+/* 메가메뉴 표시 애니메이션 */
+@keyframes fadeInDown {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.nav-item.position-static:hover .mega-menu {
+  display: block;
+  animation: fadeInDown 0.3s ease-out;
+}
+
+/* 스크롤 시 네비게이션 스타일 변경 */
+.navbar.scrolled {
+  background: rgba(255, 255, 255, 0.95) !important;
+  backdrop-filter: blur(10px);
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+}
+
+/* 액티브 메뉴 표시 */
+.navbar-nav .nav-link.active {
+  background-color: #10b981;
+  color: white;
+  border-color: #10b981;
+}
+
+.navbar-nav .nav-link.active:hover {
+  background-color: #1d4ed8;
+  border-color: #1d4ed8;
+}

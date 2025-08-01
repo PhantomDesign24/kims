@@ -1,0 +1,291 @@
+{
+    "tourReviews": [],
+    "_id": "67fb71b802b6bca44967206f",
+    "imgs": [
+        "https:\/\/tourdbzone.b-cdn.net\/product\/c7b4e421-4e09-4f90-b401-03a3afbf64ed.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/6bfac299-b434-4b23-9f48-e4a9bf4cf485.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/d504daa5-4961-4b00-a812-5a1a1f4aa4dd.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/88d62ba6-f268-42fe-8211-c75358c78f29.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/9de19cba-0da3-4a5e-885b-a7e72cf5c4e0.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/e99cbb3d-8b27-4990-ab96-cce9f72eade0.jpg"
+    ],
+    "title": "[부산출발\/직항\/실속]황산\/삼청산\/홍촌 4박5일 #서해대협곡 #리양옛거리",
+    "price": 549000,
+    "price_k": 549000,
+    "price_b": 150000,
+    "category": [
+        "지방출발",
+        "중국\/몽골(부산출발)",
+        "황산"
+    ],
+    "transportation": [],
+    "meal": [],
+    "tourism": [
+        "황산 : 유네스코 세계자연 및 문화유산 황산",
+        "비래석 : 하늘에서 날아왔다는 뜻의 비래석",
+        "광명정 : 황산의 4대 봉우리 중 하나이자 두 번째로 높은 광명정",
+        "서해대협곡(조망) : ※ 동계에는 안전상의 문제로 서해대협곡 조망으로 진행됩니다."
+    ],
+    "stay": [
+        "천도국제\/신화련여경\/파크뷰\/골프호테5호루 호텔 또는 동급 : 천도국제\/신화련여경\/파크뷰\/골프호텔 5호루 호텔 또는 동급"
+    ],
+    "insurance": [
+        "해외 여행자보험(최대1억원\/KB손해보험)"
+    ],
+    "included_text": [
+        "[왕복항공권]일정표 상 왕복항공권 (여정변경불가)",
+        "[TAX]김해공항세,현지공항세, 관광기금, 제세공과금",
+        "[유류할증료]예약 당시 기준 유류할증료",
+        "[일정표상의 숙박]2인1실 기준",
+        "[일정표상의 식사]일정표 상 기재된 식사",
+        "[일정표상의 관광지 입장료]일정표 상 기재된 관광지 입장료",
+        "[여행자 보험]최대 1억원",
+        "[전용차량]인원 수에 맞춰 배정"
+    ],
+    "excluded_text": [
+        "[왕복항공권]일정표 상 왕복항공권 (여정변경불가)",
+        "[TAX]김해공항세,현지공항세, 관광기금, 제세공과금",
+        "[유류할증료]예약 당시 기준 유류할증료",
+        "[일정표상의 숙박]2인1실 기준",
+        "[일정표상의 식사]일정표 상 기재된 식사",
+        "[일정표상의 관광지 입장료]일정표 상 기재된 관광지 입장료",
+        "[여행자 보험]최대 1억원",
+        "[전용차량]인원 수에 맞춰 배정"
+    ],
+    "etcTour": [
+        {
+            "_id": "682e8bd2a34dcba21d38448c",
+            "title": "발+전신마사지 (90분, ※매너팁 별도)",
+            "description": "여행의 피로를 싹 날리는 발+전신마사지",
+            "info_list": [
+                {
+                    "_id": "682e8bd2a34dcba21d38448d",
+                    "label": "요금",
+                    "value": "성인 : 55USD \/  아동 : 55USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8bd2a34dcba21d38448e",
+                    "label": "소요시간",
+                    "value": "약 90분 소요"
+                },
+                {
+                    "_id": "682e8bd2a34dcba21d38448f",
+                    "label": "대체일정",
+                    "value": "주변 자유 시간"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/5662ffcc-d3c3-4ded-9bdc-c9eb211b780e.jpg"
+        },
+        {
+            "_id": "682e8bd2a34dcba21d384490",
+            "title": "양꼬치 무제한",
+            "description": "중국현지에서 즐기는 본토 양꼬치 무제한",
+            "info_list": [
+                {
+                    "_id": "682e8bd2a34dcba21d384491",
+                    "label": "요금",
+                    "value": "성인 : 30USD \/  아동 : 30USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8bd2a34dcba21d384492",
+                    "label": "소요시간",
+                    "value": "약 60분"
+                },
+                {
+                    "_id": "682e8bd2a34dcba21d384493",
+                    "label": "대체일정",
+                    "value": "전원동의 하에 진행(가이드 동행)"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/8f2d7b7f-9a64-468d-831f-82778adc0e20.jpg"
+        },
+        {
+            "_id": "682e8bd2a34dcba21d384494",
+            "title": "전신마사지",
+            "description": "중국 전통 전신마사지",
+            "info_list": [
+                {
+                    "_id": "682e8bd2a34dcba21d384495",
+                    "label": "요금",
+                    "value": "성인 : 40USD \/  아동 : 40USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8bd2a34dcba21d384496",
+                    "label": "소요시간",
+                    "value": "약 60분"
+                },
+                {
+                    "_id": "682e8bd2a34dcba21d384497",
+                    "label": "대체일정",
+                    "value": "주변 자유 시간(가이드 미동행)"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/a5869b0a-5a4b-4d36-8d39-4c9c1c32d8de.jpg"
+        },
+        {
+            "_id": "682e8bd2a34dcba21d384498",
+            "title": "발마사지",
+            "description": "여행의 피로를 풀어주는 마사지 체험",
+            "info_list": [
+                {
+                    "_id": "682e8bd2a34dcba21d384499",
+                    "label": "요금",
+                    "value": "성인 : 30USD \/  아동 : 30USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8bd2a34dcba21d38449a",
+                    "label": "소요시간",
+                    "value": "약 50분"
+                },
+                {
+                    "_id": "682e8bd2a34dcba21d38449b",
+                    "label": "대체일정",
+                    "value": "주변 자유 시간(가이드 미동행)"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/4318b632-d204-4b55-820a-2af86713fedc.jpg"
+        },
+        {
+            "_id": "682e8bd2a34dcba21d38449c",
+            "title": "휘주가무쇼(일반석)",
+            "description": "휘주가무쇼(일반석)",
+            "info_list": [
+                {
+                    "_id": "682e8bd2a34dcba21d38449d",
+                    "label": "요금",
+                    "value": "성인 : 50USD \/  아동 : 50USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8bd2a34dcba21d38449e",
+                    "label": "소요시간",
+                    "value": ""
+                },
+                {
+                    "_id": "682e8bd2a34dcba21d38449f",
+                    "label": "대체일정",
+                    "value": ""
+                }
+            ],
+            "img": ""
+        },
+        {
+            "_id": "682e8bd2a34dcba21d3844a0",
+            "title": "제운산",
+            "description": "제운산",
+            "info_list": [
+                {
+                    "_id": "682e8bd2a34dcba21d3844a1",
+                    "label": "요금",
+                    "value": "성인 : 65USD \/  아동 : 65USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8bd2a34dcba21d3844a2",
+                    "label": "소요시간",
+                    "value": ""
+                },
+                {
+                    "_id": "682e8bd2a34dcba21d3844a3",
+                    "label": "대체일정",
+                    "value": ""
+                }
+            ],
+            "img": ""
+        },
+        {
+            "_id": "682e8bd2a34dcba21d3844a4",
+            "title": "화산미굴+신안강유람선",
+            "description": "화산미굴+신안강유람선",
+            "info_list": [
+                {
+                    "_id": "682e8bd2a34dcba21d3844a5",
+                    "label": "요금",
+                    "value": "성인 : 40USD \/  아동 : 40USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8bd2a34dcba21d3844a6",
+                    "label": "소요시간",
+                    "value": ""
+                },
+                {
+                    "_id": "682e8bd2a34dcba21d3844a7",
+                    "label": "대체일정",
+                    "value": ""
+                }
+            ],
+            "img": ""
+        },
+        {
+            "_id": "682e8bd2a34dcba21d3844a8",
+            "title": "휘주고성",
+            "description": "중국 4대 고성 중 하나로, 황산 여행에서 빼놓을수 없는 안휘성 고촌의 모습을 엿볼수 있는 코스",
+            "info_list": [
+                {
+                    "_id": "682e8bd2a34dcba21d3844a9",
+                    "label": "요금",
+                    "value": "성인 : 65USD \/  아동 : 65USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8bd2a34dcba21d3844aa",
+                    "label": "소요시간",
+                    "value": ""
+                },
+                {
+                    "_id": "682e8bd2a34dcba21d3844ab",
+                    "label": "대체일정",
+                    "value": ""
+                }
+            ],
+            "img": ""
+        },
+        {
+            "_id": "682e8bd2a34dcba21d3844ac",
+            "title": "앞산 옥병케이블카",
+            "description": "앞산 옥병케이블카",
+            "info_list": [
+                {
+                    "_id": "682e8bd2a34dcba21d3844ad",
+                    "label": "요금",
+                    "value": "성인 : 30USD \/  아동 : 30USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8bd2a34dcba21d3844ae",
+                    "label": "소요시간",
+                    "value": ""
+                },
+                {
+                    "_id": "682e8bd2a34dcba21d3844af",
+                    "label": "대체일정",
+                    "value": ""
+                }
+            ],
+            "img": ""
+        },
+        {
+            "_id": "682e8bd2a34dcba21d3844b0",
+            "title": "모노레일",
+            "description": "모노레일",
+            "info_list": [
+                {
+                    "_id": "682e8bd2a34dcba21d3844b1",
+                    "label": "요금",
+                    "value": "성인 : 40USD \/  아동 : 40USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8bd2a34dcba21d3844b2",
+                    "label": "소요시간",
+                    "value": ""
+                },
+                {
+                    "_id": "682e8bd2a34dcba21d3844b3",
+                    "label": "대체일정",
+                    "value": ""
+                }
+            ],
+            "img": ""
+        }
+    ],
+    "description_images": [
+        "https:\/\/tourdbzone.b-cdn.net\/description\/246f505c-91e7-41d6-bb9a-a04ad1e123c4.jpg"
+    ],
+    "featured": false
+}

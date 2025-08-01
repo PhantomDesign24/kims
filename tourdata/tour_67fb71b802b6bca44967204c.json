@@ -1,0 +1,225 @@
+{
+    "tourReviews": [],
+    "_id": "67fb71b802b6bca44967204c",
+    "imgs": [
+        "https:\/\/tourdbzone.b-cdn.net\/product\/7c609ee4-a08f-4e7d-974b-e805eaaf2c17.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/7d41e013-122f-43fd-add2-43c3f7325dc1.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/88983af4-e32e-45e2-9471-4e5b2b4d09ca.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/e7f6f6b8-92d6-463d-98fe-b6f4bfa74d9a.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/1300b467-94f0-4e01-a586-bff71bd02db6.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/3cd8e7ae-5f4a-432a-8133-8e07cb85b776.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/c92df860-ce7e-4960-8ba0-e70b31dee5d4.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/c89b6b3b-20df-40be-b84c-2a51d96e7a66.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/a02ad1bb-5b50-4c36-aecf-a6fa9f9d4a4a.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/4ff009cd-e78b-45aa-a6cb-3fd00ca223f0.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/dfa24f4e-dcd5-4919-8d5d-a68274b1de82.jpg"
+    ],
+    "title": "[부산출발][5성\/신규호텔] 코타키나발루 하얏트 센트릭 호텔 호핑+반딧불 5일",
+    "price": 1319000,
+    "price_k": 1119000,
+    "price_b": 150000,
+    "category": [
+        "지방출발",
+        "동남아(부산출발)",
+        "코타키나발루"
+    ],
+    "transportation": [],
+    "meal": [],
+    "tourism": [
+        "툰구압둘라만 해양국립공원 : 아일랜드 호핑투어 - 감동과 재미까지 잡았다!",
+        "코타키나발루 시내관광 : 이슬람사원\/사바주청사\/제셜턴포인트",
+        "까왕 반딧불이 투어 : 이 세상 그 어떤 빛보다 반짝이는 반딧불 + 황홀한 석양의 빛을 동시에!"
+    ],
+    "stay": [
+        "하얏트센트릭 : 이마고몰 시내 10분, 공항 15분 거리 위치"
+    ],
+    "insurance": [
+        "해외 여행자보험(최대1억원\/KB손해보험)"
+    ],
+    "included_text": [
+        "[왕복항공권][김해-코타키나발루 직항\/이코노미석]",
+        "[유류할증료] ※ 유류할증료는 매월\/출발일 기준으로 적용되어 변동됩니다.",
+        "[제세공과금] 항공 제세공과금",
+        "[일정표상의 식사]",
+        "[일정표상의 숙박]하얏트 센트릭 [스탠다드 시티뷰]",
+        "[여행자 보험] 1억원 한도"
+    ],
+    "excluded_text": [
+        "[왕복항공권][김해-코타키나발루 직항\/이코노미석]",
+        "[유류할증료] ※ 유류할증료는 매월\/출발일 기준으로 적용되어 변동됩니다.",
+        "[제세공과금] 항공 제세공과금",
+        "[일정표상의 식사]",
+        "[일정표상의 숙박]하얏트 센트릭 [스탠다드 시티뷰]",
+        "[여행자 보험] 1억원 한도"
+    ],
+    "etcTour": [
+        {
+            "_id": "682e8bdba34dcba21d384a94",
+            "title": "마리마리 컬쳐빌리지",
+            "description": "말레이시아, 사바의 전통 가옥 및 문화를 체험",
+            "info_list": [
+                {
+                    "_id": "682e8bdba34dcba21d384a95",
+                    "label": "요금",
+                    "value": "성인 : 60USD \/  아동 : 50USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8bdba34dcba21d384a96",
+                    "label": "소요시간",
+                    "value": "3~4시간"
+                },
+                {
+                    "_id": "682e8bdba34dcba21d384a97",
+                    "label": "대체일정",
+                    "value": "자유시간"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/5c8f41a9-9219-4578-883d-ff1e90ceb1b5.jpg"
+        },
+        {
+            "_id": "682e8bdba34dcba21d384a98",
+            "title": "전신 마사지1시간",
+            "description": "지친 피로를 풀어 줄 코타키니발루의 전통마사지",
+            "info_list": [
+                {
+                    "_id": "682e8bdba34dcba21d384a99",
+                    "label": "요금",
+                    "value": "성인 : 40USD \/  아동 : 40USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8bdba34dcba21d384a9a",
+                    "label": "소요시간",
+                    "value": "1시간"
+                },
+                {
+                    "_id": "682e8bdba34dcba21d384a9b",
+                    "label": "대체일정",
+                    "value": "자유시간"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/0ffbc425-d393-4df3-8d25-d74de4a29eab.jpg"
+        },
+        {
+            "_id": "682e8bdba34dcba21d384a9c",
+            "title": "키나발루 국립공원",
+            "description": "동남아시아의 최고봉으로 영혼이 산다는 키나발루산(해발 4095m)을 차량으로 이동하며 유명한 포링 온천에서 천연 유황 온천을 경험해 보 수 있는 코스",
+            "info_list": [
+                {
+                    "_id": "682e8bdba34dcba21d384a9d",
+                    "label": "요금",
+                    "value": "성인 : 80USD \/  아동 : 70USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8bdba34dcba21d384a9e",
+                    "label": "소요시간",
+                    "value": "9시간"
+                },
+                {
+                    "_id": "682e8bdba34dcba21d384a9f",
+                    "label": "대체일정",
+                    "value": "없음"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/bcb3302d-326f-4b90-86de-2e076bbac82b.jpg"
+        },
+        {
+            "_id": "682e8bdba34dcba21d384aa0",
+            "title": "스쿠버 다이빙",
+            "description": "※ 12세 이상 가능, 신체 사이즈(다이빙 슈트 수배용) 예약 시 필요",
+            "info_list": [
+                {
+                    "_id": "682e8bdba34dcba21d384aa1",
+                    "label": "요금",
+                    "value": "성인 : 80USD \/  아동 : 80USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8bdba34dcba21d384aa2",
+                    "label": "소요시간",
+                    "value": ""
+                },
+                {
+                    "_id": "682e8bdba34dcba21d384aa3",
+                    "label": "대체일정",
+                    "value": "없음"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/2a470dda-ea12-48d7-a877-3aa350cd087b.jpg"
+        },
+        {
+            "_id": "682e8bdba34dcba21d384aa4",
+            "title": "해양스포츠",
+            "description": "바나나보트\/제트스키\/패러세일링\/씨워킹",
+            "info_list": [
+                {
+                    "_id": "682e8bdba34dcba21d384aa5",
+                    "label": "요금",
+                    "value": "성인 : 35USD \/  아동 : 35USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8bdba34dcba21d384aa6",
+                    "label": "소요시간",
+                    "value": ""
+                },
+                {
+                    "_id": "682e8bdba34dcba21d384aa7",
+                    "label": "대체일정",
+                    "value": "없음"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/d8194948-3f68-4fb7-b1eb-779a2daafcf4.jpg"
+        },
+        {
+            "_id": "682e8bdba34dcba21d384aa8",
+            "title": "탄중아루 선셋 투어",
+            "description": "가장 유명한 탄중아루 비치를 방문해 현지 야시장 체험과 선셋 감상 후 씨푸드 특식이 제공",
+            "info_list": [
+                {
+                    "_id": "682e8bdba34dcba21d384aa9",
+                    "label": "요금",
+                    "value": "성인 : 70USD \/  아동 : 60USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8bdba34dcba21d384aaa",
+                    "label": "소요시간",
+                    "value": "3시간"
+                },
+                {
+                    "_id": "682e8bdba34dcba21d384aab",
+                    "label": "대체일정",
+                    "value": "없음"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/ea90ac22-09ac-450e-ba46-c7c2992671fd.jpg"
+        },
+        {
+            "_id": "682e8bdba34dcba21d384aac",
+            "title": "선셋 크루즈",
+            "description": "선상 선셋 디너와 남중해 해안선 유람",
+            "info_list": [
+                {
+                    "_id": "682e8bdba34dcba21d384aad",
+                    "label": "요금",
+                    "value": "성인 : 110USD \/  아동 : 90USD \/  유아 : 90USD"
+                },
+                {
+                    "_id": "682e8bdba34dcba21d384aae",
+                    "label": "소요시간",
+                    "value": ""
+                },
+                {
+                    "_id": "682e8bdba34dcba21d384aaf",
+                    "label": "대체일정",
+                    "value": "자유일정"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/14274a90-43b8-4b3b-bf49-330f15f258db.jpg"
+        }
+    ],
+    "description_images": [
+        "https:\/\/tourdbzone.b-cdn.net\/description\/810c3a9a-d5a6-415a-a4f0-cde9d26b4c3f.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/a8429ed7-ae3c-47e7-b989-ccd1f6f86fc5.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/44bef5b8-f805-4b2f-915e-ee68aa0cdd0d.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/fc198c59-dd14-4413-879a-3e3f603baab2.jpg"
+    ],
+    "featured": false
+}

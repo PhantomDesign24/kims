@@ -1,0 +1,54 @@
+{
+    "tourReviews": [],
+    "_id": "67fb71b802b6bca449672237",
+    "imgs": [
+        "https:\/\/tourdbzone.b-cdn.net\/product\/9f305fc7-b5bf-4b5f-b28f-9d9ea3c8cb3a.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/996a5db5-934c-4435-99b0-62d9c77b8ac7.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/105fda44-03d9-489e-8a71-d07b478e9a69.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/b5ced17b-78b6-4a75-adf1-46d19f3001ad.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/595732fe-c9fb-4005-b53e-d4d6ad668b7a.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/ad97a19f-2c15-42da-8fbe-9d11842aa97a.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/de40c3c1-a7c0-4598-9736-4fdb046d5fc8.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/e3279de9-9dda-4b43-bc12-2a1e4eb90f9d.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/a433a0a0-3b2b-4b7d-a753-4b3f0e9bf511.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/92e651aa-52d5-4ff3-bba4-78405d76dd5f.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/fe6bcf33-f47e-4888-bd60-d05037c6cb05.jpg"
+    ],
+    "title": "[실시간항공권\/닛코호텔 1박] 첫째날만 객실 1박+조식1회 호치민 자유여행 3박5일#아시아나항공",
+    "price": 879000,
+    "price_k": 699000,
+    "price_b": 150000,
+    "category": [
+        "해외여행",
+        "동남아",
+        "호치민"
+    ],
+    "transportation": [],
+    "meal": [],
+    "tourism": [
+        "미케비치 : 세계 6대 해변인 미케비치 해변관광",
+        "빈펄랜드 워터파크 : 더위를 싹 날려주는 대형 워터파크",
+        "다낭 대성당 : 다낭 시내의 중심에 위치해 있는 핑크 대성당"
+    ],
+    "stay": [
+        "호텔 닛코 사이공 : 공항에서 차로 대략 30분걸리는 곳에 위치하여있는 접근성 좋은 호텔"
+    ],
+    "insurance": [
+        "해외 여행자보험(최대1억원\/KB손해보험)"
+    ],
+    "included_text": [
+        "[왕복항공권]",
+        "[일정표상의 숙박]디럭스룸(성인2인1실기준) \/ 1박",
+        "[조식]조식 1회",
+        "[여행자 보험]KB손해보험"
+    ],
+    "excluded_text": [
+        "[왕복항공권]",
+        "[일정표상의 숙박]디럭스룸(성인2인1실기준) \/ 1박",
+        "[조식]조식 1회",
+        "[여행자 보험]KB손해보험"
+    ],
+    "etcTour": [],
+    "description_images": [],
+    "featured": false
+}

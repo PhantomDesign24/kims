@@ -1,0 +1,102 @@
+{
+    "tourReviews": [],
+    "_id": "67fb71b802b6bca449672093",
+    "imgs": [
+        "https:\/\/tourdbzone.b-cdn.net\/product\/5da7fe40-6d2f-463f-b6e8-542386c35910.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/8f5cba1b-76d9-4dae-820c-b4fa48bb62d7.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/340ec509-3f69-4358-a89e-64bc01b3a80e.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/d5e0f076-3cc6-4783-bb32-34c20a02ac0d.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/b06d5f2b-30ca-44d3-a10d-f9b21e4a7bfc.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/f5a99cb5-3c85-4f0a-8098-3cff999bbb00.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/490f4b6d-f876-4ba6-90e7-47ed3229af71.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/0bde0efc-c9df-45d2-8ec8-37e6da01c85f.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/653674f5-5d45-436c-999b-c67d2be88b9f.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/719a2bcc-dee4-4a7f-9589-286ef664c5d8.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/1085453a-8f5b-44b3-be6d-20f14d54135d.jpg"
+    ],
+    "title": "[조\/석][실속\/6명이상 출발] 오사카\/고베\/나라\/교토+온천 (또는 USJ) 2박3일",
+    "price": 969000,
+    "price_k": 969000,
+    "price_b": 150000,
+    "category": [
+        "지방출발",
+        "일본(부산출발)",
+        "대구출발",
+        "오사카"
+    ],
+    "transportation": [
+        "에어부산 : 김해국제공항<-> 간사이국제공항 에어부산 이용"
+    ],
+    "meal": [
+        "일정표를 참고해주세요. :"
+    ],
+    "tourism": [
+        "하버랜드 모자이크 :  고베 항만의 풍경을 즐길 수 있는 해양공원 및 대형 쇼핑센터",
+        "도톤보리, 신사이바시 : 언제나 활기가 넘치는 오사카 제일의 번화가",
+        "노노미야 신사 : 인연의 신을 모시는 아기자기한 신사",
+        "치쿠린 : 하늘을 가릴 만큼 곧게 뻗은 대나무가 빼곡히 들어선 산책로",
+        "도게츠교 : '달이 건너는 다리'라는 낭만적인 이름을 가진 다리",
+        "기요미즈데라 (청수사) : 나무 기둥위에 아슬아슬하게 세워진 모습이 이채로운 교토 대표 관광지",
+        "니넨자카, 산넨자카 : 교토에서 옛 수도의 모습을 가장 잘 간직한 언덕 길",
+        "오사카성 : 최초로 일본을 통일한 도요토미 히데요시가 세운 성 (천수각 불포함)",
+        "사슴공원 : 길거리에 사슴이 자유롭게 돌아다니는 나라의 대표 공원",
+        "도다이지 (동대사) : 나라를 대표하는 최고의 사찰"
+    ],
+    "stay": [
+        "오사카 비지니스 호텔급 (2인1실 트윈룸) : 비지니스 급 호텔"
+    ],
+    "insurance": [
+        "해외 여행자보험(최대1억원\/KB손해보험)"
+    ],
+    "included_text": [
+        "[왕복항공권]",
+        "[유류할증료]발권 시점 기준\/추후 변동 가능성 있음",
+        "[제세공과금]국내공항세, 현지공항세, 전쟁보험료, 관광진흥기금",
+        "[여행자 보험]최대 1억원 여행자보험\/KB손해보험",
+        "[일정표상의 관광지 입장료]",
+        "[일정표상의 식사]",
+        "[일정표상의 숙박] 2인 1실 기준"
+    ],
+    "excluded_text": [
+        "[왕복항공권]",
+        "[유류할증료]발권 시점 기준\/추후 변동 가능성 있음",
+        "[제세공과금]국내공항세, 현지공항세, 전쟁보험료, 관광진흥기금",
+        "[여행자 보험]최대 1억원 여행자보험\/KB손해보험",
+        "[일정표상의 관광지 입장료]",
+        "[일정표상의 식사]",
+        "[일정표상의 숙박] 2인 1실 기준"
+    ],
+    "etcTour": [
+        {
+            "_id": "682e8be5a34dcba21d384edf",
+            "title": "유니버셜 스튜디오",
+            "description": "유니버셜 스튜디오",
+            "info_list": [
+                {
+                    "_id": "682e8be5a34dcba21d384ee0",
+                    "label": "요금",
+                    "value": "성인 : 80,000KRW \/  아동 : 80,000KRW \/  유아 : 0KRW"
+                },
+                {
+                    "_id": "682e8be5a34dcba21d384ee1",
+                    "label": "소요시간",
+                    "value": "8시간 예상"
+                },
+                {
+                    "_id": "682e8be5a34dcba21d384ee2",
+                    "label": "대체일정",
+                    "value": "일정표에 표기"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/674d1624-1764-4e75-8bf8-486cec9e7371.jpg"
+        }
+    ],
+    "description_images": [
+        "https:\/\/tourdbzone.b-cdn.net\/description\/cd7fd764-f41f-4c0b-b4ee-8edf476102ab.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/07ebdee9-d419-4853-bbf7-a22291ad7705.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/10f1268f-1988-481f-a512-6cdb5a6a2313.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/9fb5aee6-1925-47a4-bc6e-f1f02f757718.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/1c5f687e-632f-4190-9518-4a289e3faccf.jpg"
+    ],
+    "featured": false
+}

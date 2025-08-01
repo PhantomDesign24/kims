@@ -1,0 +1,141 @@
+{
+    "tourReviews": [],
+    "_id": "67fb71b802b6bca449672203",
+    "imgs": [
+        "https:\/\/tourdbzone.b-cdn.net\/product\/79e32a8e-95a8-46fa-a0da-1beb533e6827.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/537fec3b-b0d9-487b-952d-4e618433e3d5.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/c45927a8-d064-48fd-9358-1939b105ba5a.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/9d1cb9f3-5f9c-4c40-85ed-1f85f735db3a.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/af591fc1-aab7-4e29-a3db-5e3b8d0fb080.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/804d962a-1876-4a23-92e6-e04ce4a6db8c.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/19e9acfa-2773-49fa-9b2d-6ed2ccc92106.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/bbcd0c2a-dcf3-4343-b428-16edfd5dedec.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/cbccf607-60e6-45f1-9eb5-82365ff345ee.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/7f336fd2-b46e-424c-a6f7-aadef5b3a140.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/bd78458f-30e5-4885-8aab-78b811209955.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/efdef72c-e7ef-48be-ab79-11cf167dd1ea.jpg"
+    ],
+    "title": "[자연과 도시의 만남] 쿠알라룸프\/겐팅\/말라카 4성급호텔 실속 전일관광 3박5일",
+    "price": 1079000,
+    "price_k": 1079000,
+    "price_b": 150000,
+    "category": [
+        "해외여행",
+        "동남아",
+        "쿠알라룸푸르"
+    ],
+    "transportation": [
+        "에어아시아 항공 : 비행도 여행인 이유, 에어아시아"
+    ],
+    "meal": [],
+    "tourism": [
+        "푸트라자야 광장 : 말레이시아의 행정 수도 \"푸트라자야\"의 야경",
+        "말라카 관광 : 말라카관광(주립박물관,파모사요새,세인트폴교회)",
+        "겐팅 하이랜드 : 말레이시아의 최대 카지노와 놀이&편의 시설을 갖춘 인기 명소! (케이블카 탑승\/왕복 40분 소요)",
+        "바투동굴 : 다양한 형상의 힌두신들 상이 있는 동굴",
+        "메르데카(독립) 광장 : 술탄 압둘라 사마드 빌딩",
+        "페트로나스 트윈 타워 : 쌍둥이 빌딩으로 세계에서 가장높은 건물"
+    ],
+    "stay": [
+        "이스틴호텔 쿠알라룸푸르 : 쿠알라룸푸르의 세계적인 서비스제공 및 위치도 시내와 가까워 편리한 호텔입니다."
+    ],
+    "insurance": [
+        "여행자보험이 적용되지 않는 상품입니다."
+    ],
+    "included_text": [
+        "[왕복항공권]",
+        "[유류할증료]",
+        "[TAX]",
+        "[일정표상의 식사]",
+        "[일정표상의 숙박]",
+        "[일정표상의 관광지 입장료]",
+        "[여행자 보험]"
+    ],
+    "excluded_text": [
+        "[왕복항공권]",
+        "[유류할증료]",
+        "[TAX]",
+        "[일정표상의 식사]",
+        "[일정표상의 숙박]",
+        "[일정표상의 관광지 입장료]",
+        "[여행자 보험]"
+    ],
+    "etcTour": [
+        {
+            "_id": "682e8c21a34dcba21d386828",
+            "title": "말라카 퍼펙트투어",
+            "description": "트라이쇼+리버보트+스카이타워",
+            "info_list": [
+                {
+                    "_id": "682e8c21a34dcba21d386829",
+                    "label": "요금",
+                    "value": "성인 : 80USD \/  아동 : 80USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8c21a34dcba21d38682a",
+                    "label": "소요시간",
+                    "value": "약 2시간"
+                },
+                {
+                    "_id": "682e8c21a34dcba21d38682b",
+                    "label": "대체일정",
+                    "value": "대체일정 따로 없음 \/ 가이드 안내에 따라 지정장소 대기"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/f1eb38b1-a206-4cea-b210-45acd361525c.jpg"
+        },
+        {
+            "_id": "682e8c21a34dcba21d38682c",
+            "title": "반딧불투어",
+            "description": "몽키힐+세미 씨푸드+반딧불 보트",
+            "info_list": [
+                {
+                    "_id": "682e8c21a34dcba21d38682d",
+                    "label": "요금",
+                    "value": "성인 : 70USD \/  아동 : 70USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8c21a34dcba21d38682e",
+                    "label": "소요시간",
+                    "value": "약 4-5시간"
+                },
+                {
+                    "_id": "682e8c21a34dcba21d38682f",
+                    "label": "대체일정",
+                    "value": "대체일정 따로 없음 \/ 가이드 안내에 따라 지정장소 대기"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/8c22ac3c-e9d8-4637-94e6-1208f37ed891.jpg"
+        },
+        {
+            "_id": "682e8c21a34dcba21d386830",
+            "title": "쿠알라룸푸르 나이트투어",
+            "description": "마사지(1시간)+야시장+과일시식",
+            "info_list": [
+                {
+                    "_id": "682e8c21a34dcba21d386831",
+                    "label": "요금",
+                    "value": "성인 : 80USD \/  아동 : 70USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8c21a34dcba21d386832",
+                    "label": "소요시간",
+                    "value": "약 2시간"
+                },
+                {
+                    "_id": "682e8c21a34dcba21d386833",
+                    "label": "대체일정",
+                    "value": "대체일정 따로 없음 \/ 가이드 안내에 따라 지정장소 대기"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/58ee33d3-3e0c-4e1a-8133-ee633772ad97.jpg"
+        }
+    ],
+    "description_images": [
+        "https:\/\/tourdbzone.b-cdn.net\/description\/e581c87d-12d8-495b-abac-025c5ac595d3.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/837b57fd-be2c-4b32-985b-57e01aebfdfb.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/a5aba410-7845-4db6-b902-ef0029c04d81.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/4b9ac053-c735-450a-b5be-9c570f7e922f.jpg"
+    ],
+    "featured": false
+}

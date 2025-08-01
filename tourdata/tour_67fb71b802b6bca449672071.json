@@ -1,0 +1,300 @@
+{
+    "tourReviews": [],
+    "_id": "67fb71b802b6bca449672071",
+    "imgs": [
+        "https:\/\/tourdbzone.b-cdn.net\/product\/eb4fa15e-8599-4934-bcae-713b0853c37f.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/f8e7fe3e-13c3-4551-99b5-4b4a3a10483a.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/b920aae6-bef8-47fb-8d07-0324ff7b380e.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/3cc9576a-eb76-4766-b346-21f03903c568.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/ff872356-122a-492c-ac74-4b164bd35635.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/a83f4b74-07a0-429c-bb6a-01a72fe5092f.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/c7f49a29-298c-4bab-b29c-4937ca105699.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/eba5051e-ef36-47f3-88fd-b9b58911c883.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/8e824d0d-ddce-4e3e-8cf0-b4cc877fe028.jpg"
+    ],
+    "title": "[완전정복][부산출발][에어부산\/실속] 서안\/병마용\/화청지 3박5일",
+    "price": 499000,
+    "price_k": 499000,
+    "price_b": 150000,
+    "category": [
+        "지방출발",
+        "중국\/몽골(부산출발)",
+        "서안"
+    ],
+    "transportation": [],
+    "meal": [],
+    "tourism": [
+        "대흥선사 : 1600년의 역사를 가진 사찰",
+        "대안탑 : 인도에서 온 불상과 법문경전을 보관목적으로 세운 전탑",
+        "섬서역사박물관 : 중국에서 가장 큰 규모와 가장 현대화된 역사박물관",
+        "진시황릉 : 중국을 최초로 통일한 최초의 황제 진시황의 능묘",
+        "와룡사 : 섬서성 최초의 불교사원",
+        "종고루 광장 : 서안의 동서남북을 연결하는 중심지로,서안의 랜드마크",
+        "병마용 : 불멸을 꿈꿨던 진시황이 자신의 무덤을 지키려 만든 곳",
+        "팔로군 기념관 : 1936년의 서안사변과 관련된 자료가 전시되어있는 곳",
+        "화청지 : 중국에서 현존하는 최대 규모의 당나라 왕실 원림",
+        "서안성벽 : 중국에서 보전하고있는 건축물중 가장 완전한 고성중 하나",
+        "회족거리 : 소수민족 회족의 전통양식을 볼 수 있는 거리",
+        "흥경궁공원 : 당 현종과 양귀비가 집무를 보던 흥경궁공원"
+    ],
+    "stay": [],
+    "insurance": [
+        "해외 여행자보험(최대1억원\/DB손해보험)"
+    ],
+    "included_text": [
+        "[왕복항공권] 일정표 상 왕복항공권 (리턴변경 불가)",
+        "[TAX]김해공항세, 현지공항세, 관광기금, 제세공과금",
+        "[유류할증료] 예약당월 유류할증료",
+        "[일정표상의 숙박] 일정표 상 기재된 호텔",
+        "[일정표상의 식사] 일정표 상 기재된 식사",
+        "[일정표상의 관광지 입장료] 일정표 상 기재된 관광지 입장료",
+        "[여행자 보험] 최대 1억원",
+        "[전용차량] 인원 수에 맞춰서 배정"
+    ],
+    "excluded_text": [
+        "[왕복항공권] 일정표 상 왕복항공권 (리턴변경 불가)",
+        "[TAX]김해공항세, 현지공항세, 관광기금, 제세공과금",
+        "[유류할증료] 예약당월 유류할증료",
+        "[일정표상의 숙박] 일정표 상 기재된 호텔",
+        "[일정표상의 식사] 일정표 상 기재된 식사",
+        "[일정표상의 관광지 입장료] 일정표 상 기재된 관광지 입장료",
+        "[여행자 보험] 최대 1억원",
+        "[전용차량] 인원 수에 맞춰서 배정"
+    ],
+    "etcTour": [
+        {
+            "_id": "682e8bdba34dcba21d384be8",
+            "title": "대명궁 유적지(전동차포함)*",
+            "description": "당나라 황궁 중 가장 크고 호화로웠던 대명궁전동카 체험",
+            "info_list": [
+                {
+                    "_id": "682e8bdba34dcba21d384be9",
+                    "label": "요금",
+                    "value": "성인 : 40USD \/  아동 : 40USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8bdba34dcba21d384bea",
+                    "label": "소요시간",
+                    "value": "약 1시간"
+                },
+                {
+                    "_id": "682e8bdba34dcba21d384beb",
+                    "label": "대체일정",
+                    "value": "주변 자유시간(가이드 미동행)"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/1ed92def-913b-4606-91c3-96a6744cd6db.jpg"
+        },
+        {
+            "_id": "682e8bdba34dcba21d384bec",
+            "title": "천고정쇼 또는 실크로드쇼",
+            "description": "천고정쇼 또는 실크로드쇼",
+            "info_list": [
+                {
+                    "_id": "682e8bdba34dcba21d384bed",
+                    "label": "요금",
+                    "value": "성인 : 50USD \/  아동 : 50USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8bdba34dcba21d384bee",
+                    "label": "소요시간",
+                    "value": ""
+                },
+                {
+                    "_id": "682e8bdba34dcba21d384bef",
+                    "label": "대체일정",
+                    "value": ""
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/94fdec7d-da30-404d-a155-733c3c8721ff.jpg"
+        },
+        {
+            "_id": "682e8bdba34dcba21d384bf0",
+            "title": "대당부용원+대당불야성 야경감상",
+            "description": "당나라 시대의 문화와 생활을 재현해 놓은 곳",
+            "info_list": [
+                {
+                    "_id": "682e8bdba34dcba21d384bf1",
+                    "label": "요금",
+                    "value": "성인 : 50USD \/  아동 : 50USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8bdba34dcba21d384bf2",
+                    "label": "소요시간",
+                    "value": ""
+                },
+                {
+                    "_id": "682e8bdba34dcba21d384bf3",
+                    "label": "대체일정",
+                    "value": ""
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/a67ecb01-8154-4d84-b968-52139b14f1a8.jpg"
+        },
+        {
+            "_id": "682e8bdba34dcba21d384bf4",
+            "title": "전신마사지 (60분, ※매너팁 별도)",
+            "description": "여행의 피로를 싹 풀어주는 전신마사지 (60분, ※매너팁 별도)",
+            "info_list": [
+                {
+                    "_id": "682e8bdba34dcba21d384bf5",
+                    "label": "요금",
+                    "value": "성인 : 40USD \/  아동 : 40USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8bdba34dcba21d384bf6",
+                    "label": "소요시간",
+                    "value": "약 1시간"
+                },
+                {
+                    "_id": "682e8bdba34dcba21d384bf7",
+                    "label": "대체일정",
+                    "value": "마사지샵 휴게실에서 휴식 (가이드 미동행)"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/582325b1-168d-4729-8f68-e81dd1a8321b.jpg"
+        },
+        {
+            "_id": "682e8bdba34dcba21d384bf8",
+            "title": "장한가쇼",
+            "description": "중국 최초의 대형 역사가무쇼",
+            "info_list": [
+                {
+                    "_id": "682e8bdba34dcba21d384bf9",
+                    "label": "요금",
+                    "value": "성인 : 70USD \/  아동 : 70USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8bdba34dcba21d384bfa",
+                    "label": "소요시간",
+                    "value": "약 1시간"
+                },
+                {
+                    "_id": "682e8bdba34dcba21d384bfb",
+                    "label": "대체일정",
+                    "value": "주변 자유시간(가이드 미동행)"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/2063445a-5810-4cc5-bb80-59ccfd845d2e.jpg"
+        },
+        {
+            "_id": "682e8bdba34dcba21d384bfc",
+            "title": "화산(서봉)",
+            "description": "중국화산의 대표 봉우리인 서봉",
+            "info_list": [
+                {
+                    "_id": "682e8bdba34dcba21d384bfd",
+                    "label": "요금",
+                    "value": "성인 : 180USD \/  아동 : 180USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8bdba34dcba21d384bfe",
+                    "label": "소요시간",
+                    "value": "약 3-4시간"
+                },
+                {
+                    "_id": "682e8bdba34dcba21d384bff",
+                    "label": "대체일정",
+                    "value": "전원동의하에 진행"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/0ae6958a-d6c0-4f77-a152-e62e057cfc5a.jpg"
+        },
+        {
+            "_id": "682e8bdba34dcba21d384c00",
+            "title": "화산(북봉)",
+            "description": "시안 화산 등반의 시작점이자 끝점인 북봉",
+            "info_list": [
+                {
+                    "_id": "682e8bdba34dcba21d384c01",
+                    "label": "요금",
+                    "value": "성인 : 120USD \/  아동 : 120USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8bdba34dcba21d384c02",
+                    "label": "소요시간",
+                    "value": "약 3-4시간"
+                },
+                {
+                    "_id": "682e8bdba34dcba21d384c03",
+                    "label": "대체일정",
+                    "value": "전원동의하에 진행"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/d238c487-dde8-40c2-82cc-ae6527b11e03.jpg"
+        },
+        {
+            "_id": "682e8bdba34dcba21d384c04",
+            "title": "화산서악묘",
+            "description": "화산 기슭에 자리 잡은 한나라 무제 때부터 건립된 사당",
+            "info_list": [
+                {
+                    "_id": "682e8bdba34dcba21d384c05",
+                    "label": "요금",
+                    "value": "성인 : 30USD \/  아동 : 30USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8bdba34dcba21d384c06",
+                    "label": "소요시간",
+                    "value": "약 1시간"
+                },
+                {
+                    "_id": "682e8bdba34dcba21d384c07",
+                    "label": "대체일정",
+                    "value": "전원동의하에 진행"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/aab8c4c8-b8d6-4958-8ae8-fde18446f51d.jpg"
+        },
+        {
+            "_id": "682e8bdba34dcba21d384c08",
+            "title": "발마사지(매너팁 별도)",
+            "description": "여행의 피로를 풀어주는 마사지",
+            "info_list": [
+                {
+                    "_id": "682e8bdba34dcba21d384c09",
+                    "label": "요금",
+                    "value": "성인 : 30USD \/  아동 : 30USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8bdba34dcba21d384c0a",
+                    "label": "소요시간",
+                    "value": "약 40분"
+                },
+                {
+                    "_id": "682e8bdba34dcba21d384c0b",
+                    "label": "대체일정",
+                    "value": "마사지샵에서 휴식(가이드 미동행)"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/ac01f22a-be23-4565-8c25-63a99c965553.jpg"
+        },
+        {
+            "_id": "682e8bdba34dcba21d384c0c",
+            "title": "한양능박물관",
+            "description": "세계 최초의 현대식 지하 박물관인 한양능 박물관",
+            "info_list": [
+                {
+                    "_id": "682e8bdba34dcba21d384c0d",
+                    "label": "요금",
+                    "value": "성인 : 35USD \/  아동 : 35USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8bdba34dcba21d384c0e",
+                    "label": "소요시간",
+                    "value": ""
+                },
+                {
+                    "_id": "682e8bdba34dcba21d384c0f",
+                    "label": "대체일정",
+                    "value": ""
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/ef1f4526-17df-459d-b0dd-f45b3d6c7d0c.jpg"
+        }
+    ],
+    "description_images": [
+        "https:\/\/tourdbzone.b-cdn.net\/description\/c872e93e-568b-4f58-ad83-5bd6853ed78a.jpg"
+    ],
+    "featured": false
+}

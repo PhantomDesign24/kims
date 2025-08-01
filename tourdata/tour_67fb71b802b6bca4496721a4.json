@@ -1,0 +1,209 @@
+{
+    "tourReviews": [],
+    "_id": "67fb71b802b6bca4496721a4",
+    "imgs": [
+        "https:\/\/tourdbzone.b-cdn.net\/product\/ac0d7492-0159-4cdd-809d-e7418f38bf5d.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/1010e881-411b-4428-a95d-8dbd5d1b5758.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/22484bcc-377b-4dcd-accd-8ebe62bdd0ee.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/dd054c39-7390-49cc-a581-3f2d42e87f78.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/deaf0fc3-99be-4a19-872f-4c3b29149bea.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/06018f84-af57-4595-beca-b971e3f01958.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/0dd66e23-9ec5-44ac-a553-274780b66801.jpg"
+    ],
+    "title": "[10배즐기기X대한항공] 치앙마이 '시크릿가든 '먼쨈전망대  '도이수텝 5일",
+    "price": 699000,
+    "price_k": 699000,
+    "price_b": 150000,
+    "category": [
+        "해외여행",
+        "동남아",
+        "치앙마이"
+    ],
+    "transportation": [
+        "대한항공 : Full Service 기내식&음료 제공, 위탁수하물23㎏이용가능, 마일리지 약 3,000 내외 적립",
+        "치앙마이 관광 차량 : 패키지 여행 조인인원 10인까지 승합차, 10인 이상 중\/대형 버스 이용"
+    ],
+    "meal": [
+        "특식3가지 : 똠냥꿍\/솜땀\/쌀국수\/팟타이\/카오쏘이\/무껍 중 3가지 제공"
+    ],
+    "tourism": [
+        "시크릿가든 : 영화 아바타를 연상케하는 아름다운 숲속의 다양한 (7개 절벽, 폭포, 꽃정원, 우림 등) 절경 감상",
+        "코끼리 농장 : 코끼리 힐링 캠프장에서 코끼리 먹이주기 체험",
+        "먼쨈전망대 : 산비탈 고산 농경지역의 해발 1,350m 전망대",
+        "왓 프라탓 도이수텝 : 산상의 사원 도이수텝",
+        "반캉왓 : 치앙마이의 핫플레이스 반캉왓 둘러보기",
+        "왓우몽 : 왕이 기도 하던 전용 공간인 성스러운 터널 사원 왓우몽",
+        "란나 왕국 고대 유적지 : 란나 왕국 고대 유적지 둘러보기",
+        "싼캄팽 공예마을 : 수공예품으로 유명한 싼캄팽 민예마을 관광 및 쇼핑"
+    ],
+    "stay": [
+        "라마이호텔 : 핑강근처에 위치한 깔끔하고 현대적인 호텔 입니다.",
+        "푸라마 치앙마이 : 유명한 쇼핑거리인 님만해민 근처에 위치한 호텔",
+        "머큐어치앙마이  : 올드시티 근처에 위치한 4성급 호텔"
+    ],
+    "insurance": [
+        "해외 여행자보험(최대1억원\/KB손해보험)"
+    ],
+    "included_text": [
+        "[왕복항공권]인천-치앙마이 직항 이용",
+        "[TAX]인천\/현지 공항 세금",
+        "[유류할증료]유가 변동에 따라 매월 변동 예정",
+        "[일정표상의 숙박]푸라마 호텔 또는 동급예정",
+        "[일정표상의 식사]",
+        "[일정표상의 관광지 입장료]",
+        "[여행자 보험]KB손해보험",
+        "[전용차량]6~9명 진행 시 승합차 이용, 10명 이상 진행 시 중형 버스 이용 예정"
+    ],
+    "excluded_text": [
+        "[왕복항공권]인천-치앙마이 직항 이용",
+        "[TAX]인천\/현지 공항 세금",
+        "[유류할증료]유가 변동에 따라 매월 변동 예정",
+        "[일정표상의 숙박]푸라마 호텔 또는 동급예정",
+        "[일정표상의 식사]",
+        "[일정표상의 관광지 입장료]",
+        "[여행자 보험]KB손해보험",
+        "[전용차량]6~9명 진행 시 승합차 이용, 10명 이상 진행 시 중형 버스 이용 예정"
+    ],
+    "etcTour": [
+        {
+            "_id": "682e8c21a34dcba21d3866c0",
+            "title": "나이트사파리",
+            "description": "아프리카 열대 동물들과 교감할 수 있습니다.",
+            "info_list": [
+                {
+                    "_id": "682e8c21a34dcba21d3866c1",
+                    "label": "요금",
+                    "value": "성인 : 50USD \/  아동 : 50USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8c21a34dcba21d3866c2",
+                    "label": "소요시간",
+                    "value": "2시간"
+                },
+                {
+                    "_id": "682e8c21a34dcba21d3866c3",
+                    "label": "대체일정",
+                    "value": "개인별 자유시간 OR 전용차량 대기"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/e77780d4-e7e6-432f-8c51-239c3cc3d17a.jpg"
+        },
+        {
+            "_id": "682e8c21a34dcba21d3866c4",
+            "title": "짚라인",
+            "description": "치앙마이 최고의 액티비티입니다.",
+            "info_list": [
+                {
+                    "_id": "682e8c21a34dcba21d3866c5",
+                    "label": "요금",
+                    "value": "성인 : 100USD \/  아동 : 100USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8c21a34dcba21d3866c6",
+                    "label": "소요시간",
+                    "value": "2시간 30분 소요"
+                },
+                {
+                    "_id": "682e8c21a34dcba21d3866c7",
+                    "label": "대체일정",
+                    "value": "개인별 자유시간 OR 전용차량 대기"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/c51d7978-1772-452a-a744-acfce81c4b1a.jpg"
+        },
+        {
+            "_id": "682e8c21a34dcba21d3866c8",
+            "title": "칸톡디너",
+            "description": "난나왕국의 전통공연+전통음식을 즐길 수 있습니다.",
+            "info_list": [
+                {
+                    "_id": "682e8c21a34dcba21d3866c9",
+                    "label": "요금",
+                    "value": "성인 : 30USD \/  아동 : 30USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8c21a34dcba21d3866ca",
+                    "label": "소요시간",
+                    "value": "1시간"
+                },
+                {
+                    "_id": "682e8c21a34dcba21d3866cb",
+                    "label": "대체일정",
+                    "value": "개인별 자유시간 OR 전용차량 대기"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/9ef0e050-1bfa-474c-b881-8c069aca7848.jpg"
+        },
+        {
+            "_id": "682e8c21a34dcba21d3866cc",
+            "title": "치앙마이 나이트 시티투어",
+            "description": "옛 란나왕국의 살아있는 생생 체험",
+            "info_list": [
+                {
+                    "_id": "682e8c21a34dcba21d3866cd",
+                    "label": "요금",
+                    "value": "성인 : 50USD \/  아동 : 50USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8c21a34dcba21d3866ce",
+                    "label": "소요시간",
+                    "value": "1시간 30분"
+                },
+                {
+                    "_id": "682e8c21a34dcba21d3866cf",
+                    "label": "대체일정",
+                    "value": "개인별 자유시간 OR 전용차량 대기"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/fb9d08e3-4756-4745-9748-86e90e2ec44a.jpg"
+        },
+        {
+            "_id": "682e8c21a34dcba21d3866d0",
+            "title": "소수민속촌",
+            "description": "소수민족들의 삶의 현장 관람(카렌족 아카족 후장족 리수족 메오족등)",
+            "info_list": [
+                {
+                    "_id": "682e8c21a34dcba21d3866d1",
+                    "label": "요금",
+                    "value": "성인 : 30USD \/  아동 : 30USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8c21a34dcba21d3866d2",
+                    "label": "소요시간",
+                    "value": "1시간"
+                },
+                {
+                    "_id": "682e8c21a34dcba21d3866d3",
+                    "label": "대체일정",
+                    "value": "전용차량 대기"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/05108c2b-153e-4498-aa32-0267670761c9.jpg"
+        },
+        {
+            "_id": "682e8c21a34dcba21d3866d4",
+            "title": "코끼리&뗏목트래킹",
+            "description": "태국인들이  행운을 가져 다 준다고 믿는 코끼리 등에 타고 산길 유람, 우마차와 뗏목 트레킹까지!!",
+            "info_list": [
+                {
+                    "_id": "682e8c21a34dcba21d3866d5",
+                    "label": "요금",
+                    "value": "성인 : 50USD \/  아동 : 50USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8c21a34dcba21d3866d6",
+                    "label": "소요시간",
+                    "value": "2시간"
+                },
+                {
+                    "_id": "682e8c21a34dcba21d3866d7",
+                    "label": "대체일정",
+                    "value": "차량내 대기 및 캠프내 자유시간"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/f692c69f-4ff5-464d-975e-359b249d379d.jpg"
+        }
+    ],
+    "description_images": [],
+    "featured": false
+}

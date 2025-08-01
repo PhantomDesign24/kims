@@ -1,0 +1,228 @@
+{
+    "tourReviews": [],
+    "_id": "67fb71b802b6bca44967220b",
+    "imgs": [
+        "https:\/\/tourdbzone.b-cdn.net\/product\/0a4a079a-ca24-412f-aeb5-6de62d2b0835.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/0297e48b-1542-4794-bed9-0d9450d8db15.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/5a09d467-9c7a-48da-bccf-c5e147b10214.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/c078ff93-b861-4cc8-975e-4887ffead86e.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/76b16616-71dd-4476-8ef7-2fe31e96fc3f.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/66c5b68f-e43a-4444-99e3-b5b8ee8963bf.jpg"
+    ],
+    "title": "[홈앤쇼핑X대한항공] 하노이\/하롱베이\/옌뜨 3박5일 #하롱베이2박_5성급#호텔디너#스트릿카",
+    "price": 1479000,
+    "price_k": 1479000,
+    "price_b": 150000,
+    "category": [
+        "해외여행",
+        "동남아",
+        "하노이"
+    ],
+    "transportation": [],
+    "meal": [],
+    "tourism": [
+        "옌뜨 국립공원+케이블카 : 뾰족탑의 산이라 불리는 베트남 명승지",
+        "36거리 : 하노이 유명거리인 36거리",
+        "성요셉성당 : 하노이 성요셉 성당은 베트남 하노이에 위치한 아름다운 고딕 양식의 성당입니다",
+        "하롱베이 : 1,969개의 섬이 바다에 뿌려진 느낌의 신비한 섬",
+        "석회동굴 : 동굴 내부환경과 자연적으로 만들어진 아름다운 석회동굴",
+        "스트릿카 (매너팁 별도) : 베트남의 명물 스트릿카 탑승 체험입니다.(매너팁 별도)",
+        "군사박물관 : 하노이에 위치한 박물관으로, 베트남 전쟁과 관련된 중요한 유물들을 전시하는 곳입니다.",
+        "호안끼엠 호수 :  베트남의 대표호수 호안끼엠 호수"
+    ],
+    "stay": [
+        "윈덤가든하노이(Wyndham Garden Hanoi Hotel ) : 센그랜드 하노이,서머셋 호아빈 또는 동급",
+        "윈덤가든 레전드 하롱 : 또는 동급"
+    ],
+    "insurance": [
+        "해외 여행자보험(최대1억원\/KB손해보험)"
+    ],
+    "included_text": [
+        "[왕복항공권]",
+        "[TAX]",
+        "[유류할증료]발권 월에 따라 변동되며 인상되거나 인하될 수 있습니다.",
+        "[일정표상의 관광지 입장료]",
+        "[일정표상의 식사]",
+        "[일정표상의 숙박]2인1실 기준",
+        "[전용차량]",
+        "[여행자 보험]KB 1억원 여행자보험"
+    ],
+    "excluded_text": [
+        "[왕복항공권]",
+        "[TAX]",
+        "[유류할증료]발권 월에 따라 변동되며 인상되거나 인하될 수 있습니다.",
+        "[일정표상의 관광지 입장료]",
+        "[일정표상의 식사]",
+        "[일정표상의 숙박]2인1실 기준",
+        "[전용차량]",
+        "[여행자 보험]KB 1억원 여행자보험"
+    ],
+    "etcTour": [
+        {
+            "_id": "682e8c18a34dcba21d386366",
+            "title": "스피드보트&항루원",
+            "description": "세계 7대 비경으로 선정된 하롱베이의 절경을 관람",
+            "info_list": [
+                {
+                    "_id": "682e8c18a34dcba21d386367",
+                    "label": "요금",
+                    "value": "성인 : 50USD \/  아동 : 50USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8c18a34dcba21d386368",
+                    "label": "소요시간",
+                    "value": "약 1시간"
+                },
+                {
+                    "_id": "682e8c18a34dcba21d386369",
+                    "label": "대체일정",
+                    "value": "하롱베이 선상유람 또는 티톱섬  대기"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/4789c163-0037-4159-a55f-a93ee23fbdb7.jpg"
+        },
+        {
+            "_id": "682e8c18a34dcba21d38636a",
+            "title": "하롱파크",
+            "description": "다르게 즐길 수 있는 하롱베이 테마파크",
+            "info_list": [
+                {
+                    "_id": "682e8c18a34dcba21d38636b",
+                    "label": "요금",
+                    "value": "성인 : 50USD \/  아동 : 50USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8c18a34dcba21d38636c",
+                    "label": "소요시간",
+                    "value": "약 1시간"
+                },
+                {
+                    "_id": "682e8c18a34dcba21d38636d",
+                    "label": "대체일정",
+                    "value": "자유행동시간이며 가이드가 동행하지않습니다.(차량대기)"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/223cb3eb-379c-43fa-9f58-fd70579d47e4.jpg"
+        },
+        {
+            "_id": "682e8c18a34dcba21d38636e",
+            "title": "씨푸드",
+            "description": "선상 씨푸드",
+            "info_list": [
+                {
+                    "_id": "682e8c18a34dcba21d38636f",
+                    "label": "요금",
+                    "value": "성인 : 30USD \/  아동 : 30USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8c18a34dcba21d386370",
+                    "label": "소요시간",
+                    "value": "약 1시간"
+                },
+                {
+                    "_id": "682e8c18a34dcba21d386371",
+                    "label": "대체일정",
+                    "value": "일반 선상식으로"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/97a3e455-2a91-4456-b573-16df5e465542.jpg"
+        },
+        {
+            "_id": "682e8c18a34dcba21d386372",
+            "title": "쎈레스토랑",
+            "description": "전통식과 퓨전음식등을 맛볼수 있는 최대규모의 레스토랑",
+            "info_list": [
+                {
+                    "_id": "682e8c18a34dcba21d386373",
+                    "label": "요금",
+                    "value": "성인 : 40USD \/  아동 : 40USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8c18a34dcba21d386374",
+                    "label": "소요시간",
+                    "value": "약 1시간"
+                },
+                {
+                    "_id": "682e8c18a34dcba21d386375",
+                    "label": "대체일정",
+                    "value": "자유행동시간이며 가이드가 동행하지않습니다. \/ 일반 현지식 또는 한식으로 진행 후 투어차량내에서 대기"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/32409fe2-bba5-4536-99d8-2cdb6046286a.jpg"
+        },
+        {
+            "_id": "682e8c18a34dcba21d386376",
+            "title": "전신마사지2시간 (팁별도\/아동제외)",
+            "description": "※ 해당 마사지는 기본 일정에 포함된 마사지외에 추가로 받으실때 금액입니다.",
+            "info_list": [
+                {
+                    "_id": "682e8c18a34dcba21d386377",
+                    "label": "요금",
+                    "value": "성인 : 40USD \/  아동 : 40USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8c18a34dcba21d386378",
+                    "label": "소요시간",
+                    "value": "2시간"
+                },
+                {
+                    "_id": "682e8c18a34dcba21d386379",
+                    "label": "대체일정",
+                    "value": "마사지샵 또는 차량대기(가이드 미동행)"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/875f6eb7-d6ed-42c4-b079-ae6f0217656e.jpg"
+        },
+        {
+            "_id": "682e8c18a34dcba21d38637a",
+            "title": "하롱베이 야간시티투어",
+            "description": "맥주 또는 음료 1인 1잔 제공",
+            "info_list": [
+                {
+                    "_id": "682e8c18a34dcba21d38637b",
+                    "label": "요금",
+                    "value": "성인 : 50USD \/  아동 : 50USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8c18a34dcba21d38637c",
+                    "label": "소요시간",
+                    "value": "약 1시간"
+                },
+                {
+                    "_id": "682e8c18a34dcba21d38637d",
+                    "label": "대체일정",
+                    "value": "자유행동시간이며 가이드가 동행하지않습니다.(차량대기)"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/afe50bcf-7d87-4ba7-aed7-68365370c94e.jpg"
+        },
+        {
+            "_id": "682e8c18a34dcba21d38637e",
+            "title": "야간시티투어",
+            "description": "야간 시티 투어를 통해 색다른 매력의 베트남을  느끼실 수 있습니다.",
+            "info_list": [
+                {
+                    "_id": "682e8c18a34dcba21d38637f",
+                    "label": "요금",
+                    "value": "성인 : 40USD \/  아동 : 40USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8c18a34dcba21d386380",
+                    "label": "소요시간",
+                    "value": ""
+                },
+                {
+                    "_id": "682e8c18a34dcba21d386381",
+                    "label": "대체일정",
+                    "value": "차량 및 주변 대기"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/f3fdb192-0714-4312-82de-3e2712e84a47.jpg"
+        }
+    ],
+    "description_images": [
+        "https:\/\/tourdbzone.b-cdn.net\/description\/a33809f1-9b22-4c35-a8cf-f4d9d67619db.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/bb92835d-83f8-4614-ab6d-7108fe2d4e7e.jpg"
+    ],
+    "featured": false
+}

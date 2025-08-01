@@ -1,0 +1,87 @@
+{
+    "tourReviews": [],
+    "_id": "67fb71b802b6bca449671fac",
+    "imgs": [
+        "https:\/\/tourdbzone.b-cdn.net\/product\/952bf128-0628-4f0e-b0b0-94309437d5ad.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/abc7f12f-d1a8-4b3c-bcb5-60fde9d875da.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/f4219eed-88e5-4011-b7c7-a15c540ad0b0.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/538deea6-5a4f-40ef-b242-7b12cc8679af.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/3cbbe45c-0cb1-4e34-8722-48131eba2d81.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/d44d1fdf-546b-431e-9f5c-626d4df485b2.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/1301b52c-16d5-4d8b-8678-7e75883bcc96.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/53407083-a7b8-4856-8255-43c2d188d0a9.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/f41f1cdc-c1eb-4482-ad7b-dbf9be155667.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/2129c0e6-e226-43da-bf8b-9119d5b93127.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/1a6ce008-f225-49a2-88e3-9bab13737b63.jpg"
+    ],
+    "title": "[사랑하니까♥ 파리+스위스 7\/8일] #공항픽업#스냅촬영#가이드투어",
+    "price": 2990000,
+    "price_k": 0,
+    "price_b": 0,
+    "category": [
+        "허니문",
+        "유럽",
+        "프랑스"
+    ],
+    "transportation": [
+        "🛫 유럽 항공권 : 실시간 항공 예약으로 기본운임 마감시 변동될수 있으며, 리턴 변경 및 추가 가능 합니다."
+    ],
+    "meal": [],
+    "tourism": [
+        "🎨 루브르 박물관 반일투어 : 38만 점의 작품들을 가이드의 역사속 숨은 이야기와 주요 작품에 대한 설명을 들을 수 있는 투어",
+        "📸 파리 스냅촬영 60분 📸 :  전문사진 작가와 함께 낭만 가득한 파리에서 남기는 둘만의 소중한 추억!"
+    ],
+    "stay": [
+        "🏰 준급호텔 : 전 일정 시내중심, 교통 편리한 위치의 호텔로 안내드립니다."
+    ],
+    "insurance": [
+        "해외 여행자보험(최대1억원\/DB손해보험)"
+    ],
+    "included_text": [
+        "[왕복항공권]및 유류할증료, TAX",
+        "[일정표상의 숙박] 전 일정 시내중심 준급호텔 숙박",
+        "[일정표상의 식사] 전 일정 호텔 조식 서비스",
+        "[중간구간 교통] 파리-인터라켄-취리히 이동 열차티켓(2드석)",
+        "[공항\/숙소 픽업] 파리 공항 - 호텔 전용차량 픽업 서비스(편도,1회)",
+        "[자유일정 시 가이드 서비스] 파리 루브르 박물관 투어(반일), 파리 시내 1시간 스냅촬영",
+        "[기타 관광 비용] 파리 세느강유람선 티켓, 스위스 융프라우요흐 산악열차 할인쿠폰",
+        "[여행자 보험]"
+    ],
+    "excluded_text": [
+        "[왕복항공권]및 유류할증료, TAX",
+        "[일정표상의 숙박] 전 일정 시내중심 준급호텔 숙박",
+        "[일정표상의 식사] 전 일정 호텔 조식 서비스",
+        "[중간구간 교통] 파리-인터라켄-취리히 이동 열차티켓(2드석)",
+        "[공항\/숙소 픽업] 파리 공항 - 호텔 전용차량 픽업 서비스(편도,1회)",
+        "[자유일정 시 가이드 서비스] 파리 루브르 박물관 투어(반일), 파리 시내 1시간 스냅촬영",
+        "[기타 관광 비용] 파리 세느강유람선 티켓, 스위스 융프라우요흐 산악열차 할인쿠폰",
+        "[여행자 보험]"
+    ],
+    "etcTour": [
+        {
+            "_id": "682e8bc0a34dcba21d38400c",
+            "title": "베르사유 입장권 + 왕복 셔틀",
+            "description": "[바로입장] 베르사유 궁전 입장권+왕복 셔틀",
+            "info_list": [
+                {
+                    "_id": "682e8bc0a34dcba21d38400d",
+                    "label": "요금",
+                    "value": "성인 : 130,000KRW \/  아동 : 0KRW \/  유아 : 0KRW"
+                },
+                {
+                    "_id": "682e8bc0a34dcba21d38400e",
+                    "label": "소요시간",
+                    "value": "총7시간"
+                },
+                {
+                    "_id": "682e8bc0a34dcba21d38400f",
+                    "label": "대체일정",
+                    "value": "*해당투어는 현지에서 결정하는 선택관광이 아니며, 여행 출발 전 예약시 투어 추가 원하시는 분에 한해 안내 됩니다"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/cf540ee2-be7c-48bc-b084-3b8f30998eed.jpg"
+        }
+    ],
+    "description_images": [],
+    "featured": false
+}

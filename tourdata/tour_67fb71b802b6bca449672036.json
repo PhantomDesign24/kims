@@ -1,0 +1,64 @@
+{
+    "tourReviews": [],
+    "_id": "67fb71b802b6bca449672036",
+    "imgs": [
+        "https:\/\/tourdbzone.b-cdn.net\/product\/2943cfa8-59c4-4f08-b460-87f272c1347d.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/3e3adf0e-74ad-4b9f-9901-774d39c8075e.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/c36dfc9d-76ce-4634-a425-858df1f18565.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/f4abb6ed-3112-49d9-a402-26bb94fe66d6.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/b08ad0c5-c2b0-414f-bf62-2531f6dca85d.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/dba19564-8671-44cf-937e-91f55fa9324f.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/3b94cf8c-f2b3-4833-9c7e-7fba2d3614c6.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/b9bb9e7c-254d-4cae-912e-acd68a55172d.jpg"
+    ],
+    "title": "[부산-저녁출발\/몽땅 모아봤다낭] #노팁 #노옵션 #4인출발 #바나힐 #골든브릿지 #로사미아 #망고도시락 #전신마사지 #바구니배 #한강유람선 #호이안 5일",
+    "price": 759000,
+    "price_k": 759000,
+    "price_b": 150000,
+    "category": [
+        "지방출발",
+        "동남아(부산출발)",
+        "다낭\/호이안"
+    ],
+    "transportation": [],
+    "meal": [
+        "반세오정식 : 쌀가루 반죽에 각종 채소, 고기, 해산물 등 속 재료를 얹고 반달 모양으로 접어 부쳐낸 음식이다"
+    ],
+    "tourism": [
+        "바나산국립공원+골든브릿지 : 바나산은 고산지대에 위치하고 있기 때문에 다낭보다 약 10~15도 정도 낮고, 날씨가 시원하거나 추울 수 있습니다. 기온이 낮을 때 입을 수 있는 가벼운 자켓을 준비하는 것이 좋습니다.",
+        "호이안 구시가지 : 유네스코 세계문화유산으로도 등록되어 있는 호이안은 15세기부터 19세기까지 번성한 국제 무역 도시로, 다양한 문화가 융합되었던 중요한 항구였습니다. 그 덕분에 오늘날까지도 다채로운 문화적 영향을 받은 건축물과 거리 풍경을 볼 수 있습니다.",
+        "한강유람선 : 시원한 바람을 맞으며 야경을 즐길 수 있는 유람선",
+        "바구니배(광주리배) : * 매너팁 별도",
+        "투본강 보트투어 : 베트남 중부 다낭 인근을 흐르는 주요한 강"
+    ],
+    "stay": [
+        "로사미아 다낭 : 또는 동급(디럭스룸) ※1순위 배정 호텔"
+    ],
+    "insurance": [
+        "해외 여행자보험(최대1억원\/DB손해보험)"
+    ],
+    "included_text": [
+        "[왕복항공권]",
+        "[TAX]",
+        "[일정표상의 숙박]",
+        "[일정표상의 식사]",
+        "[일정표상의 관광지 입장료]",
+        "[여행자 보험]",
+        "[전용차량]"
+    ],
+    "excluded_text": [
+        "[왕복항공권]",
+        "[TAX]",
+        "[일정표상의 숙박]",
+        "[일정표상의 식사]",
+        "[일정표상의 관광지 입장료]",
+        "[여행자 보험]",
+        "[전용차량]"
+    ],
+    "etcTour": [],
+    "description_images": [
+        "https:\/\/tourdbzone.b-cdn.net\/description\/a4fa2a19-843f-424d-9263-0aa7f026030b.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/ccf0cf2a-9eb9-4ac7-a1d1-a8de3319ec81.jpg"
+    ],
+    "featured": false
+}

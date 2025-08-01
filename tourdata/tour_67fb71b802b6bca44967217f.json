@@ -1,0 +1,176 @@
+{
+    "tourReviews": [],
+    "_id": "67fb71b802b6bca44967217f",
+    "imgs": [
+        "https:\/\/tourdbzone.b-cdn.net\/product\/fb22c072-029d-4aab-8366-d4a5e52326a5.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/71b2025b-e225-48b3-b3e2-5ac3b7b4dd14.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/4c52ee64-07a0-4804-a8e7-0ebd230c5816.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/25004983-1761-4999-8e42-fd242648bca4.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/b23145fd-de71-4198-aee1-727f57c2b609.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/274f6e38-e082-4dd2-84f1-010b25255f84.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/f5fa1084-37cb-4a95-84a6-5de73fe97b54.jpg"
+    ],
+    "title": "[#유유자적  #여유롭게즐기는 ] 포르투갈 완전 일주 10일(#낭만포르투#리스본#코스타노바#오비도스)",
+    "price": 2799000,
+    "price_k": 2799000,
+    "price_b": 0,
+    "category": [
+        "해외여행",
+        "유럽\/아프리카",
+        "스페인\/포르투갈\/모로코"
+    ],
+    "transportation": [],
+    "meal": [],
+    "tourism": [],
+    "stay": [],
+    "insurance": [
+        "1억원(KB손해보험가입)  \/ *여행기간동안만 적용\/연령별 차등적용, *11개월 이하, 81세 이상: 보험가입 제외, *1세~14세,70세~80세]질병사망 보험금 지급불가,  ※여행지에서 상해 또는 사고를 당했을 경우, 보험처리를 위해 증빙서류(병원진단서 또는 폴리스레포트(경찰경위서)를 현지에서 준비해오셔야 하는점 숙지하여주시기 바랍니다."
+    ],
+    "included_text": [
+        "[왕복항공권]터키힝공왕복[포르투IN-리스본OUT 최적의동선]",
+        "[유류할증료]유류할증료는 매달 변동가격이 적용되므로 변경 될 수 있습니다.",
+        "[제세공과금]",
+        "[TAX]",
+        "[일정표상의 숙박]2박업그레이드(4성급★★★★)",
+        "[일정표상의 식사]",
+        "[일정표상의 관광지 입장료]일정표에 포함된 관광지 입장료, 호텔, 차량, 식사 포함    (9대도시방문(3대자유시간(마드리드,세비야,바르셀로나)",
+        "[전용차량]전용버스(45인승) + 한국인 가이드",
+        "[여행자 보험]1억원(KB손해보험가입)  \/ *여행기간동안만 적용\/연령별 차등적용, *11개월 이하, 81세 이상: 보험가입 제외, *1세~14세,70세~80세]질병사망 보험금 지급불가,  ※여행지에서 상해 또는 사고를 당했을 경우, 보험처리를 위해 증빙서류(병원진단서 또는 폴리스레포트(경찰경위서)를 현지에서 준비해오셔야 하는점 숙지하여주시기 바랍니다."
+    ],
+    "excluded_text": [
+        "[왕복항공권]터키힝공왕복[포르투IN-리스본OUT 최적의동선]",
+        "[유류할증료]유류할증료는 매달 변동가격이 적용되므로 변경 될 수 있습니다.",
+        "[제세공과금]",
+        "[TAX]",
+        "[일정표상의 숙박]2박업그레이드(4성급★★★★)",
+        "[일정표상의 식사]",
+        "[일정표상의 관광지 입장료]일정표에 포함된 관광지 입장료, 호텔, 차량, 식사 포함    (9대도시방문(3대자유시간(마드리드,세비야,바르셀로나)",
+        "[전용차량]전용버스(45인승) + 한국인 가이드",
+        "[여행자 보험]1억원(KB손해보험가입)  \/ *여행기간동안만 적용\/연령별 차등적용, *11개월 이하, 81세 이상: 보험가입 제외, *1세~14세,70세~80세]질병사망 보험금 지급불가,  ※여행지에서 상해 또는 사고를 당했을 경우, 보험처리를 위해 증빙서류(병원진단서 또는 폴리스레포트(경찰경위서)를 현지에서 준비해오셔야 하는점 숙지하여주시기 바랍니다."
+    ],
+    "etcTour": [
+        {
+            "_id": "682e8c2ba34dcba21d386d4a",
+            "title": "리스본 툭툭이 투어",
+            "description": "리스본 툭툭이 투어",
+            "info_list": [
+                {
+                    "_id": "682e8c2ba34dcba21d386d4b",
+                    "label": "요금",
+                    "value": "성인 : 60유로 \/  아동 : 60유로 \/  유아 : 0유로"
+                },
+                {
+                    "_id": "682e8c2ba34dcba21d386d4c",
+                    "label": "소요시간",
+                    "value": "약 1시간"
+                },
+                {
+                    "_id": "682e8c2ba34dcba21d386d4d",
+                    "label": "대체일정",
+                    "value": "버스로 이동\/인솔자가 없는 단체는 전원 참여시 진행가능, 진행불가시 다음일정으로 이동합니다"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/05f37ad1-3079-463e-85d9-861270eab609.jpg"
+        },
+        {
+            "_id": "682e8c2ba34dcba21d386d4e",
+            "title": "파두 공연",
+            "description": "파두공연",
+            "info_list": [
+                {
+                    "_id": "682e8c2ba34dcba21d386d4f",
+                    "label": "요금",
+                    "value": "성인 : 80유로 \/  아동 : 80유로 \/  유아 : 0유로"
+                },
+                {
+                    "_id": "682e8c2ba34dcba21d386d50",
+                    "label": "소요시간",
+                    "value": "약1시간"
+                },
+                {
+                    "_id": "682e8c2ba34dcba21d386d51",
+                    "label": "대체일정",
+                    "value": "선택곤광 미참여시 호텔로 이동하여 휴식 합니다 (인솔자 동행)"
+                }
+            ],
+            "img": ""
+        },
+        {
+            "_id": "682e8c2ba34dcba21d386d52",
+            "title": "포르토 크루즈 투어",
+            "description": "포르토 크루즈 투어",
+            "info_list": [
+                {
+                    "_id": "682e8c2ba34dcba21d386d53",
+                    "label": "요금",
+                    "value": "성인 : 60유로 \/  아동 : 60유로 \/  유아 : 0유로"
+                },
+                {
+                    "_id": "682e8c2ba34dcba21d386d54",
+                    "label": "소요시간",
+                    "value": "약 45분소요"
+                },
+                {
+                    "_id": "682e8c2ba34dcba21d386d55",
+                    "label": "대체일정",
+                    "value": "선택관광 미참여시 자유시간으로 진행됩니다 (인솔자 동행)"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/5fed1e46-fded-43ef-a0e6-fed652cd55d9.jpg"
+        },
+        {
+            "_id": "682e8c2ba34dcba21d386d56",
+            "title": "포르투 전망대 케이블카",
+            "description": "포르투전망대케이블카",
+            "info_list": [
+                {
+                    "_id": "682e8c2ba34dcba21d386d57",
+                    "label": "요금",
+                    "value": "성인 : 30유로 \/  아동 : 30유로 \/  유아 : 0유로"
+                },
+                {
+                    "_id": "682e8c2ba34dcba21d386d58",
+                    "label": "소요시간",
+                    "value": "약15분"
+                },
+                {
+                    "_id": "682e8c2ba34dcba21d386d59",
+                    "label": "대체일정",
+                    "value": "선택관광 미참여시 자유시간으로 진행됩니다 (인솔자 동행)"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/a31fedb8-b93b-4926-8131-f41f6f2a74f5.jpg"
+        },
+        {
+            "_id": "682e8c2ba34dcba21d386d5a",
+            "title": "베나길 동굴 보트투어",
+            "description": "포르티망 항구에서 보트를 타고 아름다운 베나길 해안절벽과 동굴 관광",
+            "info_list": [
+                {
+                    "_id": "682e8c2ba34dcba21d386d5b",
+                    "label": "요금",
+                    "value": "성인 : 130유로 \/  아동 : 130유로 \/  유아 : 0유로"
+                },
+                {
+                    "_id": "682e8c2ba34dcba21d386d5c",
+                    "label": "소요시간",
+                    "value": "약 1시간 30분"
+                },
+                {
+                    "_id": "682e8c2ba34dcba21d386d5d",
+                    "label": "대체일정",
+                    "value": "미참여 시, 자유시간으로 진행됩니다. (인솔자\/가이드 미동행)"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/dcdb1c1f-746b-4d76-b73b-dff1a58c7707.jpg"
+        }
+    ],
+    "description_images": [
+        "https:\/\/tourdbzone.b-cdn.net\/description\/6356d761-109d-4052-aa38-1a96bfaa919f.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/2f476f4b-1ca7-4a3f-b8c0-d19707ae0c71.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/5065be5f-918b-4c0a-b555-0f3b5a5ebd3b.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/3ae91b3d-acd7-4669-a354-25580027277f.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/3bdc395d-5bca-4415-9182-ab34397646fd.jpg"
+    ],
+    "featured": false
+}

@@ -1,0 +1,79 @@
+{
+    "tourReviews": [],
+    "_id": "67fb71b802b6bca44967213b",
+    "imgs": [
+        "https:\/\/tourdbzone.b-cdn.net\/product\/c255c88c-b919-4d79-8250-c5849b866a81.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/4b560dee-7b06-4d52-841b-eeca93074407.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/8ed6d5a4-60e0-4a63-a33f-7be5c265607d.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/b8752c24-092e-409a-9783-bb899fd1ad83.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/c64a8b5e-bc05-4e32-bb6e-21fb35846242.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/8d49da81-70e3-4a3a-9397-1bc9b1e38220.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/776cb293-276d-4ac3-9a9a-4f7942b4f4f3.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/d467d7cc-29a3-48dd-8bda-5225bd7856d0.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/f38ae601-c8c9-4498-85f4-e12f917fe195.jpg"
+    ],
+    "title": "큐슈3일 #특급힐튼2연박#벳부효탄온천(미슐랭3스타)#나카스크루즈",
+    "price": 999000,
+    "price_k": 999000,
+    "price_b": 100000,
+    "category": [
+        "해외여행",
+        "일본",
+        "큐슈"
+    ],
+    "transportation": [],
+    "meal": [
+        "큐슈 특식  : 도반야끼 정식, 돈멘 정식, 프리미엄 힐튼 뷔페(조식)",
+        "큐슈 특식 : 큐슈 최대 번화가인 텐진에서 자유식(천엔지급)"
+    ],
+    "tourism": [
+        "벳부 효탄온천♨ : 일본 최대의 온천 마을 벳부 온천 체험 (약 2시간)",
+        "가마도 지옥 : 오이타현 벳푸 온천 중 한 곳",
+        "유노하나 유황재배지 : 명반온천지구의 전통유황재배지",
+        "긴린 호수 : 유후인의 상징 긴린호수",
+        "유후인 민예촌 거리 : 오이타현 중앙부에 자리 잡고 있는 작은 온천 마을",
+        "후쿠오카 타워 (외관관광) : 후쿠오카시 랜드마크",
+        "씨사이드 모모치 :  후쿠오카 타워의 북쪽에 펼쳐진 인공 해변 공원"
+    ],
+    "stay": [
+        "힐튼 후쿠오카 씨호크 또는 동급 (더블 또는 트윈 2인 1실) : 후쿠오카 특급호텔 기준 \/ 트윈 OR 더블룸 기준 (랜덤배정)"
+    ],
+    "insurance": [
+        "해외 여행자보험(최대1억원\/KB손해보험) \/ 89세 이상 및 해외여권 소유자 여행자 보험 가입 불가 (외국국적자의 경우, 거소증 또는 외국인 등록증이 있는 자는 여행자보험 가입 가능)"
+    ],
+    "included_text": [
+        "[왕복항공권]",
+        "[TAX]",
+        "[제세공과금]",
+        "[현지공항세]",
+        "[인천공항세]",
+        "[유류할증료]",
+        "[일정표상의 숙박]2인1실 기준 (※ 3인1실 가능)",
+        "[일정표상의 식사]",
+        "[일정표상의 관광지 입장료]",
+        "[여행자 보험]해외 여행자보험(최대1억원\/KB손해보험) \/ 89세 이상 및 해외여권 소유자 여행자 보험 가입 불가 (외국국적자의 경우, 거소증 또는 외국인 등록증이 있는 자는 여행자보험 가입 가능)",
+        "[전용차량]"
+    ],
+    "excluded_text": [
+        "[왕복항공권]",
+        "[TAX]",
+        "[제세공과금]",
+        "[현지공항세]",
+        "[인천공항세]",
+        "[유류할증료]",
+        "[일정표상의 숙박]2인1실 기준 (※ 3인1실 가능)",
+        "[일정표상의 식사]",
+        "[일정표상의 관광지 입장료]",
+        "[여행자 보험]해외 여행자보험(최대1억원\/KB손해보험) \/ 89세 이상 및 해외여권 소유자 여행자 보험 가입 불가 (외국국적자의 경우, 거소증 또는 외국인 등록증이 있는 자는 여행자보험 가입 가능)",
+        "[전용차량]"
+    ],
+    "etcTour": [],
+    "description_images": [
+        "https:\/\/tourdbzone.b-cdn.net\/description\/8263f33d-0a76-47b0-b82f-fffa192f8c05.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/df0e1b35-95c2-475f-b6e0-4efd550afba6.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/ee44f56f-c4df-419b-8ca0-75d99168bbb8.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/61339e40-4cb4-4be2-9b16-2546e978d94c.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/cedd681d-e91c-4439-8892-bcbf0ed20b01.jpg"
+    ],
+    "featured": false
+}

@@ -1,0 +1,125 @@
+{
+    "tourReviews": [],
+    "_id": "67fb71b802b6bca4496721aa",
+    "imgs": [
+        "https:\/\/tourdbzone.b-cdn.net\/product\/9b24267c-e91e-44fe-9838-10e34238ae57.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/162ff565-cdff-4b16-8e12-884acbbc1ada.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/f89ffa2d-d30c-43cd-9a04-376e95c30874.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/a280a2ce-1517-4fe8-aa71-5aabb8045b52.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/abeb970e-fa91-4d94-a6a1-28f2c8bbf99a.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/75215385-861f-471f-871e-232e7006bb44.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/e35d7d11-faee-499f-8b24-987ba01efaf6.jpg"
+    ],
+    "title": "[ 싱가포르\/4인출발확정 ] OZ #노쇼핑+자유일정포함 5일#특급호텔",
+    "price": 1359000,
+    "price_k": 1359000,
+    "price_b": 150000,
+    "category": [
+        "해외여행",
+        "동남아",
+        "싱가포르"
+    ],
+    "transportation": [],
+    "meal": [],
+    "tourism": [],
+    "stay": [],
+    "insurance": [
+        "해외 여행자보험(최대1억원)"
+    ],
+    "included_text": [
+        "[왕복항공권]",
+        "[유류할증료]유류할증료는 국제 유가 및 IATA국제항공수송협회의 공시 환율에 따라 변동 될 수 있음.   &nbsp;변동에 따라 추가요금이 발생될 수 있으며, 추가요금 발생의 경우 해피콜시 안내드립니다.",
+        "[TAX]",
+        "[일정표상의 숙박]2인1실 기준",
+        "[일정표상의 식사]",
+        "[일정표상의 관광지 입장료]",
+        "[전용차량]",
+        "[여행자 보험]KB 손해보험"
+    ],
+    "excluded_text": [
+        "[왕복항공권]",
+        "[유류할증료]유류할증료는 국제 유가 및 IATA국제항공수송협회의 공시 환율에 따라 변동 될 수 있음.   &nbsp;변동에 따라 추가요금이 발생될 수 있으며, 추가요금 발생의 경우 해피콜시 안내드립니다.",
+        "[TAX]",
+        "[일정표상의 숙박]2인1실 기준",
+        "[일정표상의 식사]",
+        "[일정표상의 관광지 입장료]",
+        "[전용차량]",
+        "[여행자 보험]KB 손해보험"
+    ],
+    "etcTour": [
+        {
+            "_id": "682e8c18a34dcba21d386432",
+            "title": "디스커버리 싱가포르A",
+            "description": "스카이파크전망대+오픈탑버스+리버보트",
+            "info_list": [
+                {
+                    "_id": "682e8c18a34dcba21d386433",
+                    "label": "요금",
+                    "value": "성인 : 140USD \/  아동 : 140USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8c18a34dcba21d386434",
+                    "label": "소요시간",
+                    "value": "120분"
+                },
+                {
+                    "_id": "682e8c18a34dcba21d386435",
+                    "label": "대체일정",
+                    "value": "대체일정 따로 없음 \/ 가이드 안내에 따라 지정장소 대기"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/531dda64-bebe-4191-9347-cb331907ca8f.jpg"
+        },
+        {
+            "_id": "682e8c18a34dcba21d386436",
+            "title": "디스커버리 싱가포르B",
+            "description": "스카이파크전망대+오픈탑버스+리버보트+발마사지30분",
+            "info_list": [
+                {
+                    "_id": "682e8c18a34dcba21d386437",
+                    "label": "요금",
+                    "value": "성인 : 180USD \/  아동 : 180USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8c18a34dcba21d386438",
+                    "label": "소요시간",
+                    "value": "150분"
+                },
+                {
+                    "_id": "682e8c18a34dcba21d386439",
+                    "label": "대체일정",
+                    "value": "대체일정 따로 없음 \/ 가이드 안내에 따라 지정장소 대기"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/da308220-6466-4fa1-ae85-dfd05cbd7477.jpg"
+        },
+        {
+            "_id": "682e8c18a34dcba21d38643a",
+            "title": "디스커버리 싱가포르C",
+            "description": "스카이파크전망대+오픈탑버스+리버보트+발마사지 30분+플라이어",
+            "info_list": [
+                {
+                    "_id": "682e8c18a34dcba21d38643b",
+                    "label": "요금",
+                    "value": "성인 : 240USD \/  아동 : 240USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8c18a34dcba21d38643c",
+                    "label": "소요시간",
+                    "value": "185분"
+                },
+                {
+                    "_id": "682e8c18a34dcba21d38643d",
+                    "label": "대체일정",
+                    "value": "대체일정 따로 없음 \/ 가이드 안내에 따라 지정장소 대기"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/2c1b2871-19ed-46a6-aa33-19e3b675d07d.jpg"
+        }
+    ],
+    "description_images": [
+        "https:\/\/tourdbzone.b-cdn.net\/description\/a5ee4197-ff5e-4e65-94ee-70505ffb5aca.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/f77995fe-9fec-47b8-a4d9-8cd05d81f240.jpg"
+    ],
+    "featured": false
+}

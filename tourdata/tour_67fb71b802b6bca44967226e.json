@@ -1,0 +1,73 @@
+{
+    "tourReviews": [],
+    "_id": "67fb71b802b6bca44967226e",
+    "imgs": [
+        "https:\/\/tourdbzone.b-cdn.net\/product\/b4c699e1-9bec-47a4-8e9d-6497f0f9f52f.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/3556bcd7-5c2b-4b4e-9371-118acffee23a.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/255effb2-da55-4471-ad7f-6e48396defd8.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/16a0e130-5613-430b-9413-edac9dbf6382.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/4a6d214b-a81e-447b-bb82-671190059563.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/e4c4081a-be28-427e-a43c-71e497ed45f3.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/a3c22db6-5657-4225-ab74-74b39fcce479.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/efaf303f-1647-4d96-bb16-4d14e85dd46f.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/69e5de66-5ce3-4f4b-b124-aaad61c56b97.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/1ef3ab3c-8821-4afa-bcf9-4a845114ae34.jpg"
+    ],
+    "title": "[2박3일][대한항공 연합] 🚢마라도+우도#노팁노옵션 #전일정 식사포함",
+    "price": 579000,
+    "price_k": 579000,
+    "price_b": 0,
+    "category": [
+        "국내여행",
+        "제주 패키지여행",
+        "2박 3일 패키지"
+    ],
+    "transportation": [
+        "김포-제주 대한항공 왕복 : 항공 시간은 예정 시간으로, ±1~2시간 정도 변경될 수 있습니다.",
+        "2주전 그룹석 마감 : 출발일 2주전 단체 항공권 마감으로, 마감 후 예약시 항공료 차액이 발행할 수 있습니다.",
+        "김포-제주 왕복 대한 항공 : 김포 출발 13~14시대 - 제주출발 12~14시대"
+    ],
+    "meal": [
+        "전복해물뚝배기 : 제주의 신선한 해산물이 듬뿍 들어간 전복해물뚝배기",
+        "보말미역국정식 : 보말미역국정식",
+        "제주 흑돼지 구이 : 제주 바다를 바라보며 즐기는 흑돼지 무한리필",
+        "토종돼지불고기+좁쌀막걸리 : 불고기와 막걸리의 안성맞춤 조합",
+        "갈치조림+옥돔구이 : 제주산 갈치와 옥돔구이"
+    ],
+    "tourism": [
+        "아이바가든 : 애월에 위치한 실내 미디어아트 전시관.",
+        "마라도 : 한국 최남단 섬",
+        "우도 : 제주여행 1순위",
+        "카멜리아 힐 : 제주의 아름다운 꽃밭에서 인생샷 건지기!",
+        "도두동 무지개 해안도로 : 파란 제주 하늘과 그 아래로 끝없이 펼쳐진 수평선을 마주할 수 있는 해안도로"
+    ],
+    "stay": [
+        "관광호텔(퍼시픽,펄리호텔,해마호텔  등 동급) : 최종 확정호텔은 출발 2-3일전 별도로 안내드립니다."
+    ],
+    "insurance": [
+        "여행자보험이 적용되지 않는 상품입니다."
+    ],
+    "included_text": [
+        "[왕복항공권]김포-제주 대한항공 왕복",
+        "[일정표상의 식사]조식2회,중식2회,석식3회",
+        "[일정표상의 숙박]관광호텔 또는 동급",
+        "[일정표상의 관광지 입장료]",
+        "[가이드\/기사 팁]",
+        "[선택관광 비용]"
+    ],
+    "excluded_text": [
+        "[왕복항공권]김포-제주 대한항공 왕복",
+        "[일정표상의 식사]조식2회,중식2회,석식3회",
+        "[일정표상의 숙박]관광호텔 또는 동급",
+        "[일정표상의 관광지 입장료]",
+        "[가이드\/기사 팁]",
+        "[선택관광 비용]"
+    ],
+    "etcTour": [],
+    "description_images": [
+        "https:\/\/tourdbzone.b-cdn.net\/description\/32e8e5b6-025f-4f0a-ab77-4d2f705fa233.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/757d6c2d-3976-465b-bb92-517bb4461dfd.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/16624678-5709-4734-8c69-263f457fb9c2.jpg"
+    ],
+    "featured": false
+}

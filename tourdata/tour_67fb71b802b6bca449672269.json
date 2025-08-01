@@ -1,0 +1,111 @@
+{
+    "tourReviews": [],
+    "_id": "67fb71b802b6bca449672269",
+    "imgs": [
+        "https:\/\/tourdbzone.b-cdn.net\/product\/ea7ced4c-53e4-452e-adc5-a7e322c12bc5.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/798b9d14-7cc4-4c90-ba08-d3308c1d56f6.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/25fa768c-2115-4d92-b3d5-10a3fcb9ec41.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/8141417f-3333-4c8b-a2b5-247befcb105d.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/f33fcf09-f852-4b83-88bd-a27a2ec852e6.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/3895274c-6d1c-44fe-b549-a3bd68bb8771.jpg"
+    ],
+    "title": "[2박3일]제주 한바퀴_힐링제주✨우도유람선🚤+교래 자연휴양림",
+    "price": 432000,
+    "price_k": 432000,
+    "price_b": 0,
+    "category": [
+        "국내여행",
+        "제주 패키지여행",
+        "2박 3일 패키지"
+    ],
+    "transportation": [
+        "김포-제주 왕복 이스타 항공 : ※항공 시간은 예정 시간으로, ±1~2시간 정도 변경될 수 있습니다.",
+        "2주전 그룹석 마감 : 출발일 2주전 단체 항공권 마감으로, 마감 후 예약시 항공료 차액이 발행할 수 있습니다.",
+        "이용공항\/인적사항 전달 필수 : 항공예약을 위한 신분증상의 성함,생년월일,성별을 정확히 전달해주세요."
+    ],
+    "meal": [],
+    "tourism": [
+        "광치기해변(유채꽃) : 유채꽃을 구경하기 좋은 해변가",
+        "카멜리아 힐 : 제주의 아름다운 꽃밭에서 인생샷 건지기!",
+        "우도유람선(성산포유람선) : 바다위에서 바라보고 즐기는 우도, 성산일출봉의 비경",
+        "한라수목원 : 제주의 자생수종과 아열대 식물이 전시되어 있는 수목원",
+        "새별오름 : 오름지대 중에서 으뜸가는 서부의 대표 오름",
+        "자연인 제주족욕체험&월평꽃시장 : 수백가지 다양한 꽃들과 즐기는 아늑하고 편안한 족욕."
+    ],
+    "stay": [
+        "관광호텔(라관광호텔 또는 동급) : 최종 확정호텔은 출발 2-3일전 별도로 안내드립니다.",
+        "이화호텔 : 제주공항에서 가까운 위치에 자리잡은 관광호텔",
+        "펄리호텔  : 제주시내에 위치한 아늑한 3성급 호텔"
+    ],
+    "insurance": [
+        "여행자보험이 적용되지 않는 상품입니다."
+    ],
+    "included_text": [
+        "[왕복항공권]김포-제주 이스타항공 왕복",
+        "[일정표상의 식사]조식2회,중식2회,석식1회",
+        "[일정표상의 숙박]관광호텔급 또는 동급",
+        "[일정표상의 관광지 입장료]"
+    ],
+    "excluded_text": [
+        "[왕복항공권]김포-제주 이스타항공 왕복",
+        "[일정표상의 식사]조식2회,중식2회,석식1회",
+        "[일정표상의 숙박]관광호텔급 또는 동급",
+        "[일정표상의 관광지 입장료]"
+    ],
+    "etcTour": [
+        {
+            "_id": "682e8c18a34dcba21d38659e",
+            "title": "더마파크 OR 아트서커스",
+            "description": "더마파크 OR 아트서커스 中 택 1",
+            "info_list": [
+                {
+                    "_id": "682e8c18a34dcba21d38659f",
+                    "label": "요금",
+                    "value": "성인 : 25,000KRW \/  아동 : 25,000KRW \/  유아 : 0KRW"
+                },
+                {
+                    "_id": "682e8c18a34dcba21d3865a0",
+                    "label": "소요시간",
+                    "value": ""
+                },
+                {
+                    "_id": "682e8c18a34dcba21d3865a1",
+                    "label": "대체일정",
+                    "value": ""
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/871b575f-3efc-43cb-8b95-03204071597a.jpg"
+        },
+        {
+            "_id": "682e8c18a34dcba21d3865a2",
+            "title": "스카이워터쇼",
+            "description": "화려한 공중 퍼포먼스 그리고 코믹하고 멋진 다이빙 쇼를 동시에 선보이고 있으며 관객과 함께 호흡하며 즐길 수 있는 공연",
+            "info_list": [
+                {
+                    "_id": "682e8c18a34dcba21d3865a3",
+                    "label": "요금",
+                    "value": "성인 : 27,000KRW \/  아동 : 27,000KRW \/  유아 : 0KRW"
+                },
+                {
+                    "_id": "682e8c18a34dcba21d3865a4",
+                    "label": "소요시간",
+                    "value": ""
+                },
+                {
+                    "_id": "682e8c18a34dcba21d3865a5",
+                    "label": "대체일정",
+                    "value": "없음"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/c3ec54bc-b12c-4763-8c3a-fc2d0c339c42.jpg"
+        }
+    ],
+    "description_images": [
+        "https:\/\/tourdbzone.b-cdn.net\/description\/c5db70f6-82b3-4dbd-b489-d8cfa07ffc7d.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/cd3297f1-a3ba-4c94-a6be-7ef69cdfa7cd.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/2bd56d49-ec14-4d28-aa08-fb004017e28c.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/59de36a2-4495-4bc0-84ff-8a4a1d9a915a.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/51e82aef-e19c-4181-92b4-b82853a1c36a.jpg"
+    ],
+    "featured": false
+}

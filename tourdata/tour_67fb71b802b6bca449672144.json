@@ -1,0 +1,73 @@
+{
+    "tourReviews": [],
+    "_id": "67fb71b802b6bca449672144",
+    "imgs": [
+        "https:\/\/tourdbzone.b-cdn.net\/product\/b11abc72-5978-4d3c-868c-5c808eab0f31.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/d1ff633b-e9d1-4e5a-92fe-a785d68986e3.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/c4298ece-b136-424f-aa0a-8aad39c55f10.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/dd69c1a7-6881-45c6-b452-f38d143aa548.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/39aa3587-5ea0-4e95-b045-f90342a0b25c.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/95972649-0346-4006-9b34-18270aaf9dd7.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/cdb4a407-f5bc-484d-95b0-627fe6d38112.jpg"
+    ],
+    "title": "대마도2일 #이즈하라#미우다하마#팔만궁신사#만관교",
+    "price": 299000,
+    "price_k": 299000,
+    "price_b": 80000,
+    "category": [
+        "해외여행",
+        "일본",
+        "대마도"
+    ],
+    "transportation": [
+        "니나호 : 부산 <-> 대마도 (니나호 이용)"
+    ],
+    "meal": [],
+    "tourism": [
+        "금석성 : 가네이시성(금석성)",
+        "덕혜옹주결혼 봉축기념비 : 덕혜옹주 결혼봉축기념비",
+        "만관교 : 쓰시마 남쪽 북쪽 섬을 연결하는 다리",
+        "미우다해수욕장 : 애매랄드 빛 바다",
+        "슈시강 편백나무길 : 히노끼와 스기목으로 만들어진 숲길",
+        "팔번궁 신사 : 대마도를 대표하는 신사",
+        "조선통신사 상륙기념비 : 조선통신사 상륙기념비",
+        "나카라이토스이기념관 : 춘향전‘ 및 다수의 한국 소설을 최초로 번역한 나카라이토스이기념관",
+        "대마도 사무라이거리 및 방화벽 : 대마도 막부시대의 무사 저택이 있던 사무라이거리 및 방화벽",
+        "한국전망대 : 대마도 최북단의 와니우라의 한국전망대",
+        "와타즈미 신사(차창관광) : 용궁전설이 내려오는 바다신을 모시는 와타즈미 신사",
+        "신화의 마을 자연공원 : 일본식 정원과 전통 가옥구조를 즐길수 있는 공원"
+    ],
+    "stay": [
+        "대아호텔 또는 동급 : 호텔은 출발2~3일전 확정되며 최종안내문자를 통해 안내드립니다."
+    ],
+    "insurance": [
+        "해외 여행자보험(최대1억원\/KB손해보험)"
+    ],
+    "included_text": [
+        "[왕복 선박]일정표 상 왕복선박",
+        "[TAX]부두세&amp;유류세",
+        "[유류할증료]예약 당시 기준 유류할증료",
+        "[여행자 보험]KB손해보험(최대1억원)",
+        "[일정표상의 식사]일정표 상 기재된 식사",
+        "[일정표상의 숙박]3~4인실 기준",
+        "[일정표상의 관광지 입장료]일정표 상 기재된 관광지 입장료",
+        "[전용차량]행사인원에 맞춰 배정"
+    ],
+    "excluded_text": [
+        "[왕복 선박]일정표 상 왕복선박",
+        "[TAX]부두세&amp;유류세",
+        "[유류할증료]예약 당시 기준 유류할증료",
+        "[여행자 보험]KB손해보험(최대1억원)",
+        "[일정표상의 식사]일정표 상 기재된 식사",
+        "[일정표상의 숙박]3~4인실 기준",
+        "[일정표상의 관광지 입장료]일정표 상 기재된 관광지 입장료",
+        "[전용차량]행사인원에 맞춰 배정"
+    ],
+    "etcTour": [],
+    "description_images": [
+        "https:\/\/tourdbzone.b-cdn.net\/description\/6d1edf19-676f-4943-a177-117e754a5ecd.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/9d8b28ed-9a76-468c-b486-c31ecf33f896.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/a3e78ba1-d96b-4781-ad4e-74fe72d02589.jpg"
+    ],
+    "featured": false
+}

@@ -1,0 +1,161 @@
+{
+    "_id": "67fb71b802b6bca449671f46",
+    "imgs": [
+        "https:\/\/tourdbzone.b-cdn.net\/product\/e1d82f75-6719-4d0c-b660-c9c030cee140.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/2bf5bbc1-d27d-4202-a238-7168cde3ea0d.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/22542fb0-bb38-4432-bd89-1f73e5539952.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/590a93e9-3c9d-4ae0-8e0f-70dc58554648.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/c1872a4a-eedb-48ca-9311-a6f9067440a2.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/83cdac6c-0bda-4963-86dc-a821af0dba1b.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/da3e13e9-8721-43be-8896-d032b041bf7b.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/5ba0fd80-d15e-439b-82fd-89c9fcde13cc.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/5e44aaf4-045a-4e0b-82c1-a3471346157c.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/436adb04-5b34-4fde-a90b-f0ce209e70b4.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/02b19aa7-a6c7-4fb4-b134-3035eea3452f.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/800073ca-9508-4233-914b-e86e42ede09e.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/18bf1ccb-78b2-41c9-be05-0f8d85ffe761.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/f63f43f1-9534-412d-b361-511d93f97c61.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/903e4554-52d5-46ee-9072-26f22dc95050.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/a437d909-c177-459a-a2a2-86aeefbed2f5.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/9a19961b-38e6-4f8a-898a-b7d32815fdd1.jpg"
+    ],
+    "title": "[프라하(#체스키)+비엔나+부다페스트 9일] #반자유#공항픽업#가이드투어",
+    "price": 3090000,
+    "price_k": 2770000,
+    "price_b": 0,
+    "category": [
+        "자유여행",
+        "유럽",
+        "동유럽\/발칸"
+    ],
+    "transportation": [
+        "🛫 대한항공 : 실시간 항공 예약으로 기본운임 마감시 변동될수 있으며, 리턴 변경 및 일정 추가 가능 합니다."
+    ],
+    "meal": [],
+    "tourism": [
+        "🚩 프라하 시내 오전 투어[프라하 성 내부 입장]  : 핵심 관광지에서 골목 구석구석까지 전문 가이드와 함께하는 투어",
+        "🚍 체스키 크롬노프 투어 : 체코 여행의 필수 코스! 중세의 모습을 가장 잘 간직하고 있는 동화 속 마을",
+        "✨ 부다페스트 야경 투어 : 아름다운 야경을 편하게 차량으로 즐길 수 있는 투어"
+    ],
+    "stay": [
+        "🏰 준급호텔 : 전 일정 시내중심, 교통 편리한 위치의 호텔로 안내드립니다."
+    ],
+    "insurance": [
+        "해외 여행자보험(최대1억원\/KB손해보험)"
+    ],
+    "included_text": [
+        "[왕복항공권] 왕복 국제선 항공권 및 텍스",
+        "[일정표상의 숙박] 전 일정 시내중심 준급호텔 숙박",
+        "[일정표상의 식사] 전 일정 호텔 조식 서비스",
+        "[중간구간 교통] 프라하-비엔나-부다페스트 이동 열차티켓(2등석)",
+        "[공항\/숙소 픽업] 프라하 공항 - 호텔 전용차량 픽업 서비스(편도,1회)",
+        "[자유일정 시 가이드 서비스] 프라하 시내투어(오전), 체스키크롬로프투어, 부다페스트 시내 야경투어",
+        "[여행자 보험]"
+    ],
+    "excluded_text": [
+        "[왕복항공권] 왕복 국제선 항공권 및 텍스",
+        "[일정표상의 숙박] 전 일정 시내중심 준급호텔 숙박",
+        "[일정표상의 식사] 전 일정 호텔 조식 서비스",
+        "[중간구간 교통] 프라하-비엔나-부다페스트 이동 열차티켓(2등석)",
+        "[공항\/숙소 픽업] 프라하 공항 - 호텔 전용차량 픽업 서비스(편도,1회)",
+        "[자유일정 시 가이드 서비스] 프라하 시내투어(오전), 체스키크롬로프투어, 부다페스트 시내 야경투어",
+        "[여행자 보험]"
+    ],
+    "etcTour": [
+        {
+            "_id": "682e8baba34dcba21d383e32",
+            "title": "프라하 블타바강 유람선티켓",
+            "description": "블타바 강을 따라 약 50분간 프라하의 멋진 풍경을 크루즈로 즐겨보세요.",
+            "info_list": [
+                {
+                    "_id": "682e8baba34dcba21d383e33",
+                    "label": "요금",
+                    "value": "성인 : 27,000KRW \/  아동 : 27,000KRW \/  유아 : 0KRW"
+                },
+                {
+                    "_id": "682e8baba34dcba21d383e34",
+                    "label": "소요시간",
+                    "value": "약 50분"
+                },
+                {
+                    "_id": "682e8baba34dcba21d383e35",
+                    "label": "대체일정",
+                    "value": ""
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/3190e3c6-7552-4f12-bdba-54d17a3c1186.jpg"
+        },
+        {
+            "_id": "682e8baba34dcba21d383e36",
+            "title": "비엔나 시내 전일투어",
+            "description": "고전과 낭만의 중심이었던 비엔나를 여행하는 하루알찬코스",
+            "info_list": [
+                {
+                    "_id": "682e8baba34dcba21d383e37",
+                    "label": "요금",
+                    "value": "성인 : 90,000KRW \/  아동 : 90,000KRW \/  유아 : 0KRW"
+                },
+                {
+                    "_id": "682e8baba34dcba21d383e38",
+                    "label": "소요시간",
+                    "value": "약 8시간"
+                },
+                {
+                    "_id": "682e8baba34dcba21d383e39",
+                    "label": "대체일정",
+                    "value": ""
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/a943e1d6-96fe-4449-9001-aba5c7c0036a.jpg"
+        },
+        {
+            "_id": "682e8baba34dcba21d383e3a",
+            "title": "독일 드레스덴&작센 스위스 투어",
+            "description": "독일의 피렌체라 불리는 드레스덴과 아름다운 경관을 자랑하는 작센스위스까지 둘러보는 투어",
+            "info_list": [
+                {
+                    "_id": "682e8baba34dcba21d383e3b",
+                    "label": "요금",
+                    "value": "성인 : 80,000KRW \/  아동 : 80,000KRW \/  유아 : 0KRW"
+                },
+                {
+                    "_id": "682e8baba34dcba21d383e3c",
+                    "label": "소요시간",
+                    "value": "약 10시간"
+                },
+                {
+                    "_id": "682e8baba34dcba21d383e3d",
+                    "label": "대체일정",
+                    "value": ""
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/8dafce80-66b6-44fe-a794-326685d83869.jpg"
+        },
+        {
+            "_id": "682e8baba34dcba21d383e3e",
+            "title": "프라하 야경투어",
+            "description": "유럽 3대 야경, 아름다운 프라하의 밤으로 떠나는 여행",
+            "info_list": [
+                {
+                    "_id": "682e8baba34dcba21d383e3f",
+                    "label": "요금",
+                    "value": "성인 : 30,000KRW \/  아동 : 30,000KRW \/  유아 : 0KRW"
+                },
+                {
+                    "_id": "682e8baba34dcba21d383e40",
+                    "label": "소요시간",
+                    "value": "약 2시간"
+                },
+                {
+                    "_id": "682e8baba34dcba21d383e41",
+                    "label": "대체일정",
+                    "value": ""
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/94458d98-2a3a-4ff7-afae-f2fa71aa1bd5.jpg"
+        }
+    ],
+    "description_images": [],
+    "featured": false,
+    "tourReviews": []
+}

@@ -1,0 +1,55 @@
+{
+    "tourReviews": [],
+    "_id": "67fb71b802b6bca449672000",
+    "imgs": [
+        "https:\/\/tourdbzone.b-cdn.net\/product\/b54d805d-96ce-44fc-a77e-3f19970bb386.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/bd3f8bc4-fb8b-470d-9827-ffa6f04eedce.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/4bbe6aed-f2a7-495a-b2bc-b2b6f9761908.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/b5091374-3f97-4112-897d-edbdb8c3ff1f.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/5cf4bc58-3440-419c-af82-322338224789.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/e30b617f-a486-4d59-ac7e-0163e3f22aec.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/cabce52a-7e9b-4a2f-9668-db9fb11dcfb8.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/855802d6-6a35-41cb-b3e3-0b3f546dcc42.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/37cce14b-4b14-4f91-bbc2-ead9de5ded78.jpg"
+    ],
+    "title": "몰디브 비치빌라 2박 + 워터풀빌라 3박_A.I올인클루시브포함_ (*국제선 항공 미포함)",
+    "price": 4280000,
+    "price_k": 0,
+    "price_b": 0,
+    "category": [
+        "허니문",
+        "몰디브",
+        "수상비행기"
+    ],
+    "transportation": [
+        "항공미포함(항공불포함) : 인천 ↔ 몰디브 왕복 국제선 항공 불포함",
+        "몰디브 트랜스퍼 포함 : 몰디브 말레 ↔리조트 트랜스퍼 포함"
+    ],
+    "meal": [
+        "몰디브 올인클루시브 (AI) : 투숙기간 내, 조\/중\/석식 및 음\/주료 무제한 제공 (포함사항별도안내)"
+    ],
+    "tourism": [
+        "몰디브 전일 자유일정 : 몰디브 전일 자유일정"
+    ],
+    "stay": [
+        "아웃리거 마푸시바루 : 아웃리거 마푸시바루"
+    ],
+    "insurance": [
+        "해외 여행자보험(최대1억원\/KB손해보험)"
+    ],
+    "included_text": [
+        "[일정표상의 숙박]아웃리거 마푸시바루 리조트 (비치빌라 +워터풀빌라 )",
+        "[공항\/숙소 픽업]몰디브공항 ↔ 리조트 트랜스퍼 포함",
+        "[여행자 보험]해외 여행자보험(최대1억원\/KB손해보험)",
+        "[일정표상의 식사]A.I (올인클루시브포함)"
+    ],
+    "excluded_text": [
+        "[일정표상의 숙박]아웃리거 마푸시바루 리조트 (비치빌라 +워터풀빌라 )",
+        "[공항\/숙소 픽업]몰디브공항 ↔ 리조트 트랜스퍼 포함",
+        "[여행자 보험]해외 여행자보험(최대1억원\/KB손해보험)",
+        "[일정표상의 식사]A.I (올인클루시브포함)"
+    ],
+    "etcTour": [],
+    "description_images": [],
+    "featured": false
+}

@@ -1,0 +1,86 @@
+{
+    "tourReviews": [],
+    "_id": "67fb71b802b6bca449671f3b",
+    "imgs": [
+        "https:\/\/tourdbzone.b-cdn.net\/product\/7a5e7d51-b7a6-40fe-b9e0-90a27366645d.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/ef6ba058-09ba-4701-b270-d12bbc7cc836.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/9bbfc3c9-948c-4214-b19a-2e6365ce9d75.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/ee35fc69-c48b-4f35-af60-2dfe05585da9.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/fe98c234-fcb2-45b5-8d08-e91651500402.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/42b8f7fe-18e1-4a8f-8cc2-0880b159e5ce.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/3ef9da03-22e2-4121-afe2-048ac2ef9520.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/367a572f-8096-44c9-bfce-08a4cae57b3e.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/f68166d8-cd4b-4001-bacd-6cb2597ea062.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/d075d488-d4e3-4954-9db3-e06d3d85db2e.jpg"
+    ],
+    "title": "[이태리+스위스 8일] #반자유 #공항픽업 #가이드투어",
+    "price": 2930000,
+    "price_k": 2730000,
+    "price_b": 0,
+    "category": [
+        "자유여행",
+        "유럽",
+        "이탈리아"
+    ],
+    "transportation": [
+        "🛫 유럽 항공권 : 실시간 항공 예약으로 기본운임 마감시 변동될수 있으며, 리턴 변경 및 추가 가능 합니다."
+    ],
+    "meal": [],
+    "tourism": [
+        "🎨 바티칸 반일 투어 : 바티칸의 문화와 역사 종교에 대한 재밌고 쉬운 설명으로 부담없이 즐길 수 있는 투어",
+        "✨ 로마 야경 투어 : 아름다운 빛을 따라 걸으며 찬란했던 과거 로마의 흔적을 느껴볼 수 있는 야간 투어"
+    ],
+    "stay": [
+        "🏰 준특급(일급), 준급호텔 : 전 일정 시내중심, 조식 포함, 가성비 좋은 호텔로 진행 됩니다."
+    ],
+    "insurance": [
+        "해외 여행자보험(최대1억원\/KB손해보험)"
+    ],
+    "included_text": [
+        "[왕복항공권]및 유류할증료, 항공TAX",
+        "[일정표상의 숙박] 전 일정 시내중심 준급,준특급 호텔 숙박",
+        "[일정표상의 식사] 전 일정 호텔 조식 서비스",
+        "[공항\/숙소 픽업] 로마 호텔 - 공항 전용차량 샌딩 서비스(편도,1회)",
+        "[중간구간 교통] 취리히공항-인터라켄-베니스-로마 이동 열차티켓(2등석)",
+        "[자유일정 시 가이드 서비스] 로마 바티칸+시내야경 전문 가이드투어",
+        "[기타 관광 비용] 스위스 융프라우요흐 산악열차 할인쿠폰",
+        "[여행자 보험]"
+    ],
+    "excluded_text": [
+        "[왕복항공권]및 유류할증료, 항공TAX",
+        "[일정표상의 숙박] 전 일정 시내중심 준급,준특급 호텔 숙박",
+        "[일정표상의 식사] 전 일정 호텔 조식 서비스",
+        "[공항\/숙소 픽업] 로마 호텔 - 공항 전용차량 샌딩 서비스(편도,1회)",
+        "[중간구간 교통] 취리히공항-인터라켄-베니스-로마 이동 열차티켓(2등석)",
+        "[자유일정 시 가이드 서비스] 로마 바티칸+시내야경 전문 가이드투어",
+        "[기타 관광 비용] 스위스 융프라우요흐 산악열차 할인쿠폰",
+        "[여행자 보험]"
+    ],
+    "etcTour": [
+        {
+            "_id": "682e8baba34dcba21d383e7a",
+            "title": "이탈리아 남부투어",
+            "description": "폼페이, 소렌토 전경, 아말피 코스트, 포지타노까지 이태리 남부의 핵심 코스를 당일로 돌아볼 수 있는 투어",
+            "info_list": [
+                {
+                    "_id": "682e8baba34dcba21d383e7b",
+                    "label": "요금",
+                    "value": "성인 : 150,000KRW \/  아동 : 150,000KRW \/  유아 : 0KRW"
+                },
+                {
+                    "_id": "682e8baba34dcba21d383e7c",
+                    "label": "소요시간",
+                    "value": "약 15시간"
+                },
+                {
+                    "_id": "682e8baba34dcba21d383e7d",
+                    "label": "대체일정",
+                    "value": "*해당투어는 현지에서 결정하는 선택관광이 아니며, 여행 출발 전 예약시 투어 추가 원하시는 분에 한해 안내 됩니다"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/4f1403bd-aaac-4ae4-aa2b-4e47a96f847c.jpg"
+        }
+    ],
+    "description_images": [],
+    "featured": false
+}

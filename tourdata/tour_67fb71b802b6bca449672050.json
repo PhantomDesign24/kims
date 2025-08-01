@@ -1,0 +1,198 @@
+{
+    "tourReviews": [],
+    "_id": "67fb71b802b6bca449672050",
+    "imgs": [
+        "https:\/\/tourdbzone.b-cdn.net\/product\/92ae585e-a6bf-410e-a622-9dc41639d334.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/41d5eecb-2133-4faa-b55a-882a0e0b4864.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/0afbf36a-f659-4a75-81d6-91d69296a332.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/f07befff-6ff9-4100-ac98-746f7c9c4a66.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/9b63dd1e-00c8-409f-88f0-4572393c8861.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/3da00312-891d-46bc-a6fb-f77b831d50d1.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/f7abba67-d04e-48ab-abf1-5b9bc8e05ace.jpg"
+    ],
+    "title": "[부산출발]<BEST 월드체인> 코타키나발루 샹그릴라 탄중아루 호핑+반딧불 5일",
+    "price": 1539000,
+    "price_k": 1229000,
+    "price_b": 150000,
+    "category": [
+        "지방출발",
+        "동남아(부산출발)",
+        "코타키나발루"
+    ],
+    "transportation": [],
+    "meal": [],
+    "tourism": [
+        "툰구압둘라만 해양국립공원 : 아일랜드 호핑투어 - 감동과 재미까지 잡았다!",
+        "코타키나발루 시내관광 : 이슬람사원\/사바주청사\/제셜턴포인트",
+        "까왕 반딧불이 투어 : 이 세상 그 어떤 빛보다 반짝이는 반딧불 + 황홀한 석양의 빛을 동시에!"
+    ],
+    "stay": [
+        "샹그릴라 탄중아루 : 키나씨뷰 ->  탄중씨뷰로 업그레이드 시 1인당 3박 9만원 추가"
+    ],
+    "insurance": [
+        "해외 여행자보험(최대1억원\/KB손해보험)"
+    ],
+    "included_text": [
+        "[왕복항공권] [김해-코타키나발루 직항\/이코노미석]",
+        "[유류할증료] ※ 유류할증료는 매월\/출발일 기준으로 적용되어 변동됩니다.",
+        "[제세공과금] 항공 제세공과금",
+        "[일정표상의 식사]",
+        "[일정표상의 숙박] 샹그릴라 탄중아루 [키나씨뷰륨 \/ 2인1실기준] - 아동 노베드조건",
+        "[여행자 보험]KB 손해보험 1억원 한도"
+    ],
+    "excluded_text": [
+        "[왕복항공권] [김해-코타키나발루 직항\/이코노미석]",
+        "[유류할증료] ※ 유류할증료는 매월\/출발일 기준으로 적용되어 변동됩니다.",
+        "[제세공과금] 항공 제세공과금",
+        "[일정표상의 식사]",
+        "[일정표상의 숙박] 샹그릴라 탄중아루 [키나씨뷰륨 \/ 2인1실기준] - 아동 노베드조건",
+        "[여행자 보험]KB 손해보험 1억원 한도"
+    ],
+    "etcTour": [
+        {
+            "_id": "682e8bd2a34dcba21d3844d0",
+            "title": "마리마리 컬쳐빌리지",
+            "description": "말레이시아, 사바의 전통 가옥 및 문화를 체험",
+            "info_list": [
+                {
+                    "_id": "682e8bd2a34dcba21d3844d1",
+                    "label": "요금",
+                    "value": "성인 : 60USD \/  아동 : 50USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8bd2a34dcba21d3844d2",
+                    "label": "소요시간",
+                    "value": "3~4시간"
+                },
+                {
+                    "_id": "682e8bd2a34dcba21d3844d3",
+                    "label": "대체일정",
+                    "value": "자유시간"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/fcc59af1-2c24-4e8a-a306-ac607832fd87.jpg"
+        },
+        {
+            "_id": "682e8bd2a34dcba21d3844d4",
+            "title": "전신 마사지1시간",
+            "description": "지친 피로를 풀어 줄 코타키니발루의 전통마사지",
+            "info_list": [
+                {
+                    "_id": "682e8bd2a34dcba21d3844d5",
+                    "label": "요금",
+                    "value": "성인 : 40USD \/  아동 : 40USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8bd2a34dcba21d3844d6",
+                    "label": "소요시간",
+                    "value": "1시간"
+                },
+                {
+                    "_id": "682e8bd2a34dcba21d3844d7",
+                    "label": "대체일정",
+                    "value": "자유시간"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/b9ba9727-8a92-4855-bff7-439724229349.jpg"
+        },
+        {
+            "_id": "682e8bd2a34dcba21d3844d8",
+            "title": "키나발루 국립공원",
+            "description": "동남아시아의 최고봉으로 영혼이 산다는 키나발루산(해발 4095m)을 차량으로 이동하며 유명한 포링 온천에서 천연 유황 온천을 경험해 보 수 있는 코스",
+            "info_list": [
+                {
+                    "_id": "682e8bd2a34dcba21d3844d9",
+                    "label": "요금",
+                    "value": "성인 : 80USD \/  아동 : 70USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8bd2a34dcba21d3844da",
+                    "label": "소요시간",
+                    "value": "9시간"
+                },
+                {
+                    "_id": "682e8bd2a34dcba21d3844db",
+                    "label": "대체일정",
+                    "value": "없음"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/c247c4ad-592f-442c-8675-6f8f29c4ad38.jpg"
+        },
+        {
+            "_id": "682e8bd2a34dcba21d3844dc",
+            "title": "스쿠버 다이빙",
+            "description": "※ 12세 이상 가능, 신체 사이즈(다이빙 슈트 수배용) 예약 시 필요",
+            "info_list": [
+                {
+                    "_id": "682e8bd2a34dcba21d3844dd",
+                    "label": "요금",
+                    "value": "성인 : 80USD \/  아동 : 80USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8bd2a34dcba21d3844de",
+                    "label": "소요시간",
+                    "value": ""
+                },
+                {
+                    "_id": "682e8bd2a34dcba21d3844df",
+                    "label": "대체일정",
+                    "value": "없음"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/a0ba45ac-60e0-4389-947d-654cf5b53867.jpg"
+        },
+        {
+            "_id": "682e8bd2a34dcba21d3844e0",
+            "title": "해양스포츠",
+            "description": "바나나보트\/제트스키\/패러세일링\/씨워킹",
+            "info_list": [
+                {
+                    "_id": "682e8bd2a34dcba21d3844e1",
+                    "label": "요금",
+                    "value": "성인 : 35USD \/  아동 : 35USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8bd2a34dcba21d3844e2",
+                    "label": "소요시간",
+                    "value": ""
+                },
+                {
+                    "_id": "682e8bd2a34dcba21d3844e3",
+                    "label": "대체일정",
+                    "value": "없음"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/36ea76dc-d68b-4aea-936c-716cf1e45031.jpg"
+        },
+        {
+            "_id": "682e8bd2a34dcba21d3844e4",
+            "title": "탄중아루 선셋 투어",
+            "description": "가장 유명한 탄중아루 비치를 방문해 현지 야시장 체험과 선셋 감상 후 씨푸드 특식이 제공",
+            "info_list": [
+                {
+                    "_id": "682e8bd2a34dcba21d3844e5",
+                    "label": "요금",
+                    "value": "성인 : 70USD \/  아동 : 60USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8bd2a34dcba21d3844e6",
+                    "label": "소요시간",
+                    "value": "3시간"
+                },
+                {
+                    "_id": "682e8bd2a34dcba21d3844e7",
+                    "label": "대체일정",
+                    "value": "없음"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/127309f1-a8e2-45bc-8b4f-c68beee043af.jpg"
+        }
+    ],
+    "description_images": [
+        "https:\/\/tourdbzone.b-cdn.net\/description\/29f38b12-625d-4e3c-b1ea-6f26986f224d.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/c5369392-b7be-4602-ad00-cd01f32b17f7.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/6fc26524-3625-4b93-b6e9-f600b8232097.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/ba20082e-9619-4092-96ea-61512e73e091.jpg"
+    ],
+    "featured": false
+}

@@ -1,0 +1,78 @@
+{
+    "tourReviews": [],
+    "_id": "67fb71b802b6bca44967213c",
+    "imgs": [
+        "https:\/\/tourdbzone.b-cdn.net\/product\/808fdf9a-ef52-4c24-b741-3c097d85068d.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/12d09ee6-9563-4d9d-9bd8-75dc96711319.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/f6fa3ac8-12e0-412d-827b-26370dc0a146.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/7205af4c-cb7b-4b46-9f34-ff49024d46a0.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/0ae799d8-084d-4bcc-8afe-5bc3d8969d78.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/3559992c-038b-4a86-8268-04b12c25f02e.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/491f6cc6-83ee-4a35-960b-c0257636e9ae.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/8dd8c515-fd4b-4790-8cda-e86551fef3d8.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/4aa593b2-93c7-4675-98a6-4d5b848a76fa.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/0caad674-e768-497b-8936-103eaeb3ff53.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/09b9d71a-5dbe-4c3c-92a5-e2e5b1575254.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/943b8746-930c-4344-bc98-a771983f84e2.jpg"
+    ],
+    "title": "●출발확정\/긴급모객● 큐슈4일 #대한항공#힐튼호텔1박+온천료칸2박#히타#아소#아소미나미열차탑승",
+    "price": 1349000,
+    "price_k": 1349000,
+    "price_b": 100000,
+    "category": [
+        "해외여행",
+        "일본",
+        "큐슈"
+    ],
+    "transportation": [
+        "대한항공 : 인천 <->후쿠오카 대한항공 이용"
+    ],
+    "meal": [],
+    "tourism": [
+        "가마도 지옥 : 오이타현 벳푸 온천 중 한 곳",
+        "긴린 호수 : 유후인의 상징 긴린호수",
+        "유후인 민예촌 거리 : 오이타현 중앙부에 자리 잡고 있는 작은 온천 마을",
+        "다자이후덴만구 : 학문의 신 스가와라미치자네 공을 모시는 신사",
+        "미나미 아소 철도 탑승 체험 : 한적한 시골을 달리는 옛 열차 : 타카모리역~나카마츠역 편도 탑승",
+        "아소 밀크팩토리 : 천혜의 자연인 아소에서 자란 소의 우유를 맛보는 아소밀크팩토리",
+        "쿠사센리 : 광활한 초원이 펼쳐진 쿠사센리 관광",
+        "개구리절 뇨이린지 : 개구리절로 불리우는 뇨이린지",
+        "마메다마치 : 옛 큐슈의 경제,문화의 중심지이자 히타 제일의 관광 명소",
+        "군쵸 양조장 : 히타 지역 전통주를 제조하는 군쵸 양조장 방문"
+    ],
+    "stay": [
+        "힐튼 후쿠오카 씨호크 또는 동급 (더블 또는 트윈 2인 1실) : 후쿠오카 특급호텔 기준 \/ 트윈 OR 더블룸 기준 (랜덤배정)",
+        "벳부 하나미즈키 료칸 (화실) : 칸나와온천거리에 위치한 전통료칸\/ 화실 또는 양실 랜덤기준",
+        "아소 카도망(화실 또는 양실) : 아소 고다케를 한눈에 바라볼 수 있는 아소 지구 제일의 전망과 원천 걸려 흘러가는 온천을 가진 호텔"
+    ],
+    "insurance": [],
+    "included_text": [
+        "[왕복항공권]",
+        "[TAX]",
+        "[제세공과금]",
+        "[현지공항세]",
+        "[유류할증료]",
+        "[인천공항세]",
+        "[일정표상의 숙박]2인1실 (*3인1실 가능,엑스트라베드추가)",
+        "[일정표상의 식사]",
+        "[일정표상의 관광지 입장료]",
+        "[여행자 보험]",
+        "[전용차량]"
+    ],
+    "excluded_text": [
+        "[왕복항공권]",
+        "[TAX]",
+        "[제세공과금]",
+        "[현지공항세]",
+        "[유류할증료]",
+        "[인천공항세]",
+        "[일정표상의 숙박]2인1실 (*3인1실 가능,엑스트라베드추가)",
+        "[일정표상의 식사]",
+        "[일정표상의 관광지 입장료]",
+        "[여행자 보험]",
+        "[전용차량]"
+    ],
+    "etcTour": [],
+    "description_images": [],
+    "featured": false
+}

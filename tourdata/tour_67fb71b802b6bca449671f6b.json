@@ -1,0 +1,60 @@
+{
+    "tourReviews": [],
+    "_id": "67fb71b802b6bca449671f6b",
+    "imgs": [
+        "https:\/\/tourdbzone.b-cdn.net\/product\/2b0adcbc-3ccb-42f0-a157-d29af090a142.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/0adf31b3-d478-4c52-b22f-40421fa23a51.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/3da104e4-b03c-4074-ac36-c8ac23d9ab60.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/5c392039-60e6-4e43-bffe-9cc1ffe20b0f.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/21bf9ede-96c0-4a91-ae6f-a8160b7bc998.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/3a1bf2ab-882c-40cc-beb9-c2772abca3b1.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/09ad2085-1549-4b17-a93b-deb3055d9e2f.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/183ab6e7-90bd-4ee5-8596-29e1012ee8a6.jpg"
+    ],
+    "title": "[올 인클루시브]푸켓 클럽메드\/마음껏 먹고\/마시고\/ 즐길 자유가 있는 곳 5일",
+    "price": 2199000,
+    "price_k": 1899000,
+    "price_b": 150000,
+    "category": [
+        "자유여행",
+        "태국",
+        "푸켓"
+    ],
+    "transportation": [],
+    "meal": [],
+    "tourism": [],
+    "stay": [
+        "푸켓 클럽메드 : 리조트 내 모든 것이 즐길거리. 후회 할 일 없는 선택지."
+    ],
+    "insurance": [
+        "여행자 보험(KB손해보험 \/ 최대 1억원)"
+    ],
+    "included_text": [
+        "[왕복항공권]",
+        "[TAX]",
+        "[유류할증료]발권 당일 유가와 환율에 따라 변동될 수 있습니다.",
+        "[일정표상의 숙박]",
+        "[일정표상의 식사]리조트 조\/중\/석식 올인크루시브",
+        "[여행자 보험]",
+        "[전용차량]푸켓공항-리조트간 미팅\/샌딩 차량 제공"
+    ],
+    "excluded_text": [
+        "[왕복항공권]",
+        "[TAX]",
+        "[유류할증료]발권 당일 유가와 환율에 따라 변동될 수 있습니다.",
+        "[일정표상의 숙박]",
+        "[일정표상의 식사]리조트 조\/중\/석식 올인크루시브",
+        "[여행자 보험]",
+        "[전용차량]푸켓공항-리조트간 미팅\/샌딩 차량 제공"
+    ],
+    "etcTour": [],
+    "description_images": [
+        "https:\/\/tourdbzone.b-cdn.net\/description\/09b0e388-78bc-4b71-bb2b-20c86dbdcde2.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/363629c2-9710-4f64-91ec-e41fc4028e26.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/a452cedc-0506-4b89-80ea-3006896d423b.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/90b55f33-0693-4ee4-b5e8-a634009c49b1.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/da8d6c71-8b81-4dbb-9011-ccd286cd9af9.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/f3b99961-8c5b-484b-8969-58016c9d518f.jpg"
+    ],
+    "featured": false
+}

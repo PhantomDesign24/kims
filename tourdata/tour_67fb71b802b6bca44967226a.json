@@ -1,0 +1,113 @@
+{
+    "tourReviews": [],
+    "_id": "67fb71b802b6bca44967226a",
+    "imgs": [
+        "https:\/\/tourdbzone.b-cdn.net\/product\/2aa23def-488a-434a-b406-c5eec959ba4f.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/a2a40d6d-a4ab-47b5-b921-f7d36eb22c95.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/eb09a3fa-bb54-4745-8d36-6b8a96755126.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/a8668d07-8d7e-4e8b-8601-6a6feffb5abd.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/9163c319-946a-4a08-ac6d-03acc4072614.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/ad001c57-a111-471b-ac62-600b1c0a5a65.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/3c9696a7-0f12-4a4a-8df0-cae73332fa18.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/4509d328-8756-41d7-aa84-ebfdf12d8351.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/6621d57c-0bd6-462a-8eed-2d42b1f8a624.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/c75134fb-6d60-4603-9c76-484ebb099dc1.jpg"
+    ],
+    "title": "[2인실 1인요금\/2박3일] 제주의 힐링 명소 🎀아이바가든+성이시돌+에코랜드🎈실속 패키지 🚌",
+    "price": 379000,
+    "price_k": 379000,
+    "price_b": 0,
+    "category": [
+        "국내여행",
+        "제주 패키지여행",
+        "2박 3일 패키지"
+    ],
+    "transportation": [
+        "* 지방 공항 출발의 경우 별도 문의  : 지방 공항 출발의 경우 별도 문의 해주시기 바랍니다.",
+        "★위 항공 일정은 예정 시간입니다.★ : 출발 3일 전 별도 안내 예정, 시간대 지정 불가"
+    ],
+    "meal": [
+        "토종돼지불고기+좁쌀막걸리 : 불고기와 막걸리의 안성맞춤 조합",
+        "돔베고기+고등어조림 : 돔베고기+고등어조림"
+    ],
+    "tourism": [
+        "카멜리아 힐 : 제주의 아름다운 꽃밭에서 인생샷 건지기!",
+        "성읍 민속마을 : 타임머신을 타고 옛날로 돌아간 듯 옛 제주를 그대로 느낄 수 있는 곳",
+        "아리랑 혼 공연 : 해외15개국 117개 도시 초청공연",
+        "아트서커스 : 화려하고 멋진 서커스공연",
+        "송악산 둘레길 : 서남부의 절경을 선사하는 산방산의 이웃산",
+        "에코랜드 : 1800년대 증기 기관차인 볼드윈 기종 모델의 기차를 타고, 약 4.5km 거리의 곶자왈을 체험하는 테마파크",
+        "아이바가든 : 애월에 위치한 실내 미디어아트 전시관.",
+        "성이시돌목장 & 테쉬폰 : 중세 에스파냐의 농부가 가꾸었으며, 이국적인 느낌의 근대건축물인 테쉬폰과 한가로운 말 등을 감상 할 수 있는 곳"
+    ],
+    "stay": [
+        "일반호텔 또는 동급 : 출발 전 별도 안내 (숙소 지정 불가)"
+    ],
+    "insurance": [
+        "▶국내여행자보험 불포함안내◀ 2014년 8월 7일부터 출발하는 모든 국내여행상품은 개인정보보호법(주민등록번호 처리의 제한)등 관련법률에 의거하여 개인정보(주민번호)수집이 불가함에 따라 국내여행자보험가입이 불포함으로 변경되었습니다. 여행자보험가입을 원하실 경우에는 개별가입을 권장합니다. 보장내용 및 금액 상세보기\n\n보장내용 및 금액 상세보기"
+    ],
+    "included_text": [
+        "[왕복항공권]LCC(티웨이\/진에어\/제주항공\/이스타\/에어부산 중 랜덤 배정)",
+        "[일정표상의 관광지 입장료]포함",
+        "[전용차량]포함",
+        "[일정표상의 숙박]이화호텔, 라관광호텔 등 동급호텔",
+        "[일정표상의 식사]조식2회, 중식 2회"
+    ],
+    "excluded_text": [
+        "[왕복항공권]LCC(티웨이\/진에어\/제주항공\/이스타\/에어부산 중 랜덤 배정)",
+        "[일정표상의 관광지 입장료]포함",
+        "[전용차량]포함",
+        "[일정표상의 숙박]이화호텔, 라관광호텔 등 동급호텔",
+        "[일정표상의 식사]조식2회, 중식 2회"
+    ],
+    "etcTour": [
+        {
+            "_id": "682e8c35a34dcba21d386fe0",
+            "title": "아트서커스 또는 더마파크",
+            "description": "아트서커스 또는 더마파크",
+            "info_list": [
+                {
+                    "_id": "682e8c35a34dcba21d386fe1",
+                    "label": "요금",
+                    "value": "성인 : 22,000KRW \/  아동 : 18,000KRW \/  유아 : 0KRW"
+                },
+                {
+                    "_id": "682e8c35a34dcba21d386fe2",
+                    "label": "소요시간",
+                    "value": "1시간"
+                },
+                {
+                    "_id": "682e8c35a34dcba21d386fe3",
+                    "label": "대체일정",
+                    "value": ""
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/8dbdbb9c-814a-4dc5-8a99-318137eafdb0.jpg"
+        },
+        {
+            "_id": "682e8c35a34dcba21d386fe4",
+            "title": "아리랑공연 또는 워터커서스",
+            "description": "현지상황에 따라 아리랑공연 '혼' 또는 워터서커스 공연 중 한가지로 진행됩니다.",
+            "info_list": [
+                {
+                    "_id": "682e8c35a34dcba21d386fe5",
+                    "label": "요금",
+                    "value": "성인 : 22,000KRW \/  아동 : 18,000KRW \/  유아 : 0KRW"
+                },
+                {
+                    "_id": "682e8c35a34dcba21d386fe6",
+                    "label": "소요시간",
+                    "value": "1시간"
+                },
+                {
+                    "_id": "682e8c35a34dcba21d386fe7",
+                    "label": "대체일정",
+                    "value": ""
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/0d5abb69-ff51-4098-bb41-1f48e5ddd41d.jpg"
+        }
+    ],
+    "description_images": [],
+    "featured": false
+}

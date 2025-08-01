@@ -1,0 +1,247 @@
+{
+    "tourReviews": [],
+    "_id": "67fb71b802b6bca44967206e",
+    "imgs": [
+        "https:\/\/tourdbzone.b-cdn.net\/product\/89a3b02d-8033-4b08-93a1-9da0b3d233d2.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/d2e84ef1-48d5-4627-816d-0aec28d1ee37.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/10ef7d61-84c5-41b0-a359-7c6a62b44877.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/5d8a49eb-8330-4ebc-9d0e-b97d2abdf1fc.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/cc90568d-56c5-4162-ac0e-8cb1744446df.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/840f2bb3-d0eb-48fb-a9f6-9e0c4b86bf14.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/2559b0ae-22ee-4938-900d-d22986b0e8f3.jpg"
+    ],
+    "title": "[부산출발][실속\/대한항공] 상해\/항주\/황산(운곡IN-OUT) 3박4일",
+    "price": 519000,
+    "price_k": 519000,
+    "price_b": 150000,
+    "category": [
+        "지방출발",
+        "중국\/몽골(부산출발)",
+        "황산"
+    ],
+    "transportation": [],
+    "meal": [],
+    "tourism": [
+        "임시정부청사 : 윤봉길 의사의 의거하고 대한민국의 청사로 사용했던 곳",
+        "신텐디 : 서양식 건물들이 즐비하여 독특한 분위기를 느낄수 있는곳",
+        "상해 옛거리 : 예스러운 풍경을 고스란히 간직하고 있는 곳",
+        "황산 : 유네스코 세계자연 및 문화유산 황산",
+        "서해대협곡(1환 코스 포함) : 황산 최고의 비경을 자랑하는 서해대협곡",
+        "서호유람 : 항주의 상징이자 중국 10대 명승지 중 하나",
+        "청하방옛거리 : 청나라 때의 모습을 재현해 놓은곳"
+    ],
+    "stay": [],
+    "insurance": [
+        "해외 여행자보험(최대1억원\/KB손해보험)"
+    ],
+    "included_text": [
+        "[왕복항공권] 일정표 상 왕복항공권 (여정변경불가)",
+        "[TAX] 김해공항세,현지공항세, 관광기금, 제세공과금",
+        "[유류할증료] 예약 당시 기준 유류할증료",
+        "[일정표상의 숙박]2인1실 기준 (3인1실 이용 시, 엑스트라베드 제공)",
+        "[일정표상의 식사] 일정표 상 기재된 식사",
+        "[일정표상의 관광지 입장료] 일정표 상 기재된 관광지 입장료",
+        "[여행자 보험] 최대 1억원",
+        "[전용차량] 인원 수에 맞춰 배정"
+    ],
+    "excluded_text": [
+        "[왕복항공권] 일정표 상 왕복항공권 (여정변경불가)",
+        "[TAX] 김해공항세,현지공항세, 관광기금, 제세공과금",
+        "[유류할증료] 예약 당시 기준 유류할증료",
+        "[일정표상의 숙박]2인1실 기준 (3인1실 이용 시, 엑스트라베드 제공)",
+        "[일정표상의 식사] 일정표 상 기재된 식사",
+        "[일정표상의 관광지 입장료] 일정표 상 기재된 관광지 입장료",
+        "[여행자 보험] 최대 1억원",
+        "[전용차량] 인원 수에 맞춰 배정"
+    ],
+    "etcTour": [
+        {
+            "_id": "682e8bd2a34dcba21d38436c",
+            "title": "예원(월요일휴식)",
+            "description": "옛모습 그대로 남아있는 가장 오래된 목조건물인 도심속의 전통정원",
+            "info_list": [
+                {
+                    "_id": "682e8bd2a34dcba21d38436d",
+                    "label": "요금",
+                    "value": "성인 : 20USD \/  아동 : 20USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8bd2a34dcba21d38436e",
+                    "label": "소요시간",
+                    "value": "약60분"
+                },
+                {
+                    "_id": "682e8bd2a34dcba21d38436f",
+                    "label": "대체일정",
+                    "value": "주변 자유시간 (가이드 미동행)"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/484386e6-2a71-4242-ba99-2b141a3ad8b3.jpg"
+        },
+        {
+            "_id": "682e8bd2a34dcba21d384370",
+            "title": "황포강 유람선",
+            "description": "유럽에 와 있는 듯한 느낌을 주는 황포강에서의 유람",
+            "info_list": [
+                {
+                    "_id": "682e8bd2a34dcba21d384371",
+                    "label": "요금",
+                    "value": "성인 : 40USD \/  아동 : 40USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8bd2a34dcba21d384372",
+                    "label": "소요시간",
+                    "value": "약60분"
+                },
+                {
+                    "_id": "682e8bd2a34dcba21d384373",
+                    "label": "대체일정",
+                    "value": "황포강 유람산 부두 쪽 외탄 자유시간"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/a8fdb3b3-6451-40bd-9f37-20c7d8e35a66.jpg"
+        },
+        {
+            "_id": "682e8bd2a34dcba21d384374",
+            "title": "서해대협곡 모노레일(편도)",
+            "description": "황산 최고의 비경 서해대협곡(모노레일편도)",
+            "info_list": [
+                {
+                    "_id": "682e8bd2a34dcba21d384375",
+                    "label": "요금",
+                    "value": "성인 : 40USD \/  아동 : 40USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8bd2a34dcba21d384376",
+                    "label": "소요시간",
+                    "value": "약 30분"
+                },
+                {
+                    "_id": "682e8bd2a34dcba21d384377",
+                    "label": "대체일정",
+                    "value": "전체 동의시 진행"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/0fd489c1-4c84-460f-92c8-da63357cb401.jpg"
+        },
+        {
+            "_id": "682e8bd2a34dcba21d384378",
+            "title": "태평케이블카(편도)",
+            "description": "황산의 뒷산코스(북해풍경구)",
+            "info_list": [
+                {
+                    "_id": "682e8bd2a34dcba21d384379",
+                    "label": "요금",
+                    "value": "성인 : 40USD \/  아동 : 40USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8bd2a34dcba21d38437a",
+                    "label": "소요시간",
+                    "value": "약 15분"
+                },
+                {
+                    "_id": "682e8bd2a34dcba21d38437b",
+                    "label": "대체일정",
+                    "value": "전체 동의시 진행"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/8f0a609a-83f6-47ca-9b59-caabe77aa5aa.jpg"
+        },
+        {
+            "_id": "682e8bd2a34dcba21d38437c",
+            "title": "전신마사지 (60분, ※매너팁 별도)",
+            "description": "여행의 피로를 싹 풀어주는 전신마사지 (60분, ※매너팁 별도)",
+            "info_list": [
+                {
+                    "_id": "682e8bd2a34dcba21d38437d",
+                    "label": "요금",
+                    "value": "성인 : 40USD \/  아동 : 40USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8bd2a34dcba21d38437e",
+                    "label": "소요시간",
+                    "value": "약 1시간"
+                },
+                {
+                    "_id": "682e8bd2a34dcba21d38437f",
+                    "label": "대체일정",
+                    "value": "마사지샵 휴게실에서 휴식 (가이드 미동행)"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/7117d935-39cb-4e44-9aed-49f3659dcb71.jpg"
+        },
+        {
+            "_id": "682e8bd2a34dcba21d384380",
+            "title": "동방명주타워",
+            "description": "상해의 대표적인 랜드마크로 전경을 감상할수 있는 전망대",
+            "info_list": [
+                {
+                    "_id": "682e8bd2a34dcba21d384381",
+                    "label": "요금",
+                    "value": "성인 : 40USD \/  아동 : 40USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8bd2a34dcba21d384382",
+                    "label": "소요시간",
+                    "value": "약1시간"
+                },
+                {
+                    "_id": "682e8bd2a34dcba21d384383",
+                    "label": "대체일정",
+                    "value": "주변 자유시간 (가이드 미동행)"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/9b7c5c0a-355e-42a8-9e0b-1a4977f00cc9.jpg"
+        },
+        {
+            "_id": "682e8bd2a34dcba21d384384",
+            "title": "송성가무쇼(VIP석)",
+            "description": "상해의 대표적인 가무공연",
+            "info_list": [
+                {
+                    "_id": "682e8bd2a34dcba21d384385",
+                    "label": "요금",
+                    "value": "성인 : 60USD \/  아동 : 60USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8bd2a34dcba21d384386",
+                    "label": "소요시간",
+                    "value": "약 60분"
+                },
+                {
+                    "_id": "682e8bd2a34dcba21d384387",
+                    "label": "대체일정",
+                    "value": "공연장 주변 자유시간"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/35596e48-ae9e-4057-ba41-666c305d5474.jpg"
+        },
+        {
+            "_id": "682e8bd2a34dcba21d384388",
+            "title": "발+전신마사지(80분, ※매니텁 별도)",
+            "description": "여행의 피로를 싹 ~ 발+전신마사지 80분 (※ 매너팁 별도)",
+            "info_list": [
+                {
+                    "_id": "682e8bd2a34dcba21d384389",
+                    "label": "요금",
+                    "value": "성인 : 55USD \/  아동 : 55USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8bd2a34dcba21d38438a",
+                    "label": "소요시간",
+                    "value": ""
+                },
+                {
+                    "_id": "682e8bd2a34dcba21d38438b",
+                    "label": "대체일정",
+                    "value": ""
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/9d4f3998-44e7-475a-ad02-d632f5d4f669.jpg"
+        }
+    ],
+    "description_images": [
+        "https:\/\/tourdbzone.b-cdn.net\/description\/124458dd-4b6e-43ac-b6f3-245eabf95c6c.jpg"
+    ],
+    "featured": false
+}

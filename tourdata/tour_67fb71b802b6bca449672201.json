@@ -1,0 +1,189 @@
+{
+    "tourReviews": [],
+    "_id": "67fb71b802b6bca449672201",
+    "imgs": [
+        "https:\/\/tourdbzone.b-cdn.net\/product\/d8dfa4fb-74dd-4afb-99ae-91a75f6438c7.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/0dfa38ec-4281-464f-9e97-5b17c242d046.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/6da1aedb-5882-49b1-b61d-bb7aba838aa3.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/e8f2f241-2301-4b41-9048-3b066a6ad196.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/74c78009-13b0-476c-89f5-69f62c077e0a.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/8be5fc65-6294-487a-a4a2-f82ea82e31bd.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/04ff1f70-2de9-425b-a966-a65d48bf3af3.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/1629994d-d429-4041-89d4-16fa19282e1f.jpg"
+    ],
+    "title": "[보홀\/풀패키지] 특급 헤난 리조트 #호핑포함 #전신마사지 4일",
+    "price": 739000,
+    "price_k": 739000,
+    "price_b": 150000,
+    "category": [
+        "해외여행",
+        "동남아",
+        "보홀"
+    ],
+    "transportation": [],
+    "meal": [],
+    "tourism": [],
+    "stay": [
+        "보홀 헤난 타왈라 리조트 : 보홀에 오픈한 헤난계열의 새로운 특급 리조트",
+        "[보홀] 헤난 알로나비치 리조트 : 1인\/ 3박\/디럭스룸 기준 10만원 추가 시 업그레이드 가능",
+        "[보홀] 헤난 프리미어 코스트 : 1인\/ 3박\/디럭스룸 기준 10만원 추가 시 업그레이드 가능"
+    ],
+    "insurance": [
+        "해외 여행자보험 (단, 만1세미만, 만80세 이상은 해외여행보험가입 제외)"
+    ],
+    "included_text": [
+        "[왕복항공권]",
+        "[TAX]",
+        "[유류할증료]발권일기준 인상 또는 인하될 수 있습니다.",
+        "[인천공항세]",
+        "[제세공과금]",
+        "[현지공항세]1인 560페소",
+        "[일정표상의 숙박]2인1실(3인출발시 3인1실)",
+        "[일정표상의 식사]",
+        "[여행자 보험]해외여행자보험 가입 (단, 만1세미만, 만80세 이상은 해외여행보험가입 제외)",
+        "[전용차량]식당관광지 이동시 현지 대중교통 지프니,트라이시클 이용",
+        "[공항\/숙소 픽업]현지 공항 미팅\/센딩시 인원에 따라 벤,미니버스,버스 등 이용"
+    ],
+    "excluded_text": [
+        "[왕복항공권]",
+        "[TAX]",
+        "[유류할증료]발권일기준 인상 또는 인하될 수 있습니다.",
+        "[인천공항세]",
+        "[제세공과금]",
+        "[현지공항세]1인 560페소",
+        "[일정표상의 숙박]2인1실(3인출발시 3인1실)",
+        "[일정표상의 식사]",
+        "[여행자 보험]해외여행자보험 가입 (단, 만1세미만, 만80세 이상은 해외여행보험가입 제외)",
+        "[전용차량]식당관광지 이동시 현지 대중교통 지프니,트라이시클 이용",
+        "[공항\/숙소 픽업]현지 공항 미팅\/센딩시 인원에 따라 벤,미니버스,버스 등 이용"
+    ],
+    "etcTour": [
+        {
+            "_id": "682e8c18a34dcba21d386542",
+            "title": "[추천] 체험다이빙",
+            "description": "스킨스쿠버",
+            "info_list": [
+                {
+                    "_id": "682e8c18a34dcba21d386543",
+                    "label": "요금",
+                    "value": "성인 : 120USD \/  아동 : 120USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8c18a34dcba21d386544",
+                    "label": "소요시간",
+                    "value": "약 1시간30분"
+                },
+                {
+                    "_id": "682e8c18a34dcba21d386545",
+                    "label": "대체일정",
+                    "value": ""
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/0adaa19a-bbeb-4cd0-9e8d-572e4cdbb204.jpg"
+        },
+        {
+            "_id": "682e8c18a34dcba21d386546",
+            "title": "[추천] 스톤 마사지",
+            "description": "스톤을 이용한 지압마사지",
+            "info_list": [
+                {
+                    "_id": "682e8c18a34dcba21d386547",
+                    "label": "요금",
+                    "value": "성인 : 70USD \/  아동 : 70USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8c18a34dcba21d386548",
+                    "label": "소요시간",
+                    "value": "1시간"
+                },
+                {
+                    "_id": "682e8c18a34dcba21d386549",
+                    "label": "대체일정",
+                    "value": ""
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/1404ece8-a9da-4881-a297-06f85b26280e.jpg"
+        },
+        {
+            "_id": "682e8c18a34dcba21d38654a",
+            "title": "[추천] 보홀 데이투어",
+            "description": "보홀의 명소를 만나다",
+            "info_list": [
+                {
+                    "_id": "682e8c18a34dcba21d38654b",
+                    "label": "요금",
+                    "value": "성인 : 60USD \/  아동 : 60USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8c18a34dcba21d38654c",
+                    "label": "소요시간",
+                    "value": "약 5시간"
+                },
+                {
+                    "_id": "682e8c18a34dcba21d38654d",
+                    "label": "대체일정",
+                    "value": ""
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/a0196bd3-c389-4869-bef8-53d681ed7cba.jpg"
+        },
+        {
+            "_id": "682e8c18a34dcba21d38654e",
+            "title": "[추천] 보홀 아일랜드 호핑투어",
+            "description": "아일랜드 호핑투어 (선추가시 1인 5만원)",
+            "info_list": [
+                {
+                    "_id": "682e8c18a34dcba21d38654f",
+                    "label": "요금",
+                    "value": "성인 : 80USD \/  아동 : 80USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8c18a34dcba21d386550",
+                    "label": "소요시간",
+                    "value": "약 4시간"
+                },
+                {
+                    "_id": "682e8c18a34dcba21d386551",
+                    "label": "대체일정",
+                    "value": "전신 마사지"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/344cfe43-4290-46cc-b124-6788f12f751f.jpg"
+        },
+        {
+            "_id": "682e8c18a34dcba21d386552",
+            "title": "보홀 나팔링투어",
+            "description": "나팔링투어(정어리떼 관람)",
+            "info_list": [
+                {
+                    "_id": "682e8c18a34dcba21d386553",
+                    "label": "요금",
+                    "value": "성인 : 60USD \/  아동 : 60USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8c18a34dcba21d386554",
+                    "label": "소요시간",
+                    "value": "약 4시간"
+                },
+                {
+                    "_id": "682e8c18a34dcba21d386555",
+                    "label": "대체일정",
+                    "value": ""
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/67159cdb-c976-4dab-8149-171df1ef8a41.jpg"
+        }
+    ],
+    "description_images": [
+        "https:\/\/tourdbzone.b-cdn.net\/description\/f1c076c9-6509-459a-a0bb-67994eb4626a.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/441f8d14-d423-4f8c-b33c-a6c4f3ccb2c4.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/7615fdbf-54da-45ed-ba23-d1e48f4909d3.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/dc0b03c5-4d8f-4cb7-b44a-259cd8379f5e.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/c8e50ad1-692c-4e5a-a4a2-84b24da40dee.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/0663b15e-5541-4ef4-a44f-664560dc7fe6.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/af2704f4-81a2-4702-9679-36c9b369ae74.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/78463cd5-0da9-43fa-9af0-44f7a6ec79f0.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/07feaa43-a779-44b2-a08f-1cbff73ae30f.jpg"
+    ],
+    "featured": false
+}

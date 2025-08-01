@@ -1,0 +1,57 @@
+{
+    "tourReviews": [],
+    "_id": "67fb71b802b6bca4496720a1",
+    "imgs": [
+        "https:\/\/tourdbzone.b-cdn.net\/product\/0b82b712-dfa0-4b2c-80f2-11f2ada3d19d.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/b7a88396-999c-4b88-808c-bfa26cfba86f.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/3197dd65-73d2-4f51-be1f-e15b27ee714e.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/1cf61d92-a2f5-4582-b85e-e6d85e4350e9.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/556e0a3a-2982-4267-96db-872045c3eabe.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/d5b6911c-c95d-46a2-92c0-751b8400c450.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/aaae2491-08ec-451d-a19e-c8cb5c13e4f3.jpg"
+    ],
+    "title": "[부산출발][소도시여행♥] 나고야\/다카야마\/시라카와코\/이누야마\/신호다카 4일",
+    "price": 1174000,
+    "price_k": 1174000,
+    "price_b": 150000,
+    "category": [
+        "지방출발",
+        "일본(부산출발)",
+        "도쿄\/나고야"
+    ],
+    "transportation": [],
+    "meal": [],
+    "tourism": [],
+    "stay": [],
+    "insurance": [
+        "해외 여행자보험(최대1억원\/KB손해보험)"
+    ],
+    "included_text": [
+        "[왕복항공권]",
+        "[유류할증료]발권 시점 기준\/추후 변동 가능성 있음",
+        "[제세공과금]국내공항세, 현지공항세, 전쟁보험료, 관광진흥기금",
+        "[일정표상의 숙박]트윈(2인1실 기준)",
+        "[일정표상의 식사]",
+        "[일정표상의 관광지 입장료]",
+        "[전용차량]",
+        "[여행자 보험]최대 1억원 \/KB손해보험"
+    ],
+    "excluded_text": [
+        "[왕복항공권]",
+        "[유류할증료]발권 시점 기준\/추후 변동 가능성 있음",
+        "[제세공과금]국내공항세, 현지공항세, 전쟁보험료, 관광진흥기금",
+        "[일정표상의 숙박]트윈(2인1실 기준)",
+        "[일정표상의 식사]",
+        "[일정표상의 관광지 입장료]",
+        "[전용차량]",
+        "[여행자 보험]최대 1억원 \/KB손해보험"
+    ],
+    "etcTour": [],
+    "description_images": [
+        "https:\/\/tourdbzone.b-cdn.net\/description\/fa7d96e5-de56-4cba-9d31-abe6dde75e58.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/4f691abf-34db-45d0-9713-d1045d8c5092.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/a9778c56-7967-4ce9-981d-31d99262a96d.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/d368ab6c-ce12-43a9-b914-55c0b07ec4b1.jpg"
+    ],
+    "featured": false
+}

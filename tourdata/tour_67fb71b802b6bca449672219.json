@@ -1,0 +1,102 @@
+{
+    "tourReviews": [],
+    "_id": "67fb71b802b6bca449672219",
+    "imgs": [
+        "https:\/\/tourdbzone.b-cdn.net\/product\/229ca573-9bc8-4801-9cb6-594c8e9daab4.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/00f2349e-67f1-463d-b473-627932c5b594.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/c53b33e2-e1b3-4f1a-bfe1-c1ec5ad4bf87.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/536fd1c6-dea4-4eed-9e78-a47b2bcfa8f2.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/b2eef740-8b61-4180-a5e9-72e8bb9e3361.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/ed60539f-0dcb-4333-822d-400c0f041b4d.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/451c1502-560f-4b6e-9705-c404ec7bbf2e.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/a7f3871f-bcff-4829-8dc0-b85552c0f310.jpg"
+    ],
+    "title": "[중세유럽의 향기] 발트 3국(에\/라\/리) 완전 일주 (AY) # 3대 도시 자유시간  # 일급호텔 ＃룬달레궁 ＃체시스성＃",
+    "price": 3099000,
+    "price_k": 3099000,
+    "price_b": 500000,
+    "category": [
+        "해외여행",
+        "유럽\/아프리카",
+        "북유럽\/발트"
+    ],
+    "transportation": [],
+    "meal": [],
+    "tourism": [],
+    "stay": [],
+    "insurance": [
+        "여행자보험이 적용되지 않는 상품입니다."
+    ],
+    "included_text": [
+        "[왕복항공권]핀에어[핀란드]항공_북유럽 유일의 노선[11년연속 북유럽 최고의항공사\/4성획득]",
+        "[유류할증료]유류할증료는 매달 변동가격이 적용되므로 변경 될 수 있습니다.",
+        "[일정표상의 숙박]전일정 일급호텔 (2인 1실 기준)",
+        "[일정표상의 관광지 입장료]전일정식사포함",
+        "[전용차량]45인승 대형버스",
+        "[여행자 보험]1억원(KB손해보험가입) \/ *여행기간동안만 적용\/연령별 차등적용, *11개월 이하, 81세 이상, 외국인: 보험가입 제외"
+    ],
+    "excluded_text": [
+        "[왕복항공권]핀에어[핀란드]항공_북유럽 유일의 노선[11년연속 북유럽 최고의항공사\/4성획득]",
+        "[유류할증료]유류할증료는 매달 변동가격이 적용되므로 변경 될 수 있습니다.",
+        "[일정표상의 숙박]전일정 일급호텔 (2인 1실 기준)",
+        "[일정표상의 관광지 입장료]전일정식사포함",
+        "[전용차량]45인승 대형버스",
+        "[여행자 보험]1억원(KB손해보험가입) \/ *여행기간동안만 적용\/연령별 차등적용, *11개월 이하, 81세 이상, 외국인: 보험가입 제외"
+    ],
+    "etcTour": [
+        {
+            "_id": "682e8c2ba34dcba21d386b56",
+            "title": "트라카이 요트투어",
+            "description": "트라카이 보트투어",
+            "info_list": [
+                {
+                    "_id": "682e8c2ba34dcba21d386b57",
+                    "label": "요금",
+                    "value": "성인 : 55유로 \/  아동 : 55유로 \/  유아 : 0유로"
+                },
+                {
+                    "_id": "682e8c2ba34dcba21d386b58",
+                    "label": "소요시간",
+                    "value": "약 1시간"
+                },
+                {
+                    "_id": "682e8c2ba34dcba21d386b59",
+                    "label": "대체일정",
+                    "value": "미참여시 트라카이 호수앞에서 자유시간(가이드 미동행)"
+                }
+            ],
+            "img": ""
+        },
+        {
+            "_id": "682e8c2ba34dcba21d386b5a",
+            "title": "리가 유람선",
+            "description": "리가유람선투어",
+            "info_list": [
+                {
+                    "_id": "682e8c2ba34dcba21d386b5b",
+                    "label": "요금",
+                    "value": "성인 : 55유로 \/  아동 : 55유로 \/  유아 : 0유로"
+                },
+                {
+                    "_id": "682e8c2ba34dcba21d386b5c",
+                    "label": "소요시간",
+                    "value": "약 1시간소요"
+                },
+                {
+                    "_id": "682e8c2ba34dcba21d386b5d",
+                    "label": "대체일정",
+                    "value": "미참여시 자유시간입니다(가이드미동행)"
+                }
+            ],
+            "img": ""
+        }
+    ],
+    "description_images": [
+        "https:\/\/tourdbzone.b-cdn.net\/description\/541808e8-d30f-4bd2-b763-f3fe265f61f7.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/e1bd9bf9-9ab8-4f86-947b-a0b458b18127.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/bc44393a-75b9-4ba2-b44e-3077de333f4e.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/fe481db2-1788-470b-b46c-7146240f4e0c.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/8ad6ff19-d9d7-4700-b86b-8a50c9589f88.jpg"
+    ],
+    "featured": false
+}

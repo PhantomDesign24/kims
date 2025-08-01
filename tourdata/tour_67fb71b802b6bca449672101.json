@@ -1,0 +1,251 @@
+{
+    "tourReviews": [],
+    "_id": "67fb71b802b6bca449672101",
+    "imgs": [
+        "https:\/\/tourdbzone.b-cdn.net\/product\/827db6f2-138d-4aaf-90c4-2defefbbfb01.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/2ba73839-09dc-4505-bf5e-8386600dc5fc.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/6c264f53-a4d8-4a35-84d9-c5663bcc770d.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/aa722d68-34da-4ec7-a07b-616d273c2186.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/0a587a9c-3c0d-4bcd-a291-3d215299ef23.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/464f9ec0-e0af-4c88-9b2e-19efdf84472a.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/41abe226-9cde-4738-8614-e8685b4385eb.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/77d2100b-f2fe-430a-b151-58225e1ba75a.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/36634745-2043-416b-8664-e5c4ba56121e.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/976771d9-6eb1-47fa-9283-49535ad9a00e.jpg"
+    ],
+    "title": "[풀패키지\/노쇼핑] 상해\/주가각 2박4일 #알찬여행 #야경\/포토스팟 #외탄 #판롱티엔디 #EKA천물",
+    "price": 849000,
+    "price_k": 849000,
+    "price_b": 200000,
+    "category": [
+        "해외여행",
+        "중국\/몽골\/중앙아시아",
+        "상해\/청도\/대련"
+    ],
+    "transportation": [],
+    "meal": [],
+    "tourism": [
+        "EKA천물 : 상해의 798 예술의 거리, 옛공장들을 개조하여 각종 전시장과 카페, 식당등 볼거리가 가득한 상해 현지인들만 아는 핫플레이스",
+        "반룡천지(판롱티엔디) :   상해 도시안의 인공적으로 만든 수향공원으로, 최근에 만들어져 핫플레이스 및 포토스팟으로 꼽히는 곳 중 하나입니다.",
+        "상해 옛거리 : 예스러운 풍경을 고스란히 간직하고 있는 곳",
+        "임시정부청사 : 윤봉길 의사의 의거하고 대한민국의 청사로 사용했던 곳",
+        "상하이 스타벅스 리저브 : 상하이에서 가장 큰 별다방, 스타벅스 리저브 로스터리",
+        "템즈타운(영국마을) : 이국적인 유럽의 정취를 느낄 수 있는 템즈타운(영국마을)",
+        "전자방(티엔즈팡)거리 : 맛있는 먹거리, 아기자기한 소품이 가득한 중국의 익선동, 전자방 거리",
+        "신텐디 : 서양식 건물들이 즐비하여 독특한 분위기를 느낄수 있는곳",
+        "남경로 : 상해 최고의 번화가이자 한국의 명동과 같은 곳",
+        "외탄 : 황포 강변을 따라 조성된 서양식 건축물"
+    ],
+    "stay": [
+        "홀리데이 익스프레스 호텔 또는 동급 : 교통이 매우 편리한 월드체인 호텔입니다."
+    ],
+    "insurance": [
+        "해외 여행자보험(최대1억원\/KB손해보험)"
+    ],
+    "included_text": [
+        "[왕복항공권]",
+        "[유류할증료]",
+        "[일정표상의 숙박]2인1실 기준",
+        "[일정표상의 식사]",
+        "[일정표상의 관광지 입장료]",
+        "[여행자 보험]",
+        "[전용차량]"
+    ],
+    "excluded_text": [
+        "[왕복항공권]",
+        "[유류할증료]",
+        "[일정표상의 숙박]2인1실 기준",
+        "[일정표상의 식사]",
+        "[일정표상의 관광지 입장료]",
+        "[여행자 보험]",
+        "[전용차량]"
+    ],
+    "etcTour": [
+        {
+            "_id": "682e8c3ea34dcba21d38721a",
+            "title": "전신마사지",
+            "description": "여행의 피로를 풀어주는 마사지",
+            "info_list": [
+                {
+                    "_id": "682e8c3ea34dcba21d38721b",
+                    "label": "요금",
+                    "value": "성인 : 40USD \/  아동 : 40USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8c3ea34dcba21d38721c",
+                    "label": "소요시간",
+                    "value": "약 1시간"
+                },
+                {
+                    "_id": "682e8c3ea34dcba21d38721d",
+                    "label": "대체일정",
+                    "value": ""
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/790e4ac6-e361-4969-9b04-4a96672789f2.jpg"
+        },
+        {
+            "_id": "682e8c3ea34dcba21d38721e",
+            "title": "황포강 유람선",
+            "description": "유럽에 와 있는 듯한 느낌을 주는 황포강에서의 유람",
+            "info_list": [
+                {
+                    "_id": "682e8c3ea34dcba21d38721f",
+                    "label": "요금",
+                    "value": "성인 : 40USD \/  아동 : 40USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8c3ea34dcba21d387220",
+                    "label": "소요시간",
+                    "value": "약60분"
+                },
+                {
+                    "_id": "682e8c3ea34dcba21d387221",
+                    "label": "대체일정",
+                    "value": "황포강 유람산 부두 쪽 외탄 자유시간"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/aa901d78-6c57-4957-b4bf-be3f6b1e7895.jpg"
+        },
+        {
+            "_id": "682e8c3ea34dcba21d387222",
+            "title": "발마사지",
+            "description": "여행의 피로를 풀어주는 마사지",
+            "info_list": [
+                {
+                    "_id": "682e8c3ea34dcba21d387223",
+                    "label": "요금",
+                    "value": "성인 : 30USD \/  아동 : 30USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8c3ea34dcba21d387224",
+                    "label": "소요시간",
+                    "value": "약60분"
+                },
+                {
+                    "_id": "682e8c3ea34dcba21d387225",
+                    "label": "대체일정",
+                    "value": "마사지 룸에서 휴식(가이드 미동행)"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/d5093a45-1586-4c22-b131-ff9a5c2942d9.jpg"
+        },
+        {
+            "_id": "682e8c3ea34dcba21d387226",
+            "title": "상하이타워 전망대",
+            "description": "세계에서 두번째로 높은 상하이타워. 632M 높이의 건물에서 즐길 수 있는 상하이",
+            "info_list": [
+                {
+                    "_id": "682e8c3ea34dcba21d387227",
+                    "label": "요금",
+                    "value": "성인 : 50USD \/  아동 : 50USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8c3ea34dcba21d387228",
+                    "label": "소요시간",
+                    "value": "약60분"
+                },
+                {
+                    "_id": "682e8c3ea34dcba21d387229",
+                    "label": "대체일정",
+                    "value": "상해 타워 1층 록가구 상가에서 자유시간"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/1f1bc3c1-ea43-4ab4-8a82-3ae0e69685d0.jpg"
+        },
+        {
+            "_id": "682e8c3ea34dcba21d38722a",
+            "title": "동방명주타워",
+            "description": "상해의 대표적인 랜드마크로 전경을 감상할수 있는 전망대",
+            "info_list": [
+                {
+                    "_id": "682e8c3ea34dcba21d38722b",
+                    "label": "요금",
+                    "value": "성인 : 40USD \/  아동 : 40USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8c3ea34dcba21d38722c",
+                    "label": "소요시간",
+                    "value": "약1시간"
+                },
+                {
+                    "_id": "682e8c3ea34dcba21d38722d",
+                    "label": "대체일정",
+                    "value": "주변 자유시간 (가이드 미동행)"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/1d10d91b-b7b5-401b-b383-8a5b4f156b4a.jpg"
+        },
+        {
+            "_id": "682e8c3ea34dcba21d38722e",
+            "title": "예원(월요일휴식)",
+            "description": "옛모습 그대로 남아있는 가장 오래된 목조건물인 도심속의 전통정원",
+            "info_list": [
+                {
+                    "_id": "682e8c3ea34dcba21d38722f",
+                    "label": "요금",
+                    "value": "성인 : 30USD \/  아동 : 30USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8c3ea34dcba21d387230",
+                    "label": "소요시간",
+                    "value": "약60분"
+                },
+                {
+                    "_id": "682e8c3ea34dcba21d387231",
+                    "label": "대체일정",
+                    "value": "주변 자유시간 (가이드 미동행)"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/78b85327-0549-46b8-ab65-93f6f97c5bc3.jpg"
+        },
+        {
+            "_id": "682e8c3ea34dcba21d387232",
+            "title": "천고정쇼 (일반석)",
+            "description": "상해와 중국 전통이야기를 현대 기술과 쇼를 접목한 공연입니다.",
+            "info_list": [
+                {
+                    "_id": "682e8c3ea34dcba21d387233",
+                    "label": "요금",
+                    "value": "성인 : 50USD \/  아동 : 50USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8c3ea34dcba21d387234",
+                    "label": "소요시간",
+                    "value": "약90분"
+                },
+                {
+                    "_id": "682e8c3ea34dcba21d387235",
+                    "label": "대체일정",
+                    "value": "천고정 옆 황포강 강변에서 자유시간"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/669bde26-77cd-410a-8b69-08abfffbd758.jpg"
+        },
+        {
+            "_id": "682e8c3ea34dcba21d387236",
+            "title": "전신+발마사지",
+            "description": "여행의 피로를 풀어주는 마사지",
+            "info_list": [
+                {
+                    "_id": "682e8c3ea34dcba21d387237",
+                    "label": "요금",
+                    "value": "성인 : 50USD \/  아동 : 50USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8c3ea34dcba21d387238",
+                    "label": "소요시간",
+                    "value": "약90분"
+                },
+                {
+                    "_id": "682e8c3ea34dcba21d387239",
+                    "label": "대체일정",
+                    "value": "마사지 샵 내 자유시간"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/e67c1953-92e0-45cd-9191-b4d33e0f5524.jpg"
+        }
+    ],
+    "description_images": [],
+    "featured": false
+}

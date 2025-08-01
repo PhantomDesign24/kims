@@ -1,0 +1,40 @@
+{
+    "tourReviews": [],
+    "_id": "67fb71b802b6bca449671f67",
+    "imgs": [
+        "https:\/\/tourdbzone.b-cdn.net\/product\/9067a94c-dc2d-4d88-83e9-f3fc23ec661b.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/a6088a14-63fe-4775-88c7-66160ce83328.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/d75b018c-3262-43c4-a428-79c569b2d601.jpg"
+    ],
+    "title": "[대구출발][방콕왕복항공권] 방콕 5일 #여행자보험 포함",
+    "price": 329000,
+    "price_k": 329000,
+    "price_b": 150000,
+    "category": [
+        "자유여행",
+        "태국",
+        "방콕(대구출발)"
+    ],
+    "transportation": [],
+    "meal": [],
+    "tourism": [],
+    "stay": [],
+    "insurance": [
+        "여행자 보험(KB손해보험 \/ 최대 1억원)"
+    ],
+    "included_text": [
+        "[왕복항공권]",
+        "[TAX]",
+        "[유류할증료]",
+        "[여행자 보험]"
+    ],
+    "excluded_text": [
+        "[왕복항공권]",
+        "[TAX]",
+        "[유류할증료]",
+        "[여행자 보험]"
+    ],
+    "etcTour": [],
+    "description_images": [],
+    "featured": false
+}

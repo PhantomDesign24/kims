@@ -1,0 +1,81 @@
+{
+    "tourReviews": [],
+    "_id": "67fb71b802b6bca449672151",
+    "imgs": [
+        "https:\/\/tourdbzone.b-cdn.net\/product\/0ad9ee3b-a9d9-41ea-b66d-772299820326.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/ecb14199-e03d-486f-830f-22b7c1a9ae8a.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/bd591e77-9c13-4652-8c61-8482a2fb2505.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/82b78bf7-ee7e-4722-82e9-9fa385a2d4a2.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/c22714da-d686-4ded-91a2-662657e179fe.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/6e79a3a1-c32c-4b3d-aedf-263c9e3fc38b.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/7a6aba30-f947-4c78-8b02-8f64c8e25f2c.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/7f088c91-4d2a-4e31-9945-58b78e26a204.jpg"
+    ],
+    "title": "[태어난 김에 지구 반대편까지] 뉴질랜드+호주 10일 #뉴질랜드남북섬 #시드니디너크루즈",
+    "price": 3690000,
+    "price_k": 3590000,
+    "price_b": 400000,
+    "category": [
+        "해외여행",
+        "호주\/뉴질랜드",
+        "호주+뉴질랜드"
+    ],
+    "transportation": [
+        "대한항공 : 국적기 이용"
+    ],
+    "meal": [
+        "스테이크 : 스테이크",
+        "양고기 바베큐  : 양고기 BBQ"
+    ],
+    "tourism": [
+        "호주 동물원 : 호주의 다향한 동물을 만날 수 있는 호주 동물원 관광",
+        "와카레와레와 민속마을 : 마오리 원주민의 생활상을 볼 수 있는 민속마을",
+        "레드우드 수목원 : 아름드리 나무로 가득한 레드우드 수목원",
+        "퀸스타운 명소관광 : 퀸스타운 주요 관광 명소를 관광합니다",
+        "밀포드사운드 : 만년설 빙하가 만들어낸 피요르드의 감동, 밀포드사운드",
+        "밀포드사운드 크루즈 : 밀포드 사운드 크루즈 탑승 후 선상식",
+        "마운트쿡 국립공원 : 마운트쿡 국립공원 주변 관광",
+        "크라이스트처치 시내관광 : 크라이스트처치 시내에 있는 주요 명소",
+        "바랑가루 핫플레이스 : 호주 현지인들이 많이 찾는 브런치와 커피를 즐길수 있는 카페와 다양한 볼거리로 유명한 청춘으로 빛나는 시드니의 가장 힙한 곳!",
+        "달링하버 : 호주의 휴식, 문화, 여가를 모두 즐길 수 있는 시드니 대표 수변공원인 달링하버 관광",
+        "뉴질랜드 농장 체험 : 낙농업 국가, 뉴질랜드의 농장을 직접 체험하는 팜 투어"
+    ],
+    "stay": [
+        "Swiss Belresort Coronet Peak  : 퀸즈타운에 위치한 스위스 벨리조트 코로네트 픽 호텔",
+        "Rose Park Auckland : 오클랜드 시티에 위치한 호텔",
+        "Ibis Christchurch : 크라이스트처치 지역에 위치한 3성급 호텔",
+        "Kingsgate Hotel Te Anau : 테아나우에 위치한 호텔",
+        "Rydges Bankstown : 세련된 호텔 리지스 뱅크스타운"
+    ],
+    "insurance": [
+        "해외 여행자보험(최대1억원\/KB손해보험)"
+    ],
+    "included_text": [
+        "[왕복항공권]",
+        "[유류할증료]변동가(발권 시 기준)",
+        "[TAX]",
+        "[일정표상의 숙박] 또는 동급",
+        "[일정표상의 식사]",
+        "[일정표상의 관광지 입장료]",
+        "[여행자 보험]",
+        "[전용차량]"
+    ],
+    "excluded_text": [
+        "[왕복항공권]",
+        "[유류할증료]변동가(발권 시 기준)",
+        "[TAX]",
+        "[일정표상의 숙박] 또는 동급",
+        "[일정표상의 식사]",
+        "[일정표상의 관광지 입장료]",
+        "[여행자 보험]",
+        "[전용차량]"
+    ],
+    "etcTour": [],
+    "description_images": [
+        "https:\/\/tourdbzone.b-cdn.net\/description\/ba1b530d-62ed-4832-90bd-ab574a406208.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/59c4f635-77e8-4f0c-a02c-a345cea68020.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/3b166212-c815-440a-a373-8e9b35316fb4.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/2cdd39ec-a6e7-487c-bc9d-05326a296e8f.jpg"
+    ],
+    "featured": false
+}

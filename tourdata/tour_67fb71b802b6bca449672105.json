@@ -1,0 +1,199 @@
+{
+    "tourReviews": [],
+    "_id": "67fb71b802b6bca449672105",
+    "imgs": [
+        "https:\/\/tourdbzone.b-cdn.net\/product\/581979fa-3c71-401f-bc72-479241061e63.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/6163444b-cde6-4282-ac2c-6d9f7408907a.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/76b35b4f-211a-4134-a4d5-c1100f8bc948.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/c40c076e-75ae-4f81-9426-fe39b11c12ca.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/90a5efda-36f9-4090-9abd-129731cb452a.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/acac291b-0921-49c4-a788-96be882633f8.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/2301f160-1ece-460c-a3a9-6b8a2a28a31e.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/9d5e533b-ceff-4c37-9266-09a35632d1d2.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/0090d4db-fe48-412c-8b0a-0c9da7c6f7ed.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/e7a31f96-786b-414e-b404-74b55f21663b.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/913379ef-5979-4458-9793-724ee5c7a98d.jpg"
+    ],
+    "title": "[연합]오전출발\/오후도착 대한항공 망산\/마황구\/고의령\/동천선경 5일",
+    "price": 999000,
+    "price_k": 999000,
+    "price_b": 150000,
+    "category": [
+        "해외여행",
+        "중국\/몽골\/중앙아시아",
+        "태항산\/망산"
+    ],
+    "transportation": [],
+    "meal": [],
+    "tourism": [
+        "망산 오지봉(케이블카 및 엘리베이터 포함) : 호남성 최 남단에 위치한 해발 1902m 의 아름다운 소나무와 기암괴석이 존재하여 경치가 기이한 신비로운 산. [엘리베이터 상행 > 오지봉에서 엘리베이터 탑승 > 케이블카 하행]",
+        "유후거리 : 천주의 가장 오래된 거리로 아름다운 야경과 북적이는 야시장 거리를 경험할 수 있는 곳",
+        "소동강(샤오동장) :  5A급 풍경구로 한겹한겹의 엷은 안개가 뒤덮힌 경치가 아름다워 마치 선녀와 같다하여 이곳을 일컬어 무만소동강 이라 한다.",
+        "마황구 대협곡 : 단하지모의 협곡으로 붉은색 퇴적암이 옹기종기 솟아있어 그 위를 올라가 볼수도 있고 협곡사이를 차를 타고 지날수도 있는 코스",
+        "고의령 : 멀리서도 눈에 띄는 거대한 언덕이 높은 의자 같다고 하여 얻어진 이름으로 호남성 침주시 소선구에 위치한 단하지모 풍경구"
+    ],
+    "stay": [],
+    "insurance": [
+        "해외 여행자보험(최대1억원\/KB손해보험)"
+    ],
+    "included_text": [
+        "[왕복항공권]",
+        "[TAX]",
+        "[일정표상의 숙박]전 객실 2인1실 기준",
+        "[일정표상의 식사]",
+        "[일정표상의 관광지 입장료]",
+        "[전용차량]",
+        "[여행자 보험]"
+    ],
+    "excluded_text": [
+        "[왕복항공권]",
+        "[TAX]",
+        "[일정표상의 숙박]전 객실 2인1실 기준",
+        "[일정표상의 식사]",
+        "[일정표상의 관광지 입장료]",
+        "[전용차량]",
+        "[여행자 보험]"
+    ],
+    "etcTour": [
+        {
+            "_id": "682e8c35a34dcba21d38701c",
+            "title": "발마사지",
+            "description": "여행의 피로를 씻어주는 시원한 발 마사지",
+            "info_list": [
+                {
+                    "_id": "682e8c35a34dcba21d38701d",
+                    "label": "요금",
+                    "value": "성인 : 30USD \/  아동 : 30USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8c35a34dcba21d38701e",
+                    "label": "소요시간",
+                    "value": "약 50분"
+                },
+                {
+                    "_id": "682e8c35a34dcba21d38701f",
+                    "label": "대체일정",
+                    "value": "주변 자유 시간(가이드 미동행)"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/760ddb70-d976-4f29-a22b-961beede7bad.jpg"
+        },
+        {
+            "_id": "682e8c35a34dcba21d387020",
+            "title": "전신마사지",
+            "description": "중국 전통 마사지 체험",
+            "info_list": [
+                {
+                    "_id": "682e8c35a34dcba21d387021",
+                    "label": "요금",
+                    "value": "성인 : 40USD \/  아동 : 40USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8c35a34dcba21d387022",
+                    "label": "소요시간",
+                    "value": "약 60분"
+                },
+                {
+                    "_id": "682e8c35a34dcba21d387023",
+                    "label": "대체일정",
+                    "value": "주변 자유 시간(가이드 미동행)"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/696299c7-8c71-4ba5-8ec9-7ffbc62c15c7.jpg"
+        },
+        {
+            "_id": "682e8c35a34dcba21d387024",
+            "title": "도솔유람선+도솔동굴",
+            "description": "깊이 약 5km의 종유석 동굴을 관광하는 일정",
+            "info_list": [
+                {
+                    "_id": "682e8c35a34dcba21d387025",
+                    "label": "요금",
+                    "value": "성인 : 65USD \/  아동 : 65USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8c35a34dcba21d387026",
+                    "label": "소요시간",
+                    "value": "약 120분"
+                },
+                {
+                    "_id": "682e8c35a34dcba21d387027",
+                    "label": "대체일정",
+                    "value": "주변 자유 시간(가이드 미동행)"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/c08af39f-85f6-4cf9-bba5-1f7920caf433.jpg"
+        },
+        {
+            "_id": "682e8c35a34dcba21d387028",
+            "title": "구룡수체+비천산뗏목",
+            "description": "붉은색 사암이 풍화, 퇴적 작용을 거쳐 단층화된 구룡수체 협곡을 따라 뗏목을 타고 유람하는 코스",
+            "info_list": [
+                {
+                    "_id": "682e8c35a34dcba21d387029",
+                    "label": "요금",
+                    "value": "성인 : 45USD \/  아동 : 45USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8c35a34dcba21d38702a",
+                    "label": "소요시간",
+                    "value": "약 80분"
+                },
+                {
+                    "_id": "682e8c35a34dcba21d38702b",
+                    "label": "대체일정",
+                    "value": "주변 자유 시간(가이드 미동행)"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/8a054f07-0436-4ab2-ac43-3effc7f00c39.jpg"
+        },
+        {
+            "_id": "682e8c35a34dcba21d38702c",
+            "title": "발+전신마사지",
+            "description": "여행의 피로를 풀어주는 발+전신마사지",
+            "info_list": [
+                {
+                    "_id": "682e8c35a34dcba21d38702d",
+                    "label": "요금",
+                    "value": "성인 : 50USD \/  아동 : 50USD \/  유아 : 50USD"
+                },
+                {
+                    "_id": "682e8c35a34dcba21d38702e",
+                    "label": "소요시간",
+                    "value": "약 80분"
+                },
+                {
+                    "_id": "682e8c35a34dcba21d38702f",
+                    "label": "대체일정",
+                    "value": "주변 자유 시간(가이드 미동행)"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/cdfe6596-8fcb-4b4c-93b8-c6bee0ccc0bc.jpg"
+        },
+        {
+            "_id": "682e8c35a34dcba21d387030",
+            "title": "취강유람선",
+            "description": "취강 부두에서 유람선을 타고 관광지를 볼 수 있는 유람선",
+            "info_list": [
+                {
+                    "_id": "682e8c35a34dcba21d387031",
+                    "label": "요금",
+                    "value": "성인 : 50USD \/  아동 : 50USD \/  유아 : 50USD"
+                },
+                {
+                    "_id": "682e8c35a34dcba21d387032",
+                    "label": "소요시간",
+                    "value": "약 1시간"
+                },
+                {
+                    "_id": "682e8c35a34dcba21d387033",
+                    "label": "대체일정",
+                    "value": "주변 자유 시간(가이드 미동행)"
+                }
+            ],
+            "img": ""
+        }
+    ],
+    "description_images": [],
+    "featured": false
+}

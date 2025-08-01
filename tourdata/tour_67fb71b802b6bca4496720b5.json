@@ -1,0 +1,76 @@
+{
+    "tourReviews": [],
+    "_id": "67fb71b802b6bca4496720b5",
+    "imgs": [
+        "https:\/\/tourdbzone.b-cdn.net\/product\/406086b4-e75c-41a7-b90c-314b3c245f46.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/3dcd472c-5fbe-4d6d-9c83-b2371c47a0d9.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/4e363257-b81d-4a25-a42c-c2a6cc63a7c0.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/c35cc538-10dd-4d75-a938-f0d23f6ac50a.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/1c574c85-85e7-4f07-8441-cf458032aea3.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/1da1831b-9c31-40dd-9f28-c1cea123a557.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/87c9f676-4418-4b26-910c-8ca28e32227b.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/ebbc7735-790e-4db1-92af-071a41399a9a.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/678b4477-28b0-4455-a9bf-4c9502be2104.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/c3fc7b98-03f0-4649-99ab-f221fe87fe95.jpg"
+    ],
+    "title": "[카멜리아][전통온천 호텔1박]  #료칸호텔#가이세키#라라포트#히타 마메다마치#후쿠오카 3일",
+    "price": 679000,
+    "price_k": 679000,
+    "price_b": 150000,
+    "category": [
+        "지방출발",
+        "일본(부산출발)",
+        "선박(큐슈)"
+    ],
+    "transportation": [
+        "카멜리아 : 부산항국제여객터미널 <-> 하카타항 카멜리아 선박이용"
+    ],
+    "meal": [
+        "가이세키 요리 : 2일차 석식 (가이세키요리)"
+    ],
+    "tourism": [
+        "유메노오오츠리바시 : 표고 777m의 일본에서 가장 높은 보행자전용 다리 입니다.",
+        "라라포트 : 대형 건담 모형이 있는 종합쇼핑몰",
+        "미야지다케 신사 : ▶큐슈 3대 신사 중 하나 미야지다케 신사 관광",
+        "마메다마치 : 옛 큐슈의 경제,문화의 중심지이자 히타 제일의 관광 명소",
+        "베이사이드 플레이스 : 하카타 부두에 조성된 종합 휴게시설"
+    ],
+    "stay": [
+        "우키하 호텔 , 유모토야호텔, 유유테이 호텔, 호주야 호텔 또는 동급호텔  : 온천이용 가능한 호텔(숙박은 출발1일전 확정되며 담당자를 통해 안내드립니다.)"
+    ],
+    "insurance": [
+        "해외 여행자보험(최대1억원\/KB손해보험)"
+    ],
+    "included_text": [
+        "[왕복 선박]",
+        "[TAX]",
+        "[유류할증료]",
+        "[일정표상의 관광지 입장료]",
+        "[일정표상의 식사]",
+        "[일정표상의 숙박]",
+        "[여행자 보험]",
+        "[전용차량]"
+    ],
+    "excluded_text": [
+        "[왕복 선박]",
+        "[TAX]",
+        "[유류할증료]",
+        "[일정표상의 관광지 입장료]",
+        "[일정표상의 식사]",
+        "[일정표상의 숙박]",
+        "[여행자 보험]",
+        "[전용차량]"
+    ],
+    "etcTour": [],
+    "description_images": [
+        "https:\/\/tourdbzone.b-cdn.net\/description\/5fdc8de1-57e0-4a83-bda3-f3d9ff8c811c.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/1c01d90e-853b-45e8-8ccb-9c15c0d2cff7.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/6fbcd24e-dc1a-4496-8248-d9a07a8244ae.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/1159ef19-35a6-4820-9cd9-4093b801d038.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/3ef37c88-7ef5-4591-a6d2-c3d7acf4d47b.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/c3bf3d3e-84b5-4498-8f74-43cd2ad8d746.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/351dfa81-353c-4ed0-b32f-eca6ca522e02.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/42074422-4c35-4664-bcf7-fc497176e74e.jpg"
+    ],
+    "featured": false
+}

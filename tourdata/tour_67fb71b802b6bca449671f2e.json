@@ -1,0 +1,160 @@
+{
+    "tourReviews": [],
+    "_id": "67fb71b802b6bca449671f2e",
+    "imgs": [
+        "https:\/\/tourdbzone.b-cdn.net\/product\/185fe219-33ea-4da2-8485-a76626ada82c.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/c084b8f1-4d0e-4a5d-a9bd-80fd69693f3f.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/c48329c6-edc9-4adc-a557-4503fee499d8.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/b1ef059a-82a7-4071-939c-63276bcabd2d.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/1e73c96a-cb2e-4695-b04c-95e3ba030b34.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/173340c5-67ba-481e-9b44-3a290073c505.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/c3981932-3527-4940-b627-ec0099b0558f.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/6414f2ab-4664-40b0-bb90-3f915d2fd00a.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/655a4cda-2d1d-46e7-9948-a2aa4e1a753b.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/06970bc2-1cc3-4390-b012-f641bfc40837.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/4a5e706a-4ce2-449a-ad11-78f52735db36.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/eaf5ca34-3ec8-47cf-9640-3bc5769930fd.jpg"
+    ],
+    "title": "[파리+프라하(#체스키) 8일] #반자유#공항픽업#가이드투어#체스키크롬노프",
+    "price": 2690000,
+    "price_k": 2440000,
+    "price_b": 0,
+    "category": [
+        "자유여행",
+        "유럽",
+        "프랑스"
+    ],
+    "transportation": [
+        "🛫 대한항공 : 실시간 항공 예약으로 기본운임 마감시 변동될수 있으며, 리턴 변경 및 추가 가능 합니다."
+    ],
+    "meal": [],
+    "tourism": [
+        "🎨 루브르 박물관 반일투어 : 38만 점의 작품들을 가이드의 역사속 숨은 이야기와 주요 작품에 대한 설명을 들을 수 있는 투어",
+        "🚢 파리 세느강유람선 : 파리여행의 필수! 세느강 유람선 티켓으로 낭만의 여행을 즐겨 보세요.",
+        "🚩 프라하 시내 오전 투어[프라하 성 내부 입장]  : 핵심 관광지에서 골목 구석구석까지 전문 가이드와 함께하는 투어",
+        "✨ 프라하 야경 투어  : 아름다운 프라하의 밤으로 떠나는 여행",
+        "🚍 체스키 크롬노프 투어 : 체코 여행의 필수 코스! 중세의 모습을 가장 잘 간직하고 있는 동화 속 마을"
+    ],
+    "stay": [
+        "🏰 준특급(일급), 준급호텔 : 전 일정 시내중심, 조식 포함, 가성비 좋은 호텔로 진행 됩니다."
+    ],
+    "insurance": [
+        "해외 여행자보험(최대1억원\/DB손해보험)"
+    ],
+    "included_text": [
+        "[왕복항공권]및 유류할증료, 항공TAX",
+        "[일정표상의 숙박]전 일정 시내 중심, 준급,준특급 호텔",
+        "[일정표상의 식사]전 일정 호텔 조식 서비스",
+        "[공항\/숙소 픽업]파리공항-&gt;호텔 전용차량 픽업 서비스",
+        "[중간구간 교통]파리-&gt;프라하 구간 항공권(수화물 포함)",
+        "[자유일정 시 가이드 서비스]파리-루브르박물관, 프라하- 시내 반일투어, 야경투어, 체스키크롬노프 차량 투어",
+        "[기타 관광 비용]파리 세느강 유람선 티켓, 할인쿠폰 등",
+        "[여행자 보험]"
+    ],
+    "excluded_text": [
+        "[왕복항공권]및 유류할증료, 항공TAX",
+        "[일정표상의 숙박]전 일정 시내 중심, 준급,준특급 호텔",
+        "[일정표상의 식사]전 일정 호텔 조식 서비스",
+        "[공항\/숙소 픽업]파리공항-&gt;호텔 전용차량 픽업 서비스",
+        "[중간구간 교통]파리-&gt;프라하 구간 항공권(수화물 포함)",
+        "[자유일정 시 가이드 서비스]파리-루브르박물관, 프라하- 시내 반일투어, 야경투어, 체스키크롬노프 차량 투어",
+        "[기타 관광 비용]파리 세느강 유람선 티켓, 할인쿠폰 등",
+        "[여행자 보험]"
+    ],
+    "etcTour": [
+        {
+            "_id": "682e8baba34dcba21d383e1e",
+            "title": "파리시내 오전 반일투어",
+            "description": "한국인 전문 가이드와함께하는 파리시내투어",
+            "info_list": [
+                {
+                    "_id": "682e8baba34dcba21d383e1f",
+                    "label": "요금",
+                    "value": "성인 : 45,000KRW \/  아동 : 45,000KRW \/  유아 : 0KRW"
+                },
+                {
+                    "_id": "682e8baba34dcba21d383e20",
+                    "label": "소요시간",
+                    "value": "약 3시간"
+                },
+                {
+                    "_id": "682e8baba34dcba21d383e21",
+                    "label": "대체일정",
+                    "value": "*해당투어는 현지에서 결정하는 선택관광이 아니며, 여행 출발 전 예약시 투어 추가 원하시는 분에 한해 안내 됩니다"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/8b413d42-93e5-4f11-bee6-049d8d0eb342.jpg"
+        },
+        {
+            "_id": "682e8baba34dcba21d383e22",
+            "title": "몽마르트 오후 반일투어",
+            "description": "파리 최고의 전망 몽마르뜨 언덕에서 가이드와 함께 구석구석둘러보는 알찬투어",
+            "info_list": [
+                {
+                    "_id": "682e8baba34dcba21d383e23",
+                    "label": "요금",
+                    "value": "성인 : 40,000KRW \/  아동 : 40,000KRW \/  유아 : 0KRW"
+                },
+                {
+                    "_id": "682e8baba34dcba21d383e24",
+                    "label": "소요시간",
+                    "value": "약 3시간"
+                },
+                {
+                    "_id": "682e8baba34dcba21d383e25",
+                    "label": "대체일정",
+                    "value": "*해당투어는 현지에서 결정하는 선택관광이 아니며, 여행 출발 전 예약시 투어 추가 원하시는 분에 한해 안내 됩니다"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/c3816dba-b8d5-46ab-979f-064e2d9168ee.jpg"
+        },
+        {
+            "_id": "682e8baba34dcba21d383e26",
+            "title": "오르세 미술관 오전 반일투어",
+            "description": "모네(Monet), 반고흐(Van Gogh)등 19세기를 대표하는 미술품들을 둘러봅니다.",
+            "info_list": [
+                {
+                    "_id": "682e8baba34dcba21d383e27",
+                    "label": "요금",
+                    "value": "성인 : 60,000KRW \/  아동 : 65,000KRW \/  유아 : 0KRW"
+                },
+                {
+                    "_id": "682e8baba34dcba21d383e28",
+                    "label": "소요시간",
+                    "value": "약 3시간"
+                },
+                {
+                    "_id": "682e8baba34dcba21d383e29",
+                    "label": "대체일정",
+                    "value": "*해당투어는 현지에서 결정하는 선택관광이 아니며, 여행 출발 전 예약시 투어 추가 원하시는 분에 한해 안내 됩니다"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/44cbb9e2-0af8-45af-a194-14f79567eced.jpg"
+        },
+        {
+            "_id": "682e8baba34dcba21d383e2a",
+            "title": "프라하 블타바강 유람선티켓",
+            "description": "블타바 강을 따라 약 50분간 프라하의 멋진 풍경을 크루즈로 즐겨보세요.",
+            "info_list": [
+                {
+                    "_id": "682e8baba34dcba21d383e2b",
+                    "label": "요금",
+                    "value": "성인 : 27,000KRW \/  아동 : 27,000KRW \/  유아 : 0KRW"
+                },
+                {
+                    "_id": "682e8baba34dcba21d383e2c",
+                    "label": "소요시간",
+                    "value": "약 50분"
+                },
+                {
+                    "_id": "682e8baba34dcba21d383e2d",
+                    "label": "대체일정",
+                    "value": ""
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/f3c152bb-08c0-4ead-8302-e3d3041db529.jpg"
+        }
+    ],
+    "description_images": [],
+    "featured": false
+}

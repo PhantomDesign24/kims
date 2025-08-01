@@ -1,0 +1,78 @@
+<IfModule mod_rewrite.c>
+    # 리라이팅 엔진 켜기
+    RewriteEngine On
+    
+    # 기본 리라이팅 베이스 설정 (도메인 루트로부터의 상대 경로)
+    # 이 값은 서버 환경에 따라 조정해야 할 수 있습니다.
+    # RewriteBase /
+    
+    # 실제 디렉토리나 파일이 아닌 경우에만 리라이팅 적용
+    RewriteCond %{REQUEST_FILENAME} !-f
+    RewriteCond %{REQUEST_FILENAME} !-d
+    
+    # 특정 URL 패턴 리라이팅
+    
+    # tour 페이지 - destination 파라미터가 있는 경우
+    RewriteRule ^tour$ tour.php [QSA,L]
+    
+    # tour 페이지 - ID 파라미터가 있는 경우
+    RewriteRule ^tour/([0-9]+)$ tour.php?id=$1 [L]
+    
+    # 마이페이지
+    RewriteRule ^mypage$ mypage.php [QSA,L]
+    
+    # 검색 페이지
+    RewriteRule ^search$ search.php [QSA,L]
+    
+    # 예약 상세 페이지
+    RewriteRule ^booking/([0-9]+)$ booking_detail.php?id=$1 [L]
+    
+    # 리뷰 수정 페이지
+    RewriteRule ^review/edit/([0-9]+)$ review_edit.php?id=$1 [L]
+    
+    # 기타 페이지들도 필요에 따라 추가 가능
+</IfModule>
+
+# 에러 페이지 설정
+ErrorDocument 404 /error.php?code=404
+ErrorDocument 500 /error.php?code=500
+
+# PHP 설정
+<IfModule mod_php7.c>
+    # PHP 오류 표시 설정
+    php_flag display_errors Off
+    php_value error_reporting E_ALL
+    
+    # 파일 업로드 설정
+    php_value upload_max_filesize 10M
+    php_value post_max_size 10M
+    
+    # 세션 설정
+    php_value session.cookie_httponly 1
+</IfModule>
+
+# 보안 헤더 설정
+<IfModule mod_headers.c>
+    # XSS 보호
+    Header set X-XSS-Protection "1; mode=block"
+    
+    # MIME 타입 스니핑 방지
+    Header set X-Content-Type-Options "nosniff"
+    
+    # 클릭재킹 방지
+    Header set X-Frame-Options "SAMEORIGIN"
+</IfModule>
+
+# 캐시 제어
+<IfModule mod_expires.c>
+    ExpiresActive On
+    
+    # 이미지, CSS, JavaScript 파일 캐싱
+    ExpiresByType image/jpeg "access plus 1 month"
+    ExpiresByType image/png "access plus 1 month"
+    ExpiresByType text/css "access plus 1 week"
+    ExpiresByType application/javascript "access plus 1 week"
+    
+    # HTML 문서는 캐싱하지 않음
+    ExpiresByType text/html "access plus 0 seconds"
+</IfModule>

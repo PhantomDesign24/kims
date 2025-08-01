@@ -1,0 +1,50 @@
+{
+    "tourReviews": [],
+    "_id": "67fb71b802b6bca44967225f",
+    "imgs": [
+        "https:\/\/tourdbzone.b-cdn.net\/product\/c185c5d0-6abb-4a82-8208-fe8bf50c1358.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/702a12b6-ae81-407f-9c41-140429ac4a4d.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/eb5c3745-25b5-4669-bea1-bc67a446166f.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/aa0ea031-3617-4522-8c1a-0bd3db25609d.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/6dff5383-b598-48ed-b32d-fa4c3284296e.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/b73a91db-2325-4b7a-ae99-e241a14ca593.jpg"
+    ],
+    "title": "[자유여행 2박3일✨]대한항공#애월#프라이빗#스탠포드호텔#렌터카 2박3일",
+    "price": 529000,
+    "price_k": 529000,
+    "price_b": 0,
+    "category": [
+        "자유여행",
+        "제주도",
+        "애월\/한림"
+    ],
+    "transportation": [
+        "김포-제주 왕복 항공권 : 김포-제주 왕복 항공권",
+        "렌터카(중형급\/LPG) 제공 : 렌터카(중형급\/LPG) 제공"
+    ],
+    "meal": [],
+    "tourism": [],
+    "stay": [
+        "스탠포드호텔 : 프라이빗한 공간"
+    ],
+    "insurance": [
+        "여행자보험이 적용되지 않는 상품입니다.\n▶국내여행자보험 불포함안내◀ 2014년 8월 7일부터 출발하는 모든 국내여행상품은 개인정보보호법(주민등록번호 처리의 제한)등 관련법률에 의거하여 개인정보(주민번호)수집이 불가함에 따라 국내여행자보험가입이 불포함으로 변경되었습니다. 여행자보험가입을 원하실 경우에는 개별가입을 권장합니다."
+    ],
+    "included_text": [
+        "[왕복항공권]김포-제주 왕복 대한항공",
+        "[TAX]",
+        "[유류할증료]",
+        "[일정표상의 숙박]스탠포드호텔 2박 (룸온니)",
+        "[전용차량]중형렌터카 (LPG)"
+    ],
+    "excluded_text": [
+        "[왕복항공권]김포-제주 왕복 대한항공",
+        "[TAX]",
+        "[유류할증료]",
+        "[일정표상의 숙박]스탠포드호텔 2박 (룸온니)",
+        "[전용차량]중형렌터카 (LPG)"
+    ],
+    "etcTour": [],
+    "description_images": [],
+    "featured": false
+}

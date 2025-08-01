@@ -1,0 +1,9 @@
+# PHP 세션 설정
+php_value session.cookie_lifetime 86400
+php_value session.gc_maxlifetime 86400
+php_value session.use_strict_mode 1
+php_value session.use_cookies 1
+php_value session.use_only_cookies 1
+php_value session.cookie_httponly 1
+php_value session.cookie_path "/"
+php_value session.cookie_domain ".phantomdesign.kr"

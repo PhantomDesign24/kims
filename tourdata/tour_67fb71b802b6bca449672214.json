@@ -1,0 +1,248 @@
+{
+    "tourReviews": [],
+    "_id": "67fb71b802b6bca449672214",
+    "imgs": [
+        "https:\/\/tourdbzone.b-cdn.net\/product\/ad910045-f6b8-4f62-8580-e83581858530.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/bf8b1442-59ad-4ec3-b410-acc87300e752.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/f1ef0a19-a2a6-44e8-ad33-513b2f43aac0.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/33dc2ad7-6ef5-486a-95bb-84446d6508af.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/2a5018e4-b00c-4e40-922b-fe59d5752f15.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/895dd944-bdd9-4a87-a30f-cf9bbcb4dfba.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/bc252595-8fec-4415-8193-a6ec4a69f645.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/ca48705a-143b-4390-aa51-908480223145.jpg"
+    ],
+    "title": "📍실시간항공📍[하늘 아래 첫 마을, 동양의 스위스] 하노이\/사파 #제주항공 #오후출발 #3박5일 #깟깟마을트래킹 #소수민족마을",
+    "price": 959000,
+    "price_k": 959000,
+    "price_b": 150000,
+    "category": [
+        "해외여행",
+        "동남아",
+        "하노이"
+    ],
+    "transportation": [],
+    "meal": [],
+    "tourism": [
+        "스트릿카 (매너팁 별도) : 베트남의 명물 스트릿카 탑승 체험입니다.(매너팁 별도)",
+        "사파 유러피안 거리 : 이색적이고 아름다운 유러피안 스타일의 정감어린 사파거리",
+        "깟깟마을 : 흐멍족의 전통이 살아 있는 사파 최대의 소수민족 마을",
+        "탁박폭포(실버폭포) : 전설이 담긴 사파 3대 폭포",
+        "함종산 : 600여종의 난초와 꽃 정원",
+        "판시판 케이블카 : 해발 3,143m의 베트남에서 가장 높은 산"
+    ],
+    "stay": [
+        "무엉탄 사라 호텔 : 하노이 4성급호텔 또는 동급",
+        "차우롱사파 : 사파 4성급호텔 또는 동급"
+    ],
+    "insurance": [
+        "해외 여행자보험(최대1억원\/KB손해보험)"
+    ],
+    "included_text": [
+        "[왕복항공권]",
+        "[TAX]",
+        "[제세공과금]",
+        "[유류할증료]유류할증료는 발권월에 따라 인상되거나 인하될 수 있습니다.",
+        "[일정표상의 숙박]성인2인1실 기준",
+        "[일정표상의 식사]",
+        "[일정표상의 관광지 입장료]",
+        "[여행자 보험]KB 1억원 여행자보험"
+    ],
+    "excluded_text": [
+        "[왕복항공권]",
+        "[TAX]",
+        "[제세공과금]",
+        "[유류할증료]유류할증료는 발권월에 따라 인상되거나 인하될 수 있습니다.",
+        "[일정표상의 숙박]성인2인1실 기준",
+        "[일정표상의 식사]",
+        "[일정표상의 관광지 입장료]",
+        "[여행자 보험]KB 1억원 여행자보험"
+    ],
+    "etcTour": [
+        {
+            "_id": "682e8bfba34dcba21d385740",
+            "title": "롯데 스카이 전망대",
+            "description": "탁트인 하노이전경과 최대 호수 서호의 아경 느낄수있음",
+            "info_list": [
+                {
+                    "_id": "682e8bfba34dcba21d385741",
+                    "label": "요금",
+                    "value": "성인 : 30USD \/  아동 : 30USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8bfba34dcba21d385742",
+                    "label": "소요시간",
+                    "value": "약 1시간 30분"
+                },
+                {
+                    "_id": "682e8bfba34dcba21d385743",
+                    "label": "대체일정",
+                    "value": "자유행동시간이며 가이드가 동행하지않습니다.(차량대기)"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/263017b0-bf60-49af-802e-9a7c0576b733.jpg"
+        },
+        {
+            "_id": "682e8bfba34dcba21d385744",
+            "title": "쎈레스토랑",
+            "description": "전통식과 퓨전음식등을 맛볼수 있는 최대규모의 레스토랑",
+            "info_list": [
+                {
+                    "_id": "682e8bfba34dcba21d385745",
+                    "label": "요금",
+                    "value": "성인 : 40USD \/  아동 : 40USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8bfba34dcba21d385746",
+                    "label": "소요시간",
+                    "value": "약 1시간"
+                },
+                {
+                    "_id": "682e8bfba34dcba21d385747",
+                    "label": "대체일정",
+                    "value": "자유행동시간이며 가이드가 동행하지않습니다. \/ 일반 현지식 또는 한식으로 진행 후 투어차량내에서 대기"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/d6c6216a-06de-4f7b-a684-f4d4e8488199.jpg"
+        },
+        {
+            "_id": "682e8bfba34dcba21d385748",
+            "title": "전신마사지 2시간",
+            "description": "여행의 피로를 풀어주는 전신마사지",
+            "info_list": [
+                {
+                    "_id": "682e8bfba34dcba21d385749",
+                    "label": "요금",
+                    "value": "성인 : 40USD \/  아동 : 40USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8bfba34dcba21d38574a",
+                    "label": "소요시간",
+                    "value": "약 2시간"
+                },
+                {
+                    "_id": "682e8bfba34dcba21d38574b",
+                    "label": "대체일정",
+                    "value": "자유행동시간이며 가이드가 동행하지않습니다.(마사지샵대기)"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/10278abb-49a4-41ad-b6d9-e3b8a2071aea.jpg"
+        },
+        {
+            "_id": "682e8bfba34dcba21d38574c",
+            "title": "전신마사지 1시간",
+            "description": "여행의 피로를 풀어주는 전신마사지",
+            "info_list": [
+                {
+                    "_id": "682e8bfba34dcba21d38574d",
+                    "label": "요금",
+                    "value": "성인 : 20USD \/  아동 : 20USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8bfba34dcba21d38574e",
+                    "label": "소요시간",
+                    "value": "약 1시간"
+                },
+                {
+                    "_id": "682e8bfba34dcba21d38574f",
+                    "label": "대체일정",
+                    "value": "자유행동시간이며 가이드가 동행하지않습니다.(마사지샵대기)"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/e888e320-e23a-43b6-ae76-5f7cd1b1ffd8.jpg"
+        },
+        {
+            "_id": "682e8bfba34dcba21d385750",
+            "title": "야간시티투어",
+            "description": "야간 시티 투어를 통해 색다른 매력의 베트남을  느끼실 수 있습니다.",
+            "info_list": [
+                {
+                    "_id": "682e8bfba34dcba21d385751",
+                    "label": "요금",
+                    "value": "성인 : 40USD \/  아동 : 40USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8bfba34dcba21d385752",
+                    "label": "소요시간",
+                    "value": ""
+                },
+                {
+                    "_id": "682e8bfba34dcba21d385753",
+                    "label": "대체일정",
+                    "value": "차량 및 주변 대기"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/a3778ec0-54cd-464b-b6da-cdaf66d0a25e.jpg"
+        },
+        {
+            "_id": "682e8bfba34dcba21d385754",
+            "title": "사파 특식",
+            "description": "고산지대에서 양식되는 사파특유의 철갑상어샤브샤브+송어회",
+            "info_list": [
+                {
+                    "_id": "682e8bfba34dcba21d385755",
+                    "label": "요금",
+                    "value": "성인 : 50USD \/  아동 : 50USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8bfba34dcba21d385756",
+                    "label": "소요시간",
+                    "value": ""
+                },
+                {
+                    "_id": "682e8bfba34dcba21d385757",
+                    "label": "대체일정",
+                    "value": "일정 내 식사"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/74e575c6-e083-4202-b4b6-00a07d78f0f5.jpg"
+        },
+        {
+            "_id": "682e8bfba34dcba21d385758",
+            "title": "베이뷔페",
+            "description": "베이 뷔페",
+            "info_list": [
+                {
+                    "_id": "682e8bfba34dcba21d385759",
+                    "label": "요금",
+                    "value": "성인 : 50USD \/  아동 : 50USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8bfba34dcba21d38575a",
+                    "label": "소요시간",
+                    "value": ""
+                },
+                {
+                    "_id": "682e8bfba34dcba21d38575b",
+                    "label": "대체일정",
+                    "value": "차량 및 주변 대기"
+                }
+            ],
+            "img": ""
+        },
+        {
+            "_id": "682e8bfba34dcba21d38575c",
+            "title": "하노이 2층 버스 투어",
+            "description": "하노이 2층 버스 투어",
+            "info_list": [
+                {
+                    "_id": "682e8bfba34dcba21d38575d",
+                    "label": "요금",
+                    "value": "성인 : 40USD \/  아동 : 40USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8bfba34dcba21d38575e",
+                    "label": "소요시간",
+                    "value": ""
+                },
+                {
+                    "_id": "682e8bfba34dcba21d38575f",
+                    "label": "대체일정",
+                    "value": "차량 및 주변 대기"
+                }
+            ],
+            "img": ""
+        }
+    ],
+    "description_images": [],
+    "featured": false
+}

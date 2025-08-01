@@ -1,0 +1,57 @@
+{
+    "tourReviews": [],
+    "_id": "67fb71b802b6bca449671f54",
+    "imgs": [
+        "https:\/\/tourdbzone.b-cdn.net\/product\/f06966eb-33c7-4881-bfb4-2fd64d6f527b.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/f059dcd9-0912-4c54-90d6-b0ed30610d68.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/0cefc2ac-8600-46d6-8250-22b399094dfc.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/3155ea8d-d6ee-4bd4-8d2d-498e09e464f3.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/1637786c-f160-42b3-b36c-e716321d352c.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/a06912a2-e786-4cf8-a3c6-08bfe52c6ac0.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/5b5c452e-a5cc-475a-9f7a-d439c967dddc.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/5b62f768-7963-4f2f-8b8d-8089c0cb90f8.jpg"
+    ],
+    "title": "[제주항공\/오전출발] 미드타운리처드슨 4성급 에어텔 3박4일(조식+여행자보험 포함)",
+    "price": 1029000,
+    "price_k": 1029000,
+    "price_b": 150000,
+    "category": [
+        "자유여행",
+        "대만\/홍콩\/마카오",
+        "타이페이"
+    ],
+    "transportation": [],
+    "meal": [
+        "호텔조식 : 전 일정 호텔조식 포함"
+    ],
+    "tourism": [],
+    "stay": [
+        "미드타운 리처드슨 : 편리한 교통과 편안한 생활공간으로 서비스하는 호텔입니다.",
+        "후 하우스 타이베이 : 가까운 지하철 역세권 닝샤야시장과 도보 거리에 위치한 호텔",
+        "참참호텔 타이페이 : 반차오역에서 5분거리, 지하철, 기차 이용 편리"
+    ],
+    "insurance": [
+        "해외 여행자보험(최대1억원\/KB손해보험)"
+    ],
+    "included_text": [
+        "[왕복항공권]왕복 항공권",
+        "[TAX]인천공항세, 현지공항세, 관광기금, 제세공과금",
+        "[유류할증료]",
+        "[일정표상의 숙박]2인1실 기준",
+        "[조식]호텔 조식",
+        "[여행자 보험]"
+    ],
+    "excluded_text": [
+        "[왕복항공권]왕복 항공권",
+        "[TAX]인천공항세, 현지공항세, 관광기금, 제세공과금",
+        "[유류할증료]",
+        "[일정표상의 숙박]2인1실 기준",
+        "[조식]호텔 조식",
+        "[여행자 보험]"
+    ],
+    "etcTour": [],
+    "description_images": [
+        "https:\/\/tourdbzone.b-cdn.net\/description\/151c369a-11f8-4a60-ab43-47b5b724bbc1.jpg"
+    ],
+    "featured": false
+}

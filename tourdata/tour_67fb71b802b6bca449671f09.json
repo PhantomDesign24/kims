@@ -1,0 +1,71 @@
+{
+    "tourReviews": [],
+    "_id": "67fb71b802b6bca449671f09",
+    "imgs": [
+        "https:\/\/tourdbzone.b-cdn.net\/product\/7552918a-ff59-491e-9f0d-bf1ac6dce83b.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/1fc92d82-8b66-4045-b5bf-5ec04164a2d2.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/39906af0-4b7e-4f67-a2c8-ab947da01c1c.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/00f21fc2-fe3f-4be4-a942-237a88655b52.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/ae9695c5-7473-41fa-b1f0-3813ef49749a.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/7b0a3773-afd3-40ee-831b-c56a043c63c1.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/4abe284d-e401-4bc1-867c-c31ea39366c2.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/5f339763-715f-4e09-badd-2b4661f4b664.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/db22471a-d680-4757-a24c-a38cea20c663.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/60151581-8834-4362-82a3-81aaf6c1fa88.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/60357a9a-df50-4b9f-9ac8-d35a62e219a0.jpg"
+    ],
+    "title": "[미식+ 대한항공] NO팁NO옵션NO쇼핑 치앙마이 님만해민\/구시가지\/나이트바자\/미슐랭 맛집 5일",
+    "price": 1249000,
+    "price_k": 1249000,
+    "price_b": 150000,
+    "category": [
+        "자유여행",
+        "미식+"
+    ],
+    "transportation": [],
+    "meal": [],
+    "tourism": [
+        "왓우몽 : 왕이 기도 하던 전용 공간인 성스러운 터널 사원 왓우몽",
+        "반캉왓 : 치앙마이의 핫플레이스 반캉왓 둘러보기",
+        "치앙마이 나이트 바자 Night Bazaar : 치앙마이의 쇼핑과 먹거리를 한데 모은 야시장입니다.",
+        "코끼리 힐링 캠프장 : 사랑으로 돌보는 코끼리 힐링 캠프장",
+        "시크릿가든 : 영화 아바타를 연상케하는 아름다운 숲속의 다양한 (7개 절벽, 폭포, 꽃정원, 우림 등) 절경 감상",
+        "왓체디루앙 : 란나제국의 58m 사리탑이 있는 왓체디루앙 관광",
+        "올드시티(조망) : 5개의 성문으로 싸인 치앙마이 올드시티",
+        "왓 프라탓 도이수텝 : 산상의 사원 도이수텝",
+        "님만해민 : 맛집, 카페, 쇼핑 볼거리 즐길 거리로 가득 찬 HOT PLACE 님만해민 거리 둘러보기",
+        "싼캄팽 공예마을 : 수공예품으로 유명한 싼캄팽 민예마을 관광 및 쇼핑"
+    ],
+    "stay": [
+        "두앙타완 호텔 치앙마이 : 치앙마이 번화가 나이트바자 근접 위치한  4성급 호텔",
+        "아모라타페 : 치앙마이 대표 명소로 손꼽히는 타패 게이트에서 도보로 5분 거리에 위치한 호텔"
+    ],
+    "insurance": [
+        "해외 여행자보험(최대1억원\/KB손해보험)"
+    ],
+    "included_text": [
+        "[왕복항공권]인천-치앙마이 직항 이용",
+        "[가이드\/기사 경비]노팁 상품입니다.",
+        "[TAX]인천\/현지 공항 세금",
+        "[유류할증료]유가 변동에 따라 매월 변동 예정",
+        "[일정표상의 숙박]두앙타완 또는 4성급 동급 예정",
+        "[일정표상의 식사]현지식3회, 특식3회 진행",
+        "[일정표상의 관광지 입장료]",
+        "[여행자 보험]KB손해보험",
+        "[전용차량]6~9명 진행 시 승합차 이용, 10명 이상 진행 시 중형 버스 이용 예정"
+    ],
+    "excluded_text": [
+        "[왕복항공권]인천-치앙마이 직항 이용",
+        "[가이드\/기사 경비]노팁 상품입니다.",
+        "[TAX]인천\/현지 공항 세금",
+        "[유류할증료]유가 변동에 따라 매월 변동 예정",
+        "[일정표상의 숙박]두앙타완 또는 4성급 동급 예정",
+        "[일정표상의 식사]현지식3회, 특식3회 진행",
+        "[일정표상의 관광지 입장료]",
+        "[여행자 보험]KB손해보험",
+        "[전용차량]6~9명 진행 시 승합차 이용, 10명 이상 진행 시 중형 버스 이용 예정"
+    ],
+    "etcTour": [],
+    "description_images": [],
+    "featured": false
+}

@@ -1,0 +1,52 @@
+{
+    "tourReviews": [],
+    "_id": "67fb71b802b6bca449672273",
+    "imgs": [
+        "https:\/\/tourdbzone.b-cdn.net\/product\/46957c56-6b9c-433e-8b22-289483a599d0.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/f8a3a15a-7132-43f8-88e7-5b1fb602d4f5.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/c8cc6447-c0db-4fa8-a260-0fdb0ffb68d8.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/6821b6fc-069c-43b9-a633-10235ec66212.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/64f20d45-d7bf-4784-80c3-73ec601a3c13.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/2a4ba61b-17e5-4be8-a9a4-54a4ac26bc3f.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/38e9b50a-2bb9-41bb-b41b-2096bfd757ef.jpg"
+    ],
+    "title": "[2인실 1인요금\/에어카텔\/2박3일]#대한항공#서귀포JS호텔#렌터카 제주자유여행",
+    "price": 409000,
+    "price_k": 409000,
+    "price_b": 0,
+    "category": [
+        "국내여행",
+        "제주 자유여행",
+        "서귀포\/중문"
+    ],
+    "transportation": [
+        "[김포↔제주] 왕복항공권 : 김포출발 13~14시대 \/ 제주출발 20~21시대",
+        "★위 항공 일정은 예정 시간입니다.★ : 출발 3일 전 별도 안내 예정, 시간대 지정 불가",
+        "렌터카(중형급\/LPG) 제공 : 렌터카(중형급\/LPG) 제공"
+    ],
+    "meal": [],
+    "tourism": [],
+    "stay": [
+        "서귀포JS호텔 : 서귀포 중심에 위치한 4성급호텔"
+    ],
+    "insurance": [
+        "여행자보험이 적용되지 않는 상품입니다."
+    ],
+    "included_text": [
+        "[왕복항공권]",
+        "[TAX]",
+        "[유류할증료]",
+        "[일정표상의 숙박]",
+        "[전용차량]"
+    ],
+    "excluded_text": [
+        "[왕복항공권]",
+        "[TAX]",
+        "[유류할증료]",
+        "[일정표상의 숙박]",
+        "[전용차량]"
+    ],
+    "etcTour": [],
+    "description_images": [],
+    "featured": false
+}

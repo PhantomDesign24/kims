@@ -1,0 +1,182 @@
+{
+    "tourReviews": [],
+    "_id": "67fb71b802b6bca449672030",
+    "imgs": [
+        "https:\/\/tourdbzone.b-cdn.net\/product\/5a1d38ee-cc42-4f9c-9cdb-92e4e7d12575.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/5d66e32f-c26a-4285-ac15-799d3a1510d9.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/84534cbe-7853-4c1f-9a71-cf3b1b27a7cb.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/c48c1d2a-5c58-4948-8c77-7299300673b8.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/8e25b5ce-d0bb-4c71-9ae9-70e53ba28a05.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/00d4c8bc-7bbd-4f95-9b39-0de37a0119d6.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/1acbbd2d-074e-4088-b679-55f53bfd1a4e.jpg"
+    ],
+    "title": "[부산출발]액티비티천국라오스\/비엔티엔\/방비엥\/루앙프라방 에어부산 실속 3박5일&4박6일",
+    "price": 899000,
+    "price_k": 899000,
+    "price_b": 150000,
+    "category": [
+        "지방출발",
+        "동남아(부산출발)",
+        "라오스"
+    ],
+    "transportation": [],
+    "meal": [],
+    "tourism": [
+        "탐논동굴 : 탑논동굴에서 튜브를 타고 직접 들어가서 동굴의 신비함을 체험합니다.",
+        "탐쌍동굴 : 코끼리 모양의 종유석이 있는 탐쌍동굴 관광합니다.",
+        "블루라군 : 매력적인 에메랄드 빛을 가진 천연 풀장",
+        "빠뚜싸이 : 라오스를 대표하는 얼굴로 1957년 건립 된 건축물",
+        "왓씨무앙 : 신성한 바위를 부처와 같이 모신 사원",
+        "쏭강 카약 래프팅 : 쏭강에서의 카약 래프팅체험(약1시간소요)",
+        "탁발행렬  : 붉은 가사를 입은 스님들의 탁발하는 발걸음에서 하루가 시작된다."
+    ],
+    "stay": [
+        "더 그랜드 리버사이드 호텔 방비엥 : 4성급 또는 동급",
+        "타위쑥호텔 : 방비엥 시내쪽에 가깝게 위치해 있으며 호텔 바로 앞 쏭강이 있습니다.",
+        "VANSANA LPQ HOTEL : 반사나 루앙 호텔"
+    ],
+    "insurance": [
+        "해외 여행자보험(최대1억원\/DB손해보험)"
+    ],
+    "included_text": [
+        "[왕복항공권]",
+        "[일정표상의 숙박]",
+        "[일정표상의 식사]",
+        "[일정표상의 관광지 입장료]",
+        "[여행자 보험]",
+        "[전용차량]"
+    ],
+    "excluded_text": [
+        "[왕복항공권]",
+        "[일정표상의 숙박]",
+        "[일정표상의 식사]",
+        "[일정표상의 관광지 입장료]",
+        "[여행자 보험]",
+        "[전용차량]"
+    ],
+    "etcTour": [
+        {
+            "_id": "682e8bc0a34dcba21d38403c",
+            "title": "롱테일보트",
+            "description": "모터보트를 타고 쏭강을 관광하는 보트 체험",
+            "info_list": [
+                {
+                    "_id": "682e8bc0a34dcba21d38403d",
+                    "label": "요금",
+                    "value": "성인 : 30USD \/  아동 : 30USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8bc0a34dcba21d38403e",
+                    "label": "소요시간",
+                    "value": "약 30분"
+                },
+                {
+                    "_id": "682e8bc0a34dcba21d38403f",
+                    "label": "대체일정",
+                    "value": "자유행동시간이며 가이드가 동행하지않습니다.(차량대기)"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/e0e2af79-a89f-49b2-9526-4c8c90d1b265.jpg"
+        },
+        {
+            "_id": "682e8bc0a34dcba21d384040",
+            "title": "버기카",
+            "description": "블루라군까지 운전하여 다녀올 수 있는 액티비티 체험",
+            "info_list": [
+                {
+                    "_id": "682e8bc0a34dcba21d384041",
+                    "label": "요금",
+                    "value": "성인 : 50USD \/  아동 : 50USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8bc0a34dcba21d384042",
+                    "label": "소요시간",
+                    "value": "약 1시간"
+                },
+                {
+                    "_id": "682e8bc0a34dcba21d384043",
+                    "label": "대체일정",
+                    "value": "자유행동시간이며 가이드가 동행하지않습니다.(차량대기)"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/ef9aec53-6c88-4c32-a3ef-67bc4f1f5575.jpg"
+        },
+        {
+            "_id": "682e8bc0a34dcba21d384044",
+            "title": "짚라인",
+            "description": "열대우림에서 두 줄에 의지해 하늘을 가르는 짜릿한 체험",
+            "info_list": [
+                {
+                    "_id": "682e8bc0a34dcba21d384045",
+                    "label": "요금",
+                    "value": "성인 : 60USD \/  아동 : 60USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8bc0a34dcba21d384046",
+                    "label": "소요시간",
+                    "value": "약 1시간"
+                },
+                {
+                    "_id": "682e8bc0a34dcba21d384047",
+                    "label": "대체일정",
+                    "value": "자유행동시간이며 가이드가 동행하지않습니다.(차량대기)"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/54c9ce65-155a-46df-b547-59511f8577e9.jpg"
+        },
+        {
+            "_id": "682e8bc0a34dcba21d384048",
+            "title": "평양식당",
+            "description": "북한식당",
+            "info_list": [
+                {
+                    "_id": "682e8bc0a34dcba21d384049",
+                    "label": "요금",
+                    "value": "성인 : 50USD \/  아동 : 50USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8bc0a34dcba21d38404a",
+                    "label": "소요시간",
+                    "value": ""
+                },
+                {
+                    "_id": "682e8bc0a34dcba21d38404b",
+                    "label": "대체일정",
+                    "value": "미진행시 일반식사로 진행됩니다."
+                }
+            ],
+            "img": ""
+        },
+        {
+            "_id": "682e8bc0a34dcba21d38404c",
+            "title": "전신마사지 2시간",
+            "description": "전신마사지 2시간 (팁 $5 별도)",
+            "info_list": [
+                {
+                    "_id": "682e8bc0a34dcba21d38404d",
+                    "label": "요금",
+                    "value": "성인 : 40USD \/  아동 : 40USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8bc0a34dcba21d38404e",
+                    "label": "소요시간",
+                    "value": ""
+                },
+                {
+                    "_id": "682e8bc0a34dcba21d38404f",
+                    "label": "대체일정",
+                    "value": ""
+                }
+            ],
+            "img": ""
+        }
+    ],
+    "description_images": [
+        "https:\/\/tourdbzone.b-cdn.net\/description\/f10bc47e-b769-438e-963a-d0466e1df1c3.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/5843c2d0-ee0b-43ca-a030-b1c403254ef4.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/2714fbba-2e6e-4157-aac7-bacbe1a607c8.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/f10459f4-c7fa-438e-ad1e-897e86552f45.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/88da60df-1c63-43d4-955d-7b82cd28844d.jpg"
+    ],
+    "featured": false
+}

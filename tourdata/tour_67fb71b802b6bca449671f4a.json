@@ -1,0 +1,106 @@
+{
+    "tourReviews": [],
+    "_id": "67fb71b802b6bca449671f4a",
+    "imgs": [
+        "https:\/\/tourdbzone.b-cdn.net\/product\/df5473ca-a0e9-40cd-be3e-f7b233148e79.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/83e4888e-8d3d-48b3-9c89-9b6e7d72e7bf.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/6eef2f76-7ba4-4a72-b542-042014a4331c.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/a4a2815a-bc49-41f5-8af5-4d9f8aae1b1b.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/b27744d8-0d33-41b8-bcbf-39ac6af3d464.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/833b22d2-9380-41dc-9176-c652e1bf12ac.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/0493c10c-7aea-44f3-b21d-8aa6fa4780c7.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/befd70ab-6ed6-41a0-864b-611532dd4732.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/f44df7fd-044e-4fa5-be51-aaab4770513e.jpg"
+    ],
+    "title": "[프라하+비엔나 8일] #반자유#공항픽업#가이드투어",
+    "price": 2490000,
+    "price_k": 1867500,
+    "price_b": 0,
+    "category": [
+        "자유여행",
+        "유럽",
+        "동유럽\/발칸"
+    ],
+    "transportation": [
+        "🛫 대한항공 : 실시간 항공 예약으로 기본운임 마감시 변동될수 있으며, 리턴 변경 및 일정 추가 가능 합니다."
+    ],
+    "meal": [],
+    "tourism": [
+        "🚩 프라하 시내 오전 투어[프라하 성 내부 입장]  : 핵심 관광지에서 골목 구석구석까지 전문 가이드와 함께하는 투어",
+        "🚍 체스키 크롬노프 투어 : 체코 여행의 필수 코스! 중세의 모습을 가장 잘 간직하고 있는 동화 속 마을"
+    ],
+    "stay": [
+        "🏰 준급호텔 : 전 일정 시내중심, 교통 편리한 위치의 호텔로 안내드립니다."
+    ],
+    "insurance": [
+        "해외 여행자보험(최대1억원\/KB손해보험)"
+    ],
+    "included_text": [
+        "[왕복항공권] 대한항공 왕복 국제선 항공권 및 텍스",
+        "[일정표상의 숙박] 전 일정 시내중심 준급호텔 숙박",
+        "[일정표상의 식사] 전 일정 호텔 조식 서비스",
+        "[중간구간 교통] 프라하-비엔나 이동 열차티켓(2등석)",
+        "[공항\/숙소 픽업] 프라하 공항 - 호텔 전용차량 픽업 서비스(편도,1회)",
+        "[기타 관광 비용] 프라하 시내 전문 가이드투어(오전), 체스키크롬로프 투어",
+        "[여행자 보험]"
+    ],
+    "excluded_text": [
+        "[왕복항공권] 대한항공 왕복 국제선 항공권 및 텍스",
+        "[일정표상의 숙박] 전 일정 시내중심 준급호텔 숙박",
+        "[일정표상의 식사] 전 일정 호텔 조식 서비스",
+        "[중간구간 교통] 프라하-비엔나 이동 열차티켓(2등석)",
+        "[공항\/숙소 픽업] 프라하 공항 - 호텔 전용차량 픽업 서비스(편도,1회)",
+        "[기타 관광 비용] 프라하 시내 전문 가이드투어(오전), 체스키크롬로프 투어",
+        "[여행자 보험]"
+    ],
+    "etcTour": [
+        {
+            "_id": "682e8b97a34dcba21d383c5c",
+            "title": "프라하 블타바강 유람선티켓",
+            "description": "블타바 강을 따라 약 50분간 프라하의 멋진 풍경을 크루즈로 즐겨보세요.",
+            "info_list": [
+                {
+                    "_id": "682e8b97a34dcba21d383c5d",
+                    "label": "요금",
+                    "value": "성인 : 27,000KRW \/  아동 : 27,000KRW \/  유아 : 0KRW"
+                },
+                {
+                    "_id": "682e8b97a34dcba21d383c5e",
+                    "label": "소요시간",
+                    "value": "약 50분"
+                },
+                {
+                    "_id": "682e8b97a34dcba21d383c5f",
+                    "label": "대체일정",
+                    "value": ""
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/5204042a-7d54-4918-a959-38504187067c.jpg"
+        },
+        {
+            "_id": "682e8b97a34dcba21d383c60",
+            "title": "비엔나 시내 전일투어",
+            "description": "고전과 낭만의 중심이었던 비엔나를 여행하는 하루알찬코스",
+            "info_list": [
+                {
+                    "_id": "682e8b97a34dcba21d383c61",
+                    "label": "요금",
+                    "value": "성인 : 90,000KRW \/  아동 : 90,000KRW \/  유아 : 0KRW"
+                },
+                {
+                    "_id": "682e8b97a34dcba21d383c62",
+                    "label": "소요시간",
+                    "value": "약 8시간"
+                },
+                {
+                    "_id": "682e8b97a34dcba21d383c63",
+                    "label": "대체일정",
+                    "value": ""
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/eed8dfc9-eb97-456e-9ba3-939eeb44ea63.jpg"
+        }
+    ],
+    "description_images": [],
+    "featured": false
+}

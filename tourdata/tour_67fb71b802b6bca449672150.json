@@ -1,0 +1,77 @@
+{
+    "tourReviews": [],
+    "_id": "67fb71b802b6bca449672150",
+    "imgs": [
+        "https:\/\/tourdbzone.b-cdn.net\/product\/f5cf6cf9-9acc-465d-a7b5-ecaf4f515407.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/85491fb6-c83b-4a8b-b130-644eb5afca2c.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/dff3337c-6792-4b4d-afa9-67eeeac8e58a.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/8a06d287-5859-4d70-bc2e-93d2d7317ce5.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/b1d32980-d938-495b-a926-87f9065afcbe.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/dff2bb58-3026-4ec5-b42a-f74d76e471e4.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/ba8a4463-b677-4b5b-afd9-768976f5f66e.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/fd6a219e-c039-4a03-a7e5-2003a702adf1.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/ac0dd675-8fff-4128-89fa-c777d4a2b7af.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/b0a4e975-112f-4639-8b58-7a1fbeeceb65.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/fe6dc88a-03de-43ea-b178-aff5fcf54505.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/667bb79b-0287-4f1f-8991-d9efb0ced7aa.jpg"
+    ],
+    "title": "한편의 영화, 뉴질랜드 북섬 6일 #와이헤케섬 #레드우드 #아그로돔농장팜투어",
+    "price": 3340000,
+    "price_k": 3240000,
+    "price_b": 400000,
+    "category": [
+        "해외여행",
+        "호주\/뉴질랜드",
+        "뉴질랜드"
+    ],
+    "transportation": [
+        "대한항공 : 국적기 이용"
+    ],
+    "meal": [
+        "스테이크 : 와이토모(Waitomo Caves) 레스토랑에서 스테이크 중식",
+        "항이식 : 마오리 전통요리, 항이식"
+    ],
+    "tourism": [
+        "와이헤케 섬 : 아름다운 해변과 포도밭, 다양한 와이너리 등 천혜의 자연환경으로 유명한 섬",
+        "미타이 마오리 마을 : 매혹적인 마오리 문화 공연을 볼 수 있는 장소",
+        "쿠이라우 지열공원 : 지열로인하여 달궈진 물이 하늘로 솟아오르는 간혈천을 볼 수 있는 공원",
+        "와이토모 : 8대 불가사의 반딧불이 석회동굴 (*현지 사정으로 입장 불가시 대체 일정으로 대체 될 수 있습니다.)",
+        "타우포 호수 : 뉴질랜드에서 가장 큰 호수",
+        "레드우드 수목원 : 아름드리 나무로 가득한 레드우드 수목원",
+        "폴리네시안 스파 : 유황의 도시를 느낄 수 있는 폴리네시안 스파 온천욕",
+        "로토루아 시내관광 : 가버먼트 가든, 로토루아 호수 등 관광",
+        "아그로돔 농장 : 뉴질랜드의 전형적인 농장 모습, 아그로돔 농장+팜투어",
+        "스카이라인 : 로토루아 스카이라인 곤돌라 탑승 및 뷔페 식사",
+        "오클랜드 시내관광 : 오클랜드 시내 명소 관광(와이테마 항구, 미션베이 등 조망)"
+    ],
+    "stay": [
+        "Distinction Rotorua Hotel  : 로토루아 중심부에 위치한 4성급 호텔",
+        "HOLIDAY INN AUCKLAND AIRPORT  : 오클랜드에 위치한 4성급 호텔"
+    ],
+    "insurance": [
+        "해외 여행자보험(최대1억원\/KB손해보험)"
+    ],
+    "included_text": [
+        "[왕복항공권]",
+        "[유류할증료]",
+        "[TAX]",
+        "[일정표상의 식사]",
+        "[일정표상의 숙박]",
+        "[일정표상의 관광지 입장료]",
+        "[여행자 보험]",
+        "[전용차량]"
+    ],
+    "excluded_text": [
+        "[왕복항공권]",
+        "[유류할증료]",
+        "[TAX]",
+        "[일정표상의 식사]",
+        "[일정표상의 숙박]",
+        "[일정표상의 관광지 입장료]",
+        "[여행자 보험]",
+        "[전용차량]"
+    ],
+    "etcTour": [],
+    "description_images": [],
+    "featured": false
+}

@@ -1,0 +1,151 @@
+{
+    "tourReviews": [],
+    "_id": "67fb71b802b6bca4496721ce",
+    "imgs": [
+        "https:\/\/tourdbzone.b-cdn.net\/product\/a6bd434c-2c44-43c8-97ee-f381ea1ed7fc.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/20dd0799-5558-44f9-b0d4-e449e595fe43.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/7815d2da-7f3d-4145-983e-f78288915f4c.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/1ec23ec1-8ae9-4dc6-b7cc-58abe825cac7.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/e88c8a99-285c-46a8-9498-2560341d3656.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/5b633da5-971d-469e-9555-669b971c7fa4.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/ddffd0a0-8506-469c-a5f5-cb368d6df123.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/1f8f45a3-63e0-4415-9b81-826f1f80ef3e.jpg"
+    ],
+    "title": "[발리\/짐바란] 대한항공 5일 모벤픽 리조트 #완벽한자유여행 #왕복항공권+여행자보험",
+    "price": 1609000,
+    "price_k": 1309000,
+    "price_b": 150000,
+    "category": [
+        "해외여행",
+        "동남아",
+        "발리"
+    ],
+    "transportation": [
+        "📍 대한항공 참고사항 : 해당 항공사는 실시간 예약조건입니다. 예약시점과 결제시점에 상품가격이 달라질 수 있습니다."
+    ],
+    "meal": [],
+    "tourism": [],
+    "stay": [
+        "모벤픽 리조트 앤 스파 짐바란 : 비치 접근성이 좋으며 다양한 편의시설을 보유한 특급리조트"
+    ],
+    "insurance": [
+        "해외 여행자보험(최대1억원\/KB손해보험)"
+    ],
+    "included_text": [
+        "[왕복항공권]",
+        "[TAX]",
+        "[유류할증료]　발권일에 따라 변동될 수 있으며 이에 따른 추가비용이 발생 될 수 있습니다",
+        "[일정표상의 숙박]",
+        "[일정표상의 식사]",
+        "[여행자 보험]"
+    ],
+    "excluded_text": [
+        "[왕복항공권]",
+        "[TAX]",
+        "[유류할증료]　발권일에 따라 변동될 수 있으며 이에 따른 추가비용이 발생 될 수 있습니다",
+        "[일정표상의 숙박]",
+        "[일정표상의 식사]",
+        "[여행자 보험]"
+    ],
+    "etcTour": [
+        {
+            "_id": "682e8c2ba34dcba21d386aaa",
+            "title": "*울루와뚜+데이클럽 (남부투어)",
+            "description": "울루와뚜 사원+가루다 공원+빠당빠당 비치\/슬루반 비치 (식사 미제공)",
+            "info_list": [
+                {
+                    "_id": "682e8c2ba34dcba21d386aab",
+                    "label": "요금",
+                    "value": "성인 : 80USD \/  아동 : 80USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8c2ba34dcba21d386aac",
+                    "label": "소요시간",
+                    "value": "약 5시간"
+                },
+                {
+                    "_id": "682e8c2ba34dcba21d386aad",
+                    "label": "대체일정",
+                    "value": ""
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/5aa1be7f-023d-4abf-a632-e759f2258bb9.jpg"
+        },
+        {
+            "_id": "682e8c2ba34dcba21d386aae",
+            "title": "*렘푸양 사원+발리스윙 (동부투어)",
+            "description": "렘푸양 사원+띠르따 강가+발리스윙 (식사 미제공)",
+            "info_list": [
+                {
+                    "_id": "682e8c2ba34dcba21d386aaf",
+                    "label": "요금",
+                    "value": "성인 : 130USD \/  아동 : 130USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8c2ba34dcba21d386ab0",
+                    "label": "소요시간",
+                    "value": "약 12시간"
+                },
+                {
+                    "_id": "682e8c2ba34dcba21d386ab1",
+                    "label": "대체일정",
+                    "value": ""
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/cb58c218-f6eb-4d9e-bfa9-390dc7044155.jpg"
+        },
+        {
+            "_id": "682e8c2ba34dcba21d386ab2",
+            "title": "*우붓 투어 (동부투어)",
+            "description": "띠르따 앰플 사원+우붓 왕궁+우붓 시장+사라스와띠 사원+몽키 포레스트 (석식 제공)",
+            "info_list": [
+                {
+                    "_id": "682e8c2ba34dcba21d386ab3",
+                    "label": "요금",
+                    "value": "성인 : 120USD \/  아동 : 120USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8c2ba34dcba21d386ab4",
+                    "label": "소요시간",
+                    "value": "약 7시간"
+                },
+                {
+                    "_id": "682e8c2ba34dcba21d386ab5",
+                    "label": "대체일정",
+                    "value": ""
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/3ab0f0db-fbb7-4d75-b72e-a70d7b2e0e15.jpg"
+        },
+        {
+            "_id": "682e8c2ba34dcba21d386ab6",
+            "title": "*따나롯 해상사원+짱구 (북부투어)",
+            "description": "따만아윤 사원+따나롯 해상사원+짱구 러브 앵커 마켓 (식사 미제공)",
+            "info_list": [
+                {
+                    "_id": "682e8c2ba34dcba21d386ab7",
+                    "label": "요금",
+                    "value": "성인 : 90USD \/  아동 : 90USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8c2ba34dcba21d386ab8",
+                    "label": "소요시간",
+                    "value": "약 6시간"
+                },
+                {
+                    "_id": "682e8c2ba34dcba21d386ab9",
+                    "label": "대체일정",
+                    "value": ""
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/6afa439e-37d8-4ebb-8768-f649264badf4.jpg"
+        }
+    ],
+    "description_images": [
+        "https:\/\/tourdbzone.b-cdn.net\/description\/78abdcc7-d142-4bcd-9d38-e3badb7d3014.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/b7964e96-54d6-4259-8b96-764927d95772.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/d5d3c44f-e534-495a-a260-1a46a019b249.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/468d6775-fc41-46fe-8b8a-f27be66e521a.jpg"
+    ],
+    "featured": false
+}

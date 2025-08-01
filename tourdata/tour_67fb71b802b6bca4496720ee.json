@@ -1,0 +1,341 @@
+{
+    "tourReviews": [],
+    "_id": "67fb71b802b6bca4496720ee",
+    "imgs": [
+        "https:\/\/tourdbzone.b-cdn.net\/product\/b81d5df9-aab5-4073-80cd-00902af26824.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/75b58988-9c0e-4e9b-b097-f0bf12fef625.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/305589a7-cecb-4884-ae6b-1422a7eb24e8.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/d3320f71-a22a-477c-a218-42ed81d9da9a.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/6f78f103-1a86-4b57-99d3-1fc785472331.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/bfd3a8f3-341c-45e8-b60c-8417fa212759.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/8d6d03ce-e700-4cb8-ac2f-402ca6a4ba8a.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/28f80ff1-9fa9-4475-9b7c-dfd14bffee0b.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/43ea8586-eabb-423a-afd8-1125db3caea8.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/e2b5c251-ae4c-4db2-adc3-664a39a5ef9b.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/d623c5bd-e804-4c69-a609-c70217dac8ec.jpg"
+    ],
+    "title": "[오전출발\/오후도착] 기내박없는 대한항공 장가계\/원가계 완전정복 #전일정월드체인투숙#전신마사지#VIP리무진 5일",
+    "price": 949000,
+    "price_k": 949000,
+    "price_b": 150000,
+    "category": [
+        "해외여행",
+        "중국\/몽골\/중앙아시아",
+        "장가계"
+    ],
+    "transportation": [],
+    "meal": [],
+    "tourism": [
+        "무릉도원 장가계 : 신비로운 자연의 모습을 그대로 간직한 장가계",
+        "천문산풍경구 : 천문산(케이블카)+천문동(에스컬레이터)+통천대도(셔틀버스)",
+        "천자산풍경구 : 어필봉+선녀헌화+천대서해+하룡공원",
+        "원가계풍경구 : 천하제일교+미혼대+후화원+백룡엘리베이터",
+        "보봉호유람(유람선+VIP셔틀탑승) : 장가계의 비취 반자연, 반인공의 거대한 보봉호수",
+        "백룡엘리베이터 : 세계에서 가장 높고 빠른 엘리베이터",
+        "십리화랑(모노레일) : 한폭의 산수화 같이 기이한 봉우리와 암석",
+        "금편계곡 : 한줄기의 깊고 고요한 협곡인 금편계곡",
+        "장가계의 랜드마크 72기루 (외부관광) : 새롭게 오픈한 장가계의 랜드마크"
+    ],
+    "stay": [],
+    "insurance": [
+        "해외 여행자보험(최대1억원\/kB손해보험)"
+    ],
+    "included_text": [
+        "[왕복항공권]",
+        "[TAX]",
+        "[일정표상의 숙박]",
+        "[일정표상의 식사]",
+        "[일정표상의 관광지 입장료]",
+        "[여행자 보험]",
+        "[전용차량]"
+    ],
+    "excluded_text": [
+        "[왕복항공권]",
+        "[TAX]",
+        "[일정표상의 숙박]",
+        "[일정표상의 식사]",
+        "[일정표상의 관광지 입장료]",
+        "[여행자 보험]",
+        "[전용차량]"
+    ],
+    "etcTour": [
+        {
+            "_id": "682e8bfba34dcba21d3854e8",
+            "title": "공중전원",
+            "description": "마치 공중에 떠 있는 듯한 느낌에 전원",
+            "info_list": [
+                {
+                    "_id": "682e8bfba34dcba21d3854e9",
+                    "label": "요금",
+                    "value": "성인 : 50USD \/  아동 : 50USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8bfba34dcba21d3854ea",
+                    "label": "소요시간",
+                    "value": "약 1시간"
+                },
+                {
+                    "_id": "682e8bfba34dcba21d3854eb",
+                    "label": "대체일정",
+                    "value": "주변 자유시간 (가이드 미동행)"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/de49aa2f-da81-4fb8-ac36-fb052dcf66b1.jpg"
+        },
+        {
+            "_id": "682e8bfba34dcba21d3854ec",
+            "title": "대협곡+유리다리",
+            "description": "대협곡 관광의 완전체 코스",
+            "info_list": [
+                {
+                    "_id": "682e8bfba34dcba21d3854ed",
+                    "label": "요금",
+                    "value": "성인 : 100USD \/  아동 : 100USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8bfba34dcba21d3854ee",
+                    "label": "소요시간",
+                    "value": "약 2시간"
+                },
+                {
+                    "_id": "682e8bfba34dcba21d3854ef",
+                    "label": "대체일정",
+                    "value": "주변 자유시간 (가이드 미동행)"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/5c3f2f4b-2344-4061-bd6e-d382d23fd017.jpg"
+        },
+        {
+            "_id": "682e8bfba34dcba21d3854f0",
+            "title": "양가계",
+            "description": "신성하고 험준한 풍경을 자랑하는 원시적인 풍경구",
+            "info_list": [
+                {
+                    "_id": "682e8bfba34dcba21d3854f1",
+                    "label": "요금",
+                    "value": "성인 : 40USD \/  아동 : 40USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8bfba34dcba21d3854f2",
+                    "label": "소요시간",
+                    "value": "약 2시간"
+                },
+                {
+                    "_id": "682e8bfba34dcba21d3854f3",
+                    "label": "대체일정",
+                    "value": "주변 자유시간 (가이드 미동행)"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/4564840f-3e4d-45ba-924b-6ecb5346205c.jpg"
+        },
+        {
+            "_id": "682e8bfba34dcba21d3854f4",
+            "title": "천문산 동선",
+            "description": "천문산 동쪽의 아름다운 경치를 볼 수 있는 코스",
+            "info_list": [
+                {
+                    "_id": "682e8bfba34dcba21d3854f5",
+                    "label": "요금",
+                    "value": "성인 : 30USD \/  아동 : 30USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8bfba34dcba21d3854f6",
+                    "label": "소요시간",
+                    "value": "약 1시간"
+                },
+                {
+                    "_id": "682e8bfba34dcba21d3854f7",
+                    "label": "대체일정",
+                    "value": "주변 자유시간 (가이드 미동행)"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/eca63ccf-54b1-4aa4-8bda-ffad025f3e2b.jpg"
+        },
+        {
+            "_id": "682e8bfba34dcba21d3854f8",
+            "title": "천문산사+귀곡잔도+유리잔도",
+            "description": "천문산 서쪽의 아름다운 경치를 볼 수 있는 코스",
+            "info_list": [
+                {
+                    "_id": "682e8bfba34dcba21d3854f9",
+                    "label": "요금",
+                    "value": "성인 : 45USD \/  아동 : 45USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8bfba34dcba21d3854fa",
+                    "label": "소요시간",
+                    "value": "약 1시간"
+                },
+                {
+                    "_id": "682e8bfba34dcba21d3854fb",
+                    "label": "대체일정",
+                    "value": "주변 자유시간 (가이드 미동행)"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/5d4ec376-da1d-4c9f-ba1c-24f27596dc6c.jpg"
+        },
+        {
+            "_id": "682e8bfba34dcba21d3854fc",
+            "title": "천문호선 또는 천고정쇼 또는 매력상서쇼",
+            "description": "중국3대 뮤지컬 OR 소수민족 공연 OR 중국전통공연",
+            "info_list": [
+                {
+                    "_id": "682e8bfba34dcba21d3854fd",
+                    "label": "요금",
+                    "value": "성인 : 50USD \/  아동 : 50USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8bfba34dcba21d3854fe",
+                    "label": "소요시간",
+                    "value": "약 1시간"
+                },
+                {
+                    "_id": "682e8bfba34dcba21d3854ff",
+                    "label": "대체일정",
+                    "value": "주변 자유 시간(가이드 미동행)"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/5b298b22-3a14-443d-9039-0c0ed46deb6e.jpg"
+        },
+        {
+            "_id": "682e8bfba34dcba21d385500",
+            "title": "황석채 (왕복케이블카)",
+            "description": "산수화 같은 풍경을 볼 수 있는 코스",
+            "info_list": [
+                {
+                    "_id": "682e8bfba34dcba21d385501",
+                    "label": "요금",
+                    "value": "성인 : 50USD \/  아동 : 50USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8bfba34dcba21d385502",
+                    "label": "소요시간",
+                    "value": "약 1시간"
+                },
+                {
+                    "_id": "682e8bfba34dcba21d385503",
+                    "label": "대체일정",
+                    "value": "주변 자유시간 (가이드 미동행)"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/a7afdda3-77ec-45dd-84c8-3b38286b0b9e.jpg"
+        },
+        {
+            "_id": "682e8bfba34dcba21d385504",
+            "title": "발마사지 (50분, ※매너팁 별도)",
+            "description": "여행의 피로를 싹 풀어주는 발마사지 50분",
+            "info_list": [
+                {
+                    "_id": "682e8bfba34dcba21d385505",
+                    "label": "요금",
+                    "value": "성인 : 20USD \/  아동 : 20USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8bfba34dcba21d385506",
+                    "label": "소요시간",
+                    "value": "약 50분"
+                },
+                {
+                    "_id": "682e8bfba34dcba21d385507",
+                    "label": "대체일정",
+                    "value": "주변 자유 시간(가이드 미동행)"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/bbeddc8e-32a5-425d-a7f2-5ff7df8db2ea.jpg"
+        },
+        {
+            "_id": "682e8bfba34dcba21d385508",
+            "title": "전신마사지 (60분, ※매너팁 별도)",
+            "description": "여행의 피로를 싹 풀어주는 전신마사지",
+            "info_list": [
+                {
+                    "_id": "682e8bfba34dcba21d385509",
+                    "label": "요금",
+                    "value": "성인 : 30USD \/  아동 : 30USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8bfba34dcba21d38550a",
+                    "label": "소요시간",
+                    "value": "약 1시간"
+                },
+                {
+                    "_id": "682e8bfba34dcba21d38550b",
+                    "label": "대체일정",
+                    "value": "주변 자유 시간(가이드 미동행)"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/a8d2a6fd-4cdb-49d2-8dcc-985bde3d3ea8.jpg"
+        },
+        {
+            "_id": "682e8bfba34dcba21d38550c",
+            "title": "발+전신마사지 (90분, ※ 매너팁 별도)",
+            "description": "여행의 피로를 싹 풀어주는 발+전신마사지",
+            "info_list": [
+                {
+                    "_id": "682e8bfba34dcba21d38550d",
+                    "label": "요금",
+                    "value": "성인 : 40USD \/  아동 : 40USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8bfba34dcba21d38550e",
+                    "label": "소요시간",
+                    "value": "약 90분"
+                },
+                {
+                    "_id": "682e8bfba34dcba21d38550f",
+                    "label": "대체일정",
+                    "value": "주변 자유 시간(가이드 미동행)"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/75b1f4f3-391b-4b35-85ba-48d0a5d5ba14.jpg"
+        },
+        {
+            "_id": "682e8bfba34dcba21d385510",
+            "title": "칠성산(케이블카)",
+            "description": "장가계의 새롭게 주목받고 있는 풍경구",
+            "info_list": [
+                {
+                    "_id": "682e8bfba34dcba21d385511",
+                    "label": "요금",
+                    "value": "성인 : 50USD \/  아동 : 50USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8bfba34dcba21d385512",
+                    "label": "소요시간",
+                    "value": "약 1시간"
+                },
+                {
+                    "_id": "682e8bfba34dcba21d385513",
+                    "label": "대체일정",
+                    "value": "주변 자유시간 (가이드 미동행)"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/b04eb9c9-47cb-45b3-86a4-a4cfcb3d43b1.jpg"
+        },
+        {
+            "_id": "682e8bfba34dcba21d385514",
+            "title": "양꼬치무제한 + 음료or주류(1인1병제공)",
+            "description": "중국하면 생각나는 대표적인 음식 양꼬치",
+            "info_list": [
+                {
+                    "_id": "682e8bfba34dcba21d385515",
+                    "label": "요금",
+                    "value": "성인 : 30USD \/  아동 : 30USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8bfba34dcba21d385516",
+                    "label": "소요시간",
+                    "value": "약 1시간"
+                },
+                {
+                    "_id": "682e8bfba34dcba21d385517",
+                    "label": "대체일정",
+                    "value": "일반식사 제공"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/9f427c40-c986-45cc-bba1-6edd043be3d7.jpg"
+        }
+    ],
+    "description_images": [],
+    "featured": false
+}

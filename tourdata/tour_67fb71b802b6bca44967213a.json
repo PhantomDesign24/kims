@@ -1,0 +1,66 @@
+{
+    "tourReviews": [],
+    "_id": "67fb71b802b6bca44967213a",
+    "imgs": [
+        "https:\/\/tourdbzone.b-cdn.net\/product\/27491cb0-9550-476b-9e5c-8bfb62fd55c0.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/2936df0f-e233-488a-bd35-d393fda00bd7.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/3bb9d212-99c7-4e86-9ee1-6cf4405a6f85.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/4d053a6f-056c-4887-87f2-ee5dbed83444.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/aee8b7eb-3dc9-4899-801b-7374b323c97e.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/4f52b4bc-af57-469c-a0d5-10e51a01b06e.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/1b032c60-5ab3-4d2f-a4a1-954adc0b97fe.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/e8d274d9-8e00-4605-94e2-d767957cd7dc.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/42ef9d24-cdb0-429d-b480-6cafaf8dc9c8.jpg"
+    ],
+    "title": "큐슈3일 #사가IN-OUT#겨울일루미네이션 #크리스마스마켓 #하우스텐보스#온천호텔",
+    "price": 999000,
+    "price_k": 999000,
+    "price_b": 100000,
+    "category": [
+        "해외여행",
+        "일본",
+        "큐슈"
+    ],
+    "transportation": [
+        "티웨이항공  : 인천 <-> 사가 티웨이항공 이용"
+    ],
+    "meal": [],
+    "tourism": [
+        "녹나무&다케오신사 : 토토로나무로 유명한 1100년된 신비로운 녹나무가 있는 다케오신사",
+        "미후네야마라쿠엔 :  옛 귀족의 별장이었던 곳으로 자연을 이용한 정원 미후네야마라쿠엔",
+        "우레시노 온천마을  족욕 체험 (※타월별도준비) : 우레시노 온천마을 산책 &시볼트 족욕 체험 (※타월별도준비)",
+        "우레시노 온천마을 : 피부를 부드럽게 만들어주는 알칼리 성분의 공중 온천탕과 개인 온천탕으로 유명한 강변 마을",
+        "다자이후덴만구 : 학문의 신 스가와라미치자네 공을 모시는 신사"
+    ],
+    "stay": [
+        "구마모토 세키아 호텔 또는 동급(트윈 2인1실) : 온천 이용 가능한 호텔 \/  (2인실기준, 화실,양실 랜덤배정)",
+        "우레시노온천 우레시노칸 또는 동급 (2인 1실\/화실또는양실) : 우레시노온천 우레시노칸 또는 동급 (2인 1실)",
+        "하우스텐보스 덴하그 또는 동급 (2인1실) : 북해의 네덜란드, 해안을 바라보는 하우스텐보스 호텔만의 특별한 경험"
+    ],
+    "insurance": [
+        "해외 여행자보험(최대1억원\/KB손해보험)"
+    ],
+    "included_text": [
+        "[왕복항공권]",
+        "[조식]",
+        "[일정표상의 숙박]",
+        "[일정표상의 식사]",
+        "[일정표상의 관광지 입장료]",
+        "[여행자 보험]",
+        "[현지공항세]",
+        "[유류할증료]"
+    ],
+    "excluded_text": [
+        "[왕복항공권]",
+        "[조식]",
+        "[일정표상의 숙박]",
+        "[일정표상의 식사]",
+        "[일정표상의 관광지 입장료]",
+        "[여행자 보험]",
+        "[현지공항세]",
+        "[유류할증료]"
+    ],
+    "etcTour": [],
+    "description_images": [],
+    "featured": false
+}

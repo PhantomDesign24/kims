@@ -1,0 +1,201 @@
+{
+    "tourReviews": [],
+    "_id": "67fb71b802b6bca4496720c7",
+    "imgs": [
+        "https:\/\/tourdbzone.b-cdn.net\/product\/69476e8b-b30f-4c4e-82ee-c07e617b9235.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/69909305-9185-4cb7-8325-2d4989eae883.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/2c650861-6ddf-4f01-847f-314993869064.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/cb2df8c8-7d4a-47a9-bb98-57c527a0eec6.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/93131e81-9f18-49e3-8255-d1cb9b5fefe4.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/e9cfcf0f-d0bd-477b-9e5e-f52586d92648.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/7029fae7-9fd6-4b48-afc8-a254a062b059.jpg"
+    ],
+    "title": "[자유롭게 느껴본 나트랑] #대구출발 #비엣젯항공 #월드체인 #쉐라톤3박 #1DAY 자유시간 #빈원더스 1일 자유이용권 #5성급 #야시장 #시내관광 세미패키지 5일",
+    "price": 719000,
+    "price_k": 719000,
+    "price_b": 150000,
+    "category": [
+        "지방출발",
+        "동남아(부산출발)",
+        "대구출발",
+        "청주출발",
+        "나트랑\/달랏"
+    ],
+    "transportation": [],
+    "meal": [],
+    "tourism": [
+        "빈원더스  : 나트랑 내 최고의 워터파크&놀이공원&사파리",
+        "포나가르 사원 : 캄보디아의 앙코르와트 축소판 포나가르사원",
+        "롱선사 : 14M의 거대한 백불상이 있는 불교사원 롱선사",
+        "담재래시장 : 흥정하는 재미가 있는 나트랑 최대 규모 전통시장"
+    ],
+    "stay": [
+        "쉐라톤 나트랑 호텔 & 스파 : 5성급호텔 또는 동급"
+    ],
+    "insurance": [
+        "해외 여행자보험(최대1억원\/KB손해보험)"
+    ],
+    "included_text": [
+        "[왕복항공권]",
+        "[유류할증료]",
+        "[일정표상의 숙박]월드체인 쉐라톤 5성급 호텔 \/\/ 2인 1실 기준 나트랑3박 \/ 더블, 트윈 랜덤 (현지 사정에 따라 동급 호텔로 변경 될 수 있습니다.)",
+        "[일정표상의 식사]",
+        "[일정표상의 관광지 입장료]",
+        "[여행자 보험]최대 1억 보상 보험 (※외국 국적자는 가입 진행 불가능합니다.)",
+        "[전용차량]"
+    ],
+    "excluded_text": [
+        "[왕복항공권]",
+        "[유류할증료]",
+        "[일정표상의 숙박]월드체인 쉐라톤 5성급 호텔 \/\/ 2인 1실 기준 나트랑3박 \/ 더블, 트윈 랜덤 (현지 사정에 따라 동급 호텔로 변경 될 수 있습니다.)",
+        "[일정표상의 식사]",
+        "[일정표상의 관광지 입장료]",
+        "[여행자 보험]최대 1억 보상 보험 (※외국 국적자는 가입 진행 불가능합니다.)",
+        "[전용차량]"
+    ],
+    "etcTour": [
+        {
+            "_id": "682e8bf1a34dcba21d385108",
+            "title": "나트랑 호핑투어",
+            "description": "스노클링+비치해변",
+            "info_list": [
+                {
+                    "_id": "682e8bf1a34dcba21d385109",
+                    "label": "요금",
+                    "value": "성인 : 100USD \/  아동 : 100USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8bf1a34dcba21d38510a",
+                    "label": "소요시간",
+                    "value": "약 4시간"
+                },
+                {
+                    "_id": "682e8bf1a34dcba21d38510b",
+                    "label": "대체일정",
+                    "value": "주변 자유시간 제공"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/5e117126-6fc8-47ef-9e31-bc776fbf9e3a.jpg"
+        },
+        {
+            "_id": "682e8bf1a34dcba21d38510c",
+            "title": "★베트남 전통 마사지",
+            "description": "아시아에서 최고로 인정받고있는 베트남 전통  마사지",
+            "info_list": [
+                {
+                    "_id": "682e8bf1a34dcba21d38510d",
+                    "label": "요금",
+                    "value": "성인 : 50USD \/  아동 : 50USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8bf1a34dcba21d38510e",
+                    "label": "소요시간",
+                    "value": "2시간"
+                },
+                {
+                    "_id": "682e8bf1a34dcba21d38510f",
+                    "label": "대체일정",
+                    "value": "마사지샵 또는 주변대기"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/c1712ee7-d0d0-4acc-857e-9f6576198be2.jpg"
+        },
+        {
+            "_id": "682e8bf1a34dcba21d385110",
+            "title": "★야간 시티투어 (씨클로)",
+            "description": "야간시티투어+ 씨클로 + 4색맥주 +피자",
+            "info_list": [
+                {
+                    "_id": "682e8bf1a34dcba21d385111",
+                    "label": "요금",
+                    "value": "성인 : 60USD \/  아동 : 60USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8bf1a34dcba21d385112",
+                    "label": "소요시간",
+                    "value": "약 2시간"
+                },
+                {
+                    "_id": "682e8bf1a34dcba21d385113",
+                    "label": "대체일정",
+                    "value": "호텔대기"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/384c0093-eace-4dd0-989f-a07aacd6ba04.jpg"
+        },
+        {
+            "_id": "682e8bf1a34dcba21d385114",
+            "title": "씨푸드뷔페",
+            "description": "다양한 해산물을 즐길 수 있는 씨푸드 뷔페 ( $60~ $130)",
+            "info_list": [
+                {
+                    "_id": "682e8bf1a34dcba21d385115",
+                    "label": "요금",
+                    "value": "성인 : 100USD \/  아동 : 100USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8bf1a34dcba21d385116",
+                    "label": "소요시간",
+                    "value": ""
+                },
+                {
+                    "_id": "682e8bf1a34dcba21d385117",
+                    "label": "대체일정",
+                    "value": "일반식"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/d8cfaa9a-1e28-47bd-ba41-57c1355efab9.jpg"
+        },
+        {
+            "_id": "682e8bf1a34dcba21d385118",
+            "title": "★나트랑 밤바다 야경투어($50)",
+            "description": "빈원더스 야간 케이블카 포함",
+            "info_list": [
+                {
+                    "_id": "682e8bf1a34dcba21d385119",
+                    "label": "요금",
+                    "value": "성인 : 50USD \/  아동 : 50USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8bf1a34dcba21d38511a",
+                    "label": "소요시간",
+                    "value": "약 1시간 30분"
+                },
+                {
+                    "_id": "682e8bf1a34dcba21d38511b",
+                    "label": "대체일정",
+                    "value": ""
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/8ebb39a9-af97-49b5-b48b-5947a4001413.jpg"
+        },
+        {
+            "_id": "682e8bf1a34dcba21d38511c",
+            "title": "★아이리조트 머드온천",
+            "description": "머드스파가 유명한 나트랑에서 피부와 함께 마음도 힐링할 수 있는 이색 관광지",
+            "info_list": [
+                {
+                    "_id": "682e8bf1a34dcba21d38511d",
+                    "label": "요금",
+                    "value": "성인 : 50USD \/  아동 : 50USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8bf1a34dcba21d38511e",
+                    "label": "소요시간",
+                    "value": ""
+                },
+                {
+                    "_id": "682e8bf1a34dcba21d38511f",
+                    "label": "대체일정",
+                    "value": ""
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/002354bb-f46e-4961-87e0-8defeb8e520e.jpg"
+        }
+    ],
+    "description_images": [
+        "https:\/\/tourdbzone.b-cdn.net\/description\/142a3fa3-155c-4510-aabc-d66504689603.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/aa72511a-bb19-4787-9ed2-013cd7662be5.jpg"
+    ],
+    "featured": false
+}

@@ -1,0 +1,211 @@
+{
+    "tourReviews": [],
+    "_id": "67fb71b802b6bca4496721ea",
+    "imgs": [
+        "https:\/\/tourdbzone.b-cdn.net\/product\/8f3fe66f-bf18-45a0-80b1-be5b8c7da0c0.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/8fc0db6f-3d58-4052-88ff-c26f77629e10.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/d78c9923-b0b9-4835-86e6-8f1aae61341e.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/3a660168-7e21-495f-86f1-38dd52a1b926.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/28973d2f-e17b-4c20-a92c-1223d6c3b655.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/556a567c-e37d-4010-9dcc-44d9be945cc0.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/baf1a843-a41b-456f-b985-903103875483.jpg"
+    ],
+    "title": "[내가 찾은 힐링포인트] 동유럽3국 7일 (오\/체\/독) #할슈타트 #쉔부른궁전 #프라하야경투어",
+    "price": 2199000,
+    "price_k": 2199000,
+    "price_b": 500000,
+    "category": [
+        "해외여행",
+        "유럽\/아프리카",
+        "동유럽"
+    ],
+    "transportation": [
+        "티웨이 : 프랑크푸르트 왕복 직항 탑승 \/ A330-200 기종 운항 (좌석 배치 2-4-2 배열) \/ 한국인 승무원  \/ 1인 23KG \/ 기내식 2회씩 제공"
+    ],
+    "meal": [
+        "4대 특식 : 보헤미안립스, 스비치코바, 호이리게, 슈니첼"
+    ],
+    "tourism": [
+        "프라하 도보야간투어 : 낮처럼 아름다운 프라하의 밤! 까를교. 빛과 성의 어우러짐이 아름다운 프라하성과 구시가지의 야경을 감상할 수 있습니다.",
+        "할슈타트 : 아름다운 호수마을 할슈타트",
+        "쉔부른 궁전 : 합스부르크 왕가의 여름별궁 쉔부른 궁전",
+        "장크트 길겐 : 모차르트 어머니 생가가 있는 장크트 길겐 마을",
+        "게트라이데 거리 : 구시가의 대표적인 번화가 게트라이데 거리",
+        "뷔르츠부르크 궁전 : 독일 남부의 뷔르츠부르크에 있는 궁전",
+        "체스키크룸로프 : 아기자기한 동화속 마을같은 체스키크룸로프"
+    ],
+    "stay": [
+        "전 일정 1-2급 호텔(3-4성급) 숙박  : 2인 1실 숙박 \/ 3인 여행 시 엑스트라 베드 제공 또는 룸조인 , 싱글룸 사용 가능"
+    ],
+    "insurance": [
+        "해외 여행자보험(최대1억원\/KB손해보험)"
+    ],
+    "included_text": [
+        "[왕복항공권] 티웨이항공",
+        "[TAX]",
+        "[제세공과금]",
+        "[유류할증료] 유류할증료는 매달 변동가격이 적용되므로 변경 될 수 있습니다.",
+        "[일정표상의 숙박] 1~2급 호텔 숙박 (2인 1실 기준)",
+        "[일정표상의 식사] 4대특식포함 - 스비치코바, 보헤미안립스, 호이리게, 슈니첼",
+        "[일정표상의 관광지 입장료]",
+        "[전용차량] 45인승 대형버스",
+        "[여행자 보험] 1억원(KB손해보험가입) \/ *여행기간동안만 적용\/연령별 차등적용, *11개월 이하, 81세 이상: 보험가입 제외"
+    ],
+    "excluded_text": [
+        "[왕복항공권] 티웨이항공",
+        "[TAX]",
+        "[제세공과금]",
+        "[유류할증료] 유류할증료는 매달 변동가격이 적용되므로 변경 될 수 있습니다.",
+        "[일정표상의 숙박] 1~2급 호텔 숙박 (2인 1실 기준)",
+        "[일정표상의 식사] 4대특식포함 - 스비치코바, 보헤미안립스, 호이리게, 슈니첼",
+        "[일정표상의 관광지 입장료]",
+        "[전용차량] 45인승 대형버스",
+        "[여행자 보험] 1억원(KB손해보험가입) \/ *여행기간동안만 적용\/연령별 차등적용, *11개월 이하, 81세 이상: 보험가입 제외"
+    ],
+    "etcTour": [
+        {
+            "_id": "682e8c2ba34dcba21d386ada",
+            "title": "프라하 트램 시티투어 +카를교탑 (내부)",
+            "description": "프라하의 골목 골목을 지나는 아기자기한 트램을 탑승하여 가이드의 설명과 함께 숨은 명소를 찾아보면서 화약탑 전망대에 올라 프라하의 경치를 감상합니다.",
+            "info_list": [
+                {
+                    "_id": "682e8c2ba34dcba21d386adb",
+                    "label": "요금",
+                    "value": "성인 : 50유로 \/  아동 : 50유로 \/  유아 : 0유로"
+                },
+                {
+                    "_id": "682e8c2ba34dcba21d386adc",
+                    "label": "소요시간",
+                    "value": "약 1시간 30분 소요"
+                },
+                {
+                    "_id": "682e8c2ba34dcba21d386add",
+                    "label": "대체일정",
+                    "value": "인솔자와 함께 구시가지 광장으로 도보이동 후 개별 자유시간을 갖습니다. (가이드 미동행)"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/1448ca0b-b00f-4801-b55c-1a5227d5266e.jpg"
+        },
+        {
+            "_id": "682e8c2ba34dcba21d386ade",
+            "title": "비투스대성당 내부관람+황금소로",
+            "description": "비투스대성당 내부관람+황금소로",
+            "info_list": [
+                {
+                    "_id": "682e8c2ba34dcba21d386adf",
+                    "label": "요금",
+                    "value": "성인 : 50유로 \/  아동 : 50유로 \/  유아 : 0유로"
+                },
+                {
+                    "_id": "682e8c2ba34dcba21d386ae0",
+                    "label": "소요시간",
+                    "value": "1시간"
+                },
+                {
+                    "_id": "682e8c2ba34dcba21d386ae1",
+                    "label": "대체일정",
+                    "value": "미참여시 프라하 성 광장에서 자유시간 후 구시가로 도보 이동"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/2187d728-12d8-4360-883d-b38c48af25db.jpg"
+        },
+        {
+            "_id": "682e8c2ba34dcba21d386ae2",
+            "title": "벨베데레 궁전 미술관",
+            "description": "<키스>로 유명한 화가 클림트와 그의 제자 에곤쉴레의 작품 등을 가이드의 회화설명과 함께 내부 관람합니다.",
+            "info_list": [
+                {
+                    "_id": "682e8c2ba34dcba21d386ae3",
+                    "label": "요금",
+                    "value": "성인 : 50유로 \/  아동 : 50유로 \/  유아 : 0유로"
+                },
+                {
+                    "_id": "682e8c2ba34dcba21d386ae4",
+                    "label": "소요시간",
+                    "value": "약 1시간 소요"
+                },
+                {
+                    "_id": "682e8c2ba34dcba21d386ae5",
+                    "label": "대체일정",
+                    "value": "근처에서 개별 자유시간을 갖습니다. (가이드\/인솔자 미동행)"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/979ca4ba-ade4-47c1-b58d-1e775656fda6.jpg"
+        },
+        {
+            "_id": "682e8c2ba34dcba21d386ae6",
+            "title": "링스트라세(환상도로) 워킹투어+카페체험",
+            "description": "비엔나의 고풍스런 건축물이 즐비한 도로 링스트라세를 가이드의 설명과 함께 도보로 둘러보면서 비엔나의 카페를 즐길 수 있습니다.",
+            "info_list": [
+                {
+                    "_id": "682e8c2ba34dcba21d386ae7",
+                    "label": "요금",
+                    "value": "성인 : 40유로 \/  아동 : 40유로 \/  유아 : 0유로"
+                },
+                {
+                    "_id": "682e8c2ba34dcba21d386ae8",
+                    "label": "소요시간",
+                    "value": "약 1시간 30분 소요"
+                },
+                {
+                    "_id": "682e8c2ba34dcba21d386ae9",
+                    "label": "대체일정",
+                    "value": "대성당 근처에서 개별 자유시간을 갖습니다. (가이드\/인솔자 미동행)"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/6f351478-f441-4309-87fb-6d741c1f097b.jpg"
+        },
+        {
+            "_id": "682e8c2ba34dcba21d386aea",
+            "title": "잘츠캄머굿 유람선+전망대",
+            "description": "잘츠캄머굿 유람선 탑승 + 전망대",
+            "info_list": [
+                {
+                    "_id": "682e8c2ba34dcba21d386aeb",
+                    "label": "요금",
+                    "value": "성인 : 100유로 \/  아동 : 100유로 \/  유아 : 0유로"
+                },
+                {
+                    "_id": "682e8c2ba34dcba21d386aec",
+                    "label": "소요시간",
+                    "value": "약 2~3시간 소요"
+                },
+                {
+                    "_id": "682e8c2ba34dcba21d386aed",
+                    "label": "대체일정",
+                    "value": "근처에서 개별 자유시간을 갖습니다. (가이드\/인솔자 미동행)"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/ee3bd034-d3ec-49d1-ba42-64d9ec21af51.jpg"
+        },
+        {
+            "_id": "682e8c2ba34dcba21d386aee",
+            "title": "호엔잘츠부르크 성 내부관람",
+            "description": "성 위에 올라가 잘츠부르크 시내의 아름다운 전경과 알프스의 풍경을 즐길 수 있습니다.",
+            "info_list": [
+                {
+                    "_id": "682e8c2ba34dcba21d386aef",
+                    "label": "요금",
+                    "value": "성인 : 40유로 \/  아동 : 40유로 \/  유아 : 0유로"
+                },
+                {
+                    "_id": "682e8c2ba34dcba21d386af0",
+                    "label": "소요시간",
+                    "value": "약 1시간 소요"
+                },
+                {
+                    "_id": "682e8c2ba34dcba21d386af1",
+                    "label": "대체일정",
+                    "value": "근처에서 자유시간(인솔자\/가이드 미동행)"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/4197213e-9d2f-493e-a823-ce5c4884c7ef.jpg"
+        }
+    ],
+    "description_images": [
+        "https:\/\/tourdbzone.b-cdn.net\/description\/01e372a2-7944-4bf5-acef-d81bc8a6410b.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/c869f9b4-d391-499e-af13-82f43bb2d0a3.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/575a8c14-2823-4f1e-85ab-94ea8d38e988.jpg"
+    ],
+    "featured": false
+}

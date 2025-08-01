@@ -1,0 +1,199 @@
+{
+    "tourReviews": [],
+    "_id": "67fb71b802b6bca449672045",
+    "imgs": [
+        "https:\/\/tourdbzone.b-cdn.net\/product\/a34d4065-d7ca-4b26-9eb7-6f0db10b194d.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/8b4b4d8e-16e6-45c0-9024-71617a2fcc1b.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/3680f24c-d0f0-4f82-92e2-5873d873fb29.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/5dbe3b21-a7fe-4f8e-8883-f7a234740c04.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/e97c73da-3689-4ccb-bdd1-209a703eea0f.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/b44bce4f-5ead-4443-845f-44ae0fd6ad81.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/95ea7134-bc36-4010-aee7-89cdb3c108c7.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/c39597af-89b9-4453-96e4-57907b7579fa.jpg"
+    ],
+    "title": "[부산출발][신상NEW리조트] 보홀 코코트리 리조트 슬림 패키지 5일",
+    "price": 459000,
+    "price_k": 459000,
+    "price_b": 150000,
+    "category": [
+        "지방출발",
+        "동남아(부산출발)",
+        "보홀"
+    ],
+    "transportation": [],
+    "meal": [],
+    "tourism": [
+        "⛪ 시내관광 포함 : 사왕재래시장과 팡라오성당 방문"
+    ],
+    "stay": [
+        "보홀 코코트리 리조트 : 2024년에 오픈한 보홀 신상 가성비 코코트리 리조트"
+    ],
+    "insurance": [
+        "해외 여행자보험 (단, 만1세미만, 만80세 이상은 해외여행보험가입 제외)"
+    ],
+    "included_text": [
+        "[왕복항공권]",
+        "[TAX]",
+        "[유류할증료]발권일기준 인상 또는 인하될 수 있습니다.",
+        "[제세공과금]",
+        "[일정표상의 숙박]코코트리 리조트 [디럭스룸(킹베드룸) \/ 2인1실 기준]",
+        "[일정표상의 식사]",
+        "[여행자 보험]해외여행자보험 가입 (단, 만1세미만, 만80세 이상은 해외여행보험가입 제외)",
+        "[전용차량]현지 공항 미팅\/센딩시 인원에 따라 벤,미니버스,버스 등 이용 - 식당, 관광지 이동시 현지 대중교통 지프니,트라이시클 이용"
+    ],
+    "excluded_text": [
+        "[왕복항공권]",
+        "[TAX]",
+        "[유류할증료]발권일기준 인상 또는 인하될 수 있습니다.",
+        "[제세공과금]",
+        "[일정표상의 숙박]코코트리 리조트 [디럭스룸(킹베드룸) \/ 2인1실 기준]",
+        "[일정표상의 식사]",
+        "[여행자 보험]해외여행자보험 가입 (단, 만1세미만, 만80세 이상은 해외여행보험가입 제외)",
+        "[전용차량]현지 공항 미팅\/센딩시 인원에 따라 벤,미니버스,버스 등 이용 - 식당, 관광지 이동시 현지 대중교통 지프니,트라이시클 이용"
+    ],
+    "etcTour": [
+        {
+            "_id": "682e8bd2a34dcba21d3843d0",
+            "title": "[추천] 체험다이빙",
+            "description": "스킨스쿠버",
+            "info_list": [
+                {
+                    "_id": "682e8bd2a34dcba21d3843d1",
+                    "label": "요금",
+                    "value": "성인 : 120USD \/  아동 : 120USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8bd2a34dcba21d3843d2",
+                    "label": "소요시간",
+                    "value": "약 1시간30분"
+                },
+                {
+                    "_id": "682e8bd2a34dcba21d3843d3",
+                    "label": "대체일정",
+                    "value": ""
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/2a2ce952-5cf1-41c4-bbcd-a78ddccb8fc3.jpg"
+        },
+        {
+            "_id": "682e8bd2a34dcba21d3843d4",
+            "title": "[추천] 보홀 데이투어",
+            "description": "보홀의 명소를 만나다",
+            "info_list": [
+                {
+                    "_id": "682e8bd2a34dcba21d3843d5",
+                    "label": "요금",
+                    "value": "성인 : 60USD \/  아동 : 60USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8bd2a34dcba21d3843d6",
+                    "label": "소요시간",
+                    "value": "약 5시간"
+                },
+                {
+                    "_id": "682e8bd2a34dcba21d3843d7",
+                    "label": "대체일정",
+                    "value": ""
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/3a388609-bb87-48e3-8d08-5246f6a743e6.jpg"
+        },
+        {
+            "_id": "682e8bd2a34dcba21d3843d8",
+            "title": "[추천] 반딧불 투어",
+            "description": "깨끗한 자연속에서만 만나 볼 수 있는 반딧불 투어",
+            "info_list": [
+                {
+                    "_id": "682e8bd2a34dcba21d3843d9",
+                    "label": "요금",
+                    "value": "성인 : 60USD \/  아동 : 60USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8bd2a34dcba21d3843da",
+                    "label": "소요시간",
+                    "value": "약 3시간"
+                },
+                {
+                    "_id": "682e8bd2a34dcba21d3843db",
+                    "label": "대체일정",
+                    "value": ""
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/cb385f05-0f98-4123-872c-e7e2ad2470bb.jpg"
+        },
+        {
+            "_id": "682e8bd2a34dcba21d3843dc",
+            "title": "[추천] 발리카삭 호핑투어+거북이 왓칭",
+            "description": "바다 거북이를 볼수 있는 터틀 포인트와 함께 아름다운 수중환경을 만나보세요",
+            "info_list": [
+                {
+                    "_id": "682e8bd2a34dcba21d3843dd",
+                    "label": "요금",
+                    "value": "성인 : 110USD \/  아동 : 110USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8bd2a34dcba21d3843de",
+                    "label": "소요시간",
+                    "value": "약 3시간(이동시간 포함)"
+                },
+                {
+                    "_id": "682e8bd2a34dcba21d3843df",
+                    "label": "대체일정",
+                    "value": ""
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/b5ffd0b5-6c97-430c-9e4c-e16001bda32d.jpg"
+        },
+        {
+            "_id": "682e8bd2a34dcba21d3843e0",
+            "title": "전신 마사지",
+            "description": "여행의 피로를 풀어줄 마사지 입니다",
+            "info_list": [
+                {
+                    "_id": "682e8bd2a34dcba21d3843e1",
+                    "label": "요금",
+                    "value": "성인 : 50USD \/  아동 : 0USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8bd2a34dcba21d3843e2",
+                    "label": "소요시간",
+                    "value": "1시간"
+                },
+                {
+                    "_id": "682e8bd2a34dcba21d3843e3",
+                    "label": "대체일정",
+                    "value": ""
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/511f8006-4e53-44d5-b626-8d8af639556a.jpg"
+        },
+        {
+            "_id": "682e8bd2a34dcba21d3843e4",
+            "title": "돌핀왓칭",
+            "description": "돌고래들의 화려한 수영 솜씨를 가깝게 볼 수 있는 돌고래 왓칭",
+            "info_list": [
+                {
+                    "_id": "682e8bd2a34dcba21d3843e5",
+                    "label": "요금",
+                    "value": "성인 : 30USD \/  아동 : 30USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8bd2a34dcba21d3843e6",
+                    "label": "소요시간",
+                    "value": "약 2시간"
+                },
+                {
+                    "_id": "682e8bd2a34dcba21d3843e7",
+                    "label": "대체일정",
+                    "value": ""
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/2c161cfb-55e7-4e20-a49b-02d5eff6cc35.jpg"
+        }
+    ],
+    "description_images": [
+        "https:\/\/tourdbzone.b-cdn.net\/description\/0cb69805-12df-4d89-acba-cbb3105686ab.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/87589cff-4d55-4809-8f63-03d0cbb674a3.jpg"
+    ],
+    "featured": false
+}

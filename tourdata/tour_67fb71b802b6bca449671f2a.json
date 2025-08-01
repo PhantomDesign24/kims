@@ -1,0 +1,68 @@
+{
+    "tourReviews": [],
+    "_id": "67fb71b802b6bca449671f2a",
+    "imgs": [
+        "https:\/\/tourdbzone.b-cdn.net\/product\/ca20b413-ed4b-44d2-8c91-be95921a9760.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/ce7c7d27-37ac-4e2a-80bd-9160bf32efe8.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/3ace2874-d9b2-4ace-9f5f-7eb7dd65bd33.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/418e9ddb-8f6b-4411-a218-3a67ca12840f.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/60379f7f-3b90-46d0-b186-d2d88e0e8c56.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/78d7a589-a4c3-4fb3-9818-44b8fba191af.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/4e3fbf14-628d-4082-adbe-57030566e2a5.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/9022caa1-39fd-4ae0-8425-827a057d8421.jpg"
+    ],
+    "title": "[프리미엄패키지] 홍콩+마카오 풀패키지 4일 #아시아나항공 #오전출발 #5성급호텔 #노옵션노쇼핑",
+    "price": 1799000,
+    "price_k": 1799000,
+    "price_b": 150000,
+    "category": [
+        "자유여행",
+        "대만\/홍콩\/마카오"
+    ],
+    "transportation": [
+        "아시아나항공 : 스타얼라이언스 회원사인 아시아나항공"
+    ],
+    "meal": [
+        "얌차식 : 홍콩식 딤섬",
+        "완탕면(침차이키) : 미슐랭을 10번이나 받은 홍콩의 필수 완탕면 맛집",
+        "매캐니즈 : 깔끔한 양식으로 구성된 식사"
+    ],
+    "tourism": [
+        "홍콩 핵심투어 : 소호거리\/헐리우드로드\/리펄스베이\/빅토리아피크 등",
+        "마카오 핵심투어 : 성바울성당\/세나도\/베네시안리조트",
+        "홍콩나이트시티투어 : 스타페리, 2층버스, 야시장관광이 포함되어있습니다.",
+        "윈분수쇼 + 마카오타워 : 화려한 분수쇼와 세계10대 빌딩을 볼 수 있다.",
+        "스카이100 홍콩 전망대 : 홍콩 최고층 전망대 스카이100",
+        "난리안 가든 : 당나라 양식으로 지어진 공원",
+        "서구룡 문화지구[West Kowloon Cultural District] : M플러스, 고궁박물관 외관 체험"
+    ],
+    "stay": [
+        "알바 호텔 바이 로열 (Alva Hotel By Royal) : 현대식 디자인의 프리미엄 호텔",
+        "크라운 플라자 마카오(5성) 또는 동급 : 멋진 바다 전망을 감상할 수 있는 편리한 위치를 자랑하는 5성급 호텔"
+    ],
+    "insurance": [
+        "해외 여행자보험(최대1억원\/KB손해보험)"
+    ],
+    "included_text": [
+        "[왕복항공권] 유류할증료 및 TAX",
+        "[여행자 보험] KB손해보험(만 90세이상 제외)",
+        "[전용차량] 인원수 비례 배정",
+        "[일정표상의 숙박] 또는 동급 (2인 1실, 3인 예약시 2인실에 엑스트라베드 추가)",
+        "[일정표상의 식사]",
+        "[일정표상의 관광지 입장료]"
+    ],
+    "excluded_text": [
+        "[왕복항공권] 유류할증료 및 TAX",
+        "[여행자 보험] KB손해보험(만 90세이상 제외)",
+        "[전용차량] 인원수 비례 배정",
+        "[일정표상의 숙박] 또는 동급 (2인 1실, 3인 예약시 2인실에 엑스트라베드 추가)",
+        "[일정표상의 식사]",
+        "[일정표상의 관광지 입장료]"
+    ],
+    "etcTour": [],
+    "description_images": [
+        "https:\/\/tourdbzone.b-cdn.net\/description\/01695ddc-60fb-48c6-b090-3fc97db0b9d6.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/d2d2e5ba-e8b5-4216-9d75-4b81b655931d.jpg"
+    ],
+    "featured": false
+}

@@ -1,0 +1,63 @@
+{
+    "tourReviews": [],
+    "_id": "67fb71b802b6bca449671f4b",
+    "imgs": [
+        "https:\/\/tourdbzone.b-cdn.net\/product\/e2f3174e-d261-4e66-92a0-7f734124b0ff.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/3a59f414-d306-41ab-b6db-cceba34a20ed.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/e6b3d0c6-6164-4c06-8cc8-10ab6d68dfba.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/03ac30a4-5abf-4095-b4e0-4ddb7f1cc4a2.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/13d08979-41a7-47bf-8870-d6933bda288e.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/3975260c-0db8-4d35-972c-4ea4ba7de985.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/4b9c370c-8bdd-48b8-aedd-19de24994532.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/e3d72fca-eae2-410d-a562-27b3b6d989ac.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/5197eadd-228f-42bf-b266-834214e316fd.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/f4113915-424e-4e85-84a8-8f6ff3fc240f.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/af133dc2-6783-4d40-841e-399b0f42b47f.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/5ec82698-6dc6-4ce8-8d5b-6b734188fc67.jpg"
+    ],
+    "title": "[반자유][프라하(+체스키)+할슈타트+빈+부다페스트 10일] #공항픽업#가이드투어",
+    "price": 3740000,
+    "price_k": 3390000,
+    "price_b": 0,
+    "category": [
+        "자유여행",
+        "유럽",
+        "동유럽\/발칸"
+    ],
+    "transportation": [
+        "🛫 대한항공 : 실시간 항공 예약으로 기본운임 마감시 변동될수 있으며, 리턴 변경 및 추가 가능 합니다."
+    ],
+    "meal": [],
+    "tourism": [
+        "🚩 프라하 시내 오전 투어[프라하 성 내부 입장]  : 핵심 관광지에서 골목 구석구석까지 전문 가이드와 함께하는 투어",
+        "🚩  [쇤부른,벨베데레 입장] 비엔나 시내 전일 투어 : 쇤부른 궁전부터 비엔나 시내까지 하루에 볼 수 있는 투어 입니다._입장료불포함",
+        "✨ 부다페스트 야경 투어 : 아름다운 야경을 편하게 차량으로 즐길 수 있는 투어"
+    ],
+    "stay": [
+        "🏰 준특급(일급), 준급호텔 : 전 일정 시내중심, 조식 포함, 가성비 좋은 호텔로 진행 됩니다."
+    ],
+    "insurance": [
+        "해외 여행자보험(최대1억원\/KB손해보험)"
+    ],
+    "included_text": [
+        "[왕복항공권] 대한항공 왕복 국제선 항공권 및 텍스",
+        "[일정표상의 숙박] 전 일정 시내중심 준급,준특급 호텔 숙박",
+        "[일정표상의 식사] 전 일정 호텔 조식 서비스",
+        "[공항\/숙소 픽업] 프라하 공항 -&gt;호텔 전용차량 픽업 서비스(편도,1회)",
+        "[자유일정 시 가이드 서비스] 프라하 시내 투어(오전), 비엔나 시내 투어, 부다페스트 시내 야경투어",
+        "[중간구간 교통] 프라하-체스키크롬로프-할슈타트 이동 셔틀버스, 할슈타트-비엔나-부다페스트 이동 열차티켓(2등석)",
+        "[여행자 보험]"
+    ],
+    "excluded_text": [
+        "[왕복항공권] 대한항공 왕복 국제선 항공권 및 텍스",
+        "[일정표상의 숙박] 전 일정 시내중심 준급,준특급 호텔 숙박",
+        "[일정표상의 식사] 전 일정 호텔 조식 서비스",
+        "[공항\/숙소 픽업] 프라하 공항 -&gt;호텔 전용차량 픽업 서비스(편도,1회)",
+        "[자유일정 시 가이드 서비스] 프라하 시내 투어(오전), 비엔나 시내 투어, 부다페스트 시내 야경투어",
+        "[중간구간 교통] 프라하-체스키크롬로프-할슈타트 이동 셔틀버스, 할슈타트-비엔나-부다페스트 이동 열차티켓(2등석)",
+        "[여행자 보험]"
+    ],
+    "etcTour": [],
+    "description_images": [],
+    "featured": false
+}

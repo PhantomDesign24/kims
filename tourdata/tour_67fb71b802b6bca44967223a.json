@@ -1,0 +1,134 @@
+{
+    "tourReviews": [],
+    "_id": "67fb71b802b6bca44967223a",
+    "imgs": [
+        "https:\/\/tourdbzone.b-cdn.net\/product\/a068ac8f-3f7f-4c5c-bcfa-b71c4a532a46.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/bdb71d1d-5140-439c-99a0-ee38c1af3dcf.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/6761a665-adfd-4311-8e74-de2604cf0f99.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/0f3571c8-4798-4ab9-aead-3939226a37f8.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/cfe098e1-04c4-44c3-be16-66ac628464bb.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/42f96e3c-fee1-4967-bb05-3651da6ed395.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/de650bc4-69ab-47e9-b194-1cf743621cfe.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/e3e8852b-781d-4f2e-b597-f4bb8665d6d9.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/1311c3f5-74d3-4ad0-8c4a-f2f402441e3f.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/f7c2f4e6-087d-4735-8dd4-f4369f1a091a.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/210925a4-db55-4d8f-8a5c-c1173e2d24de.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/b4de53a7-291e-4a34-b8db-44ccdc3b17f9.jpg"
+    ],
+    "title": "[라이프전용_2인 399만원] 아시아(한국\/대만\/일본) 3개국 특별크루즈 7일",
+    "price": 3990000,
+    "price_k": 3990000,
+    "price_b": 0,
+    "category": [
+        "해외여행",
+        "크루즈\/테마여행 전환 상품"
+    ],
+    "transportation": [
+        "코스타 세레나(COSTA SERENA) : 대산항→기륭-나가사키→부산"
+    ],
+    "meal": [
+        "케레스&베스타 레스토랑(정찬식) : 정통 코스 요리를 즐길 수 있는 레스토랑 입니다.",
+        "프로메테오 레스토랑(뷔페식) : 캐주얼한 분위기 속 다양한 메뉴를 즐길 수 있는 뷔페 레스토랑 입니다."
+    ],
+    "tourism": [
+        "타이페이와 지우펀을 잇는 항구 도시, 기륭 : 아름다운 해안선과 독특한 자연 지형의 천연항, '기륭'",
+        "일본과 외국의 문화가 공존하는 독자적인 문화를 가진 도시, 나가사키 : 두 가지 세계 유산을 보유한 독자적인 문화 '나가사키'"
+    ],
+    "stay": [
+        "코스타 세레나호(내측 객실) : 내측 객실 (창문이 없는 안쪽에 위치한 실속 객실)"
+    ],
+    "insurance": [
+        "여행자보험이 적용되지 않는 상품입니다."
+    ],
+    "included_text": [
+        "[왕복 선박]서산→기륭, 나가사키→부산 왕복",
+        "[일정표상의 숙박]크루즈 숙박 선실료",
+        "[일정표상의 식사]전일정 선내 뷔페식 &amp; 정찬식 식사",
+        "[기타 관광 비용]부대시설 이용료 (일부 유료시설 제외: 면세점, 스파 등)",
+        "[여행자 보험]DB손해보험 최대 1억원 (A형)"
+    ],
+    "excluded_text": [
+        "[왕복 선박]서산→기륭, 나가사키→부산 왕복",
+        "[일정표상의 숙박]크루즈 숙박 선실료",
+        "[일정표상의 식사]전일정 선내 뷔페식 &amp; 정찬식 식사",
+        "[기타 관광 비용]부대시설 이용료 (일부 유료시설 제외: 면세점, 스파 등)",
+        "[여행자 보험]DB손해보험 최대 1억원 (A형)"
+    ],
+    "etcTour": [
+        {
+            "_id": "682e8c0fa34dcba21d386004",
+            "title": "타이페이 기항지 관광",
+            "description": "타이페이와 지우펀을 잇는 항구 도시, 기륭",
+            "info_list": [
+                {
+                    "_id": "682e8c0fa34dcba21d386005",
+                    "label": "요금",
+                    "value": "성인 : 260,000KRW \/  아동 : 260,000KRW \/  유아 : 0KRW"
+                },
+                {
+                    "_id": "682e8c0fa34dcba21d386006",
+                    "label": "소요시간",
+                    "value": "5~6시간"
+                },
+                {
+                    "_id": "682e8c0fa34dcba21d386007",
+                    "label": "대체일정",
+                    "value": "자유관광 또는 선내 자유시간"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/59ce0dcb-ca8a-4e33-92cf-ffd1b5b51afd.jpg"
+        },
+        {
+            "_id": "682e8c0fa34dcba21d386008",
+            "title": "타이페이 기항지 관광",
+            "description": "타이페이와 지우펀을 잇는 항구 도시, 기륭",
+            "info_list": [
+                {
+                    "_id": "682e8c0fa34dcba21d386009",
+                    "label": "요금",
+                    "value": "성인 : 260,000KRW \/  아동 : 260,000KRW \/  유아 : 0KRW"
+                },
+                {
+                    "_id": "682e8c0fa34dcba21d38600a",
+                    "label": "소요시간",
+                    "value": "5~6시간"
+                },
+                {
+                    "_id": "682e8c0fa34dcba21d38600b",
+                    "label": "대체일정",
+                    "value": "자유관광 또는 선내 자유시간"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/9dd914ac-dbc8-4d74-9777-1d8c667c55a6.jpg"
+        },
+        {
+            "_id": "682e8c0fa34dcba21d38600c",
+            "title": "나가사키 기항지 관광",
+            "description": "일본과 외국의 문화가 공존하는 독자적인 문화를 가진 관광명소",
+            "info_list": [
+                {
+                    "_id": "682e8c0fa34dcba21d38600d",
+                    "label": "요금",
+                    "value": "성인 : 260,000KRW \/  아동 : 260,000KRW \/  유아 : 0KRW"
+                },
+                {
+                    "_id": "682e8c0fa34dcba21d38600e",
+                    "label": "소요시간",
+                    "value": "3~4시간"
+                },
+                {
+                    "_id": "682e8c0fa34dcba21d38600f",
+                    "label": "대체일정",
+                    "value": "자유관광 및 선내 자유시간"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/b36a7c10-69bc-4f79-a99b-4826f8b6c274.jpg"
+        }
+    ],
+    "description_images": [
+        "https:\/\/tourdbzone.b-cdn.net\/description\/27a48be1-f8f8-4e06-9ff8-f24afaf1acd9.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/f35374f7-313a-496b-a848-a595477ff491.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/eab6419e-a67a-4c9f-8ba6-d28d06fb52ae.jpg"
+    ],
+    "featured": false
+}

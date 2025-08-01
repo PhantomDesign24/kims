@@ -1,0 +1,199 @@
+{
+    "tourReviews": [],
+    "_id": "67fb71b802b6bca449672042",
+    "imgs": [
+        "https:\/\/tourdbzone.b-cdn.net\/product\/0e1cab62-6aca-4a08-88e7-cff858a22142.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/7f2d8a13-70f4-4aed-84b5-df936d95536c.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/c95ada80-bd4c-4b7a-8508-6043dacafd38.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/950b4000-3666-42b3-b1cf-6846c222fe54.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/50958317-93ac-4d42-b9f2-a7ac55e1e11f.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/f9770f96-8ba0-462c-8509-9d879073d9c5.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/f6113e30-f570-4712-bdc5-0e29bbd8d591.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/e1afeda4-992e-4d09-8668-28f3f314f4d2.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/ccb8ff8d-a19a-4031-85c3-fe852c761aa5.jpg"
+    ],
+    "title": "[부산출발][NO쇼핑\/NO팁] 세부 솔레아리조트 5일 <18시 레이트체크아웃+호핑투어+라군파크+스톤마사지+망고1KG>",
+    "price": 1129000,
+    "price_k": 769000,
+    "price_b": 150000,
+    "category": [
+        "지방출발",
+        "동남아(부산출발)",
+        "세부\/보라카이"
+    ],
+    "transportation": [],
+    "meal": [
+        "솔레아 리조트식 1회 : 솔레아 레스토랑에서 즐기는 세트메뉴"
+    ],
+    "tourism": [],
+    "stay": [
+        "솔레아 리조트  : 프리미어 시티뷰룸"
+    ],
+    "insurance": [
+        "해외 여행자보험(최대1억원\/DB손해보험)"
+    ],
+    "included_text": [
+        "[왕복항공권]",
+        "[TAX]",
+        "[유류할증료]발권일에 따라 변동될 수 있으며 이에 따른 추가비용이 발생 될 수 있습니다",
+        "[일정표상의 숙박]솔레아 막탄 리조트 [시티뷰 기준] \/ 아동 노베드 조건",
+        "[일정표상의 식사]",
+        "[일정표상의 관광지 입장료]",
+        "[여행자 보험]",
+        "[가이드\/기사 경비]전일정 가이드\/기사 경비"
+    ],
+    "excluded_text": [
+        "[왕복항공권]",
+        "[TAX]",
+        "[유류할증료]발권일에 따라 변동될 수 있으며 이에 따른 추가비용이 발생 될 수 있습니다",
+        "[일정표상의 숙박]솔레아 막탄 리조트 [시티뷰 기준] \/ 아동 노베드 조건",
+        "[일정표상의 식사]",
+        "[일정표상의 관광지 입장료]",
+        "[여행자 보험]",
+        "[가이드\/기사 경비]전일정 가이드\/기사 경비"
+    ],
+    "etcTour": [
+        {
+            "_id": "682e8bdba34dcba21d384ac4",
+            "title": "체험다이빙",
+            "description": "세부의 아름다운 수중세계 탐험을 도와드립니다!",
+            "info_list": [
+                {
+                    "_id": "682e8bdba34dcba21d384ac5",
+                    "label": "요금",
+                    "value": "성인 : 110USD \/  아동 : 110USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8bdba34dcba21d384ac6",
+                    "label": "소요시간",
+                    "value": "약60분"
+                },
+                {
+                    "_id": "682e8bdba34dcba21d384ac7",
+                    "label": "대체일정",
+                    "value": "선택관광 미참여시에는 다이빙샵내 대기로 진행됩니다."
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/884b5291-8e55-4bb7-b425-5841ad0561fc.jpg"
+        },
+        {
+            "_id": "682e8bdba34dcba21d384ac8",
+            "title": "호핑투어 (스노클링, 줄낚시,중식)",
+            "description": "(현지지불 $80 상당 - 선결제시 1인 5만원)",
+            "info_list": [
+                {
+                    "_id": "682e8bdba34dcba21d384ac9",
+                    "label": "요금",
+                    "value": "성인 : 80USD \/  아동 : 80USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8bdba34dcba21d384aca",
+                    "label": "소요시간",
+                    "value": "약 4시간"
+                },
+                {
+                    "_id": "682e8bdba34dcba21d384acb",
+                    "label": "대체일정",
+                    "value": "선택관광 미참여시에는 개인 자유일정으로 진행되며. 가이드나 인솔자가 동행하지 않습니다 \/ 리조트내 휴식"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/b625d15e-79d6-409f-8776-7f54f746e2bb.jpg"
+        },
+        {
+            "_id": "682e8bdba34dcba21d384acc",
+            "title": "어메이징쇼",
+            "description": "누구나 인정하는 세부 최고의 버라이어티 쇼",
+            "info_list": [
+                {
+                    "_id": "682e8bdba34dcba21d384acd",
+                    "label": "요금",
+                    "value": "성인 : 60USD \/  아동 : 60USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8bdba34dcba21d384ace",
+                    "label": "소요시간",
+                    "value": "약 1시간"
+                },
+                {
+                    "_id": "682e8bdba34dcba21d384acf",
+                    "label": "대체일정",
+                    "value": "선택관광 미참여시에는 개인 자유일정으로 진행되며. 가이드나 인솔자가 동행하지 않습니다 \/ 공연장 또는 리조트 대기"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/7bd0b40c-faa3-4089-a9c4-c7a0c1866661.jpg"
+        },
+        {
+            "_id": "682e8bdba34dcba21d384ad0",
+            "title": "P-파라세일링",
+            "description": "하늘에서 보는 아름다운 세부를 느낄 수 있는 체험",
+            "info_list": [
+                {
+                    "_id": "682e8bdba34dcba21d384ad1",
+                    "label": "요금",
+                    "value": "성인 : 80USD \/  아동 : 80USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8bdba34dcba21d384ad2",
+                    "label": "소요시간",
+                    "value": "약 15분"
+                },
+                {
+                    "_id": "682e8bdba34dcba21d384ad3",
+                    "label": "대체일정",
+                    "value": "선택관광 미참여시에는 개인 자유일정으로 진행되며. 가이드나 인솔자가 동행하지 않습니다 \/ 리조트내 휴식"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/d24b3019-09d1-4ccb-b45b-6db53c17564c.jpg"
+        },
+        {
+            "_id": "682e8bdba34dcba21d384ad4",
+            "title": "오슬롭 고래상어투어",
+            "description": "고래상어와 같이 하는 스노쿨링",
+            "info_list": [
+                {
+                    "_id": "682e8bdba34dcba21d384ad5",
+                    "label": "요금",
+                    "value": "성인 : 180USD \/  아동 : 180USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8bdba34dcba21d384ad6",
+                    "label": "소요시간",
+                    "value": "약8시간"
+                },
+                {
+                    "_id": "682e8bdba34dcba21d384ad7",
+                    "label": "대체일정",
+                    "value": "선택관광 미참여시에는 개인 자유일정으로 진행되며. 가이드나 인솔자가 동행하지 않습니다 \/ 리조트내 휴식"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/f61c8148-7497-4171-b03c-888008bb3fcc.jpg"
+        },
+        {
+            "_id": "682e8bdba34dcba21d384ad8",
+            "title": "제트스키",
+            "description": "바다위의 빠른 스피드와 스릴을 느낄수 있는 해양 스포츠",
+            "info_list": [
+                {
+                    "_id": "682e8bdba34dcba21d384ad9",
+                    "label": "요금",
+                    "value": "성인 : 40USD \/  아동 : 40USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8bdba34dcba21d384ada",
+                    "label": "소요시간",
+                    "value": "약15분"
+                },
+                {
+                    "_id": "682e8bdba34dcba21d384adb",
+                    "label": "대체일정",
+                    "value": "선택관광 미참여시에는 개인 자유일정으로 진행되며. 가이드나 인솔자가 동행하지 않습니다 \/ 리조트내 휴식"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/909e6f78-165a-4e53-b34a-d1c366b95b4d.jpg"
+        }
+    ],
+    "description_images": [
+        "https:\/\/tourdbzone.b-cdn.net\/description\/08d85b26-ed8d-4efc-a053-6c21c8d4953e.jpg"
+    ],
+    "featured": false
+}

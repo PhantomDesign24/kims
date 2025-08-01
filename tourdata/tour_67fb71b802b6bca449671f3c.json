@@ -1,0 +1,82 @@
+{
+    "tourReviews": [],
+    "_id": "67fb71b802b6bca449671f3c",
+    "imgs": [
+        "https:\/\/tourdbzone.b-cdn.net\/product\/82fed453-ac00-4f43-93c7-08ba10dfa2da.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/505467ad-f13a-42c6-8b97-889e6970c2b4.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/cd44db7e-19d5-496f-aea1-3e6c449c634c.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/5954a2e7-cdb6-453c-8806-aec91759fcd2.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/9b758583-ab62-43b5-9d8d-849e959d6321.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/75239fbf-6bd2-4086-8855-eebf7349895d.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/b10e4ff0-322c-4e84-9e0b-f28189f1215e.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/eae447bc-538c-48ed-a733-2dd35f26341a.jpg"
+    ],
+    "title": "[런던 5박7일] #공항픽업#해리포터스튜디오#시내투어#런던아이",
+    "price": 2490000,
+    "price_k": 2090000,
+    "price_b": 0,
+    "category": [
+        "자유여행",
+        "유럽",
+        "영국"
+    ],
+    "transportation": [
+        "🛫 대한항공 or 아시아나 : 실시간 항공 예약으로 기본운임 마감시 변동될수 있으며, 리턴 변경 및 추가 가능 합니다."
+    ],
+    "meal": [],
+    "tourism": [
+        "🚩 런던 시내 전문 가이드투어 : 반나절 만에 런던의 핵심명소를 효율적으로 둘러보는 투어",
+        "🎃 런던 해리포터 스튜디오 : 해리포터를 그대로 재현한 스튜디오를 런던에서 당일치기로 다녀오는 투어"
+    ],
+    "stay": [
+        "🏰 준급호텔 : 전 일정 시내중심, 교통 편리한 위치의 호텔로 안내드립니다."
+    ],
+    "insurance": [
+        "해외 여행자보험(최대1억원\/KB손해보험)"
+    ],
+    "included_text": [
+        "[왕복항공권] 및 유류할증료, TAX",
+        "[일정표상의 숙박] 전 일정 시내중심 준급호텔 숙박",
+        "[일정표상의 식사] 전 일정 호텔 조식 서비스",
+        "[공항\/숙소 픽업] 런던 공항 - 호텔 전용차량 픽업 서비스(편도,1회)",
+        "[자유일정 시 가이드 서비스] 런던 시내 전문 가이드투어(오전)",
+        "[기타 관광 비용] 해리포터 스튜디오 입장권+셔틀(가이드 미동행), 런던아이 탑승권",
+        "[여행자 보험]"
+    ],
+    "excluded_text": [
+        "[왕복항공권] 및 유류할증료, TAX",
+        "[일정표상의 숙박] 전 일정 시내중심 준급호텔 숙박",
+        "[일정표상의 식사] 전 일정 호텔 조식 서비스",
+        "[공항\/숙소 픽업] 런던 공항 - 호텔 전용차량 픽업 서비스(편도,1회)",
+        "[자유일정 시 가이드 서비스] 런던 시내 전문 가이드투어(오전)",
+        "[기타 관광 비용] 해리포터 스튜디오 입장권+셔틀(가이드 미동행), 런던아이 탑승권",
+        "[여행자 보험]"
+    ],
+    "etcTour": [
+        {
+            "_id": "682e8ba1a34dcba21d383d82",
+            "title": "영국 EPL 축구관람 티켓예매",
+            "description": "프리미어리그(EPL) 축구 티켓 예매 서비스 ★가격확인★경기,좌석별 가격 상이★",
+            "info_list": [
+                {
+                    "_id": "682e8ba1a34dcba21d383d83",
+                    "label": "요금",
+                    "value": "성인 : 0KRW \/  아동 : 0KRW \/  유아 : 0KRW"
+                },
+                {
+                    "_id": "682e8ba1a34dcba21d383d84",
+                    "label": "소요시간",
+                    "value": ""
+                },
+                {
+                    "_id": "682e8ba1a34dcba21d383d85",
+                    "label": "대체일정",
+                    "value": "*해당투어는 현지에서 결정하는 선택관광이 아니며, 여행 출발 전 예약시 투어 추가 원하시는 분에 한해 안내 됩니다"
+                }
+            ],
+            "img": ""
+        }
+    ],
+    "description_images": [],
+    "featured": false
+}

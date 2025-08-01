@@ -1,0 +1,131 @@
+{
+    "tourReviews": [],
+    "_id": "67fb71b802b6bca449671fb3",
+    "imgs": [
+        "https:\/\/tourdbzone.b-cdn.net\/product\/0def3030-74e7-47a2-8e2d-a91a485b4d2f.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/16d233f0-7df7-406b-be5e-8155bf6e013f.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/0107ac6f-a0ae-4c64-9433-63bdb3eee1ce.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/ed7bff01-38ab-4ac5-bf62-1816fa75d018.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/ecbc9fe8-37ca-459a-9dda-3e060a37c8c1.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/7027d77d-e4d3-4a83-b62e-7dea8deb1282.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/fa5e330f-7775-43cd-b201-3de1e30b0a59.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/ec689fa0-f1cc-4317-a3e5-d4a0c122dbb8.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/2a68b07a-253f-418b-9d01-ec4394bf228c.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/3c19cdd2-b7a8-4e8f-8704-dfe9497849c8.jpg"
+    ],
+    "title": "[사랑하니까♥ 프라하(#체스키)+빈+부다페스트 9일] #공항픽업#가이드투어",
+    "price": 2990000,
+    "price_k": 0,
+    "price_b": 0,
+    "category": [
+        "허니문",
+        "유럽",
+        "동유럽\/발칸"
+    ],
+    "transportation": [
+        "🛫 대한항공 : 실시간 항공 예약으로 기본운임 마감시 변동될수 있으며, 리턴 변경 및 추가 가능 합니다."
+    ],
+    "meal": [],
+    "tourism": [
+        "🚩 프라하 시내 오전 투어[프라하 성 내부 입장]  : 핵심 관광지에서 골목 구석구석까지 전문 가이드와 함께하는 투어",
+        "🚍 체스키 크롬노프 투어 : 체코 여행의 필수 코스! 중세의 모습을 가장 잘 간직하고 있는 동화 속 마을",
+        "✨ 부다페스트 야경 투어 : 아름다운 야경을 편하게 차량으로 즐길 수 있는 투어"
+    ],
+    "stay": [
+        "🏰 준특급(일급)호텔 : 전 일정 시내중심 준특급 호텔 숙박으로 진행됩니다."
+    ],
+    "insurance": [
+        "해외 여행자보험(최대1억원\/KB손해보험)"
+    ],
+    "included_text": [
+        "[왕복항공권] 유류할증료 및 텍스포함",
+        "[일정표상의 숙박] 전 일정 시내중심 준특급 호텔",
+        "[일정표상의 식사] 전 일정 호텔 조식 서비스",
+        "[중간구간 교통] 프라하-빈-부다페스트 열차티켓(2등석)",
+        "[공항\/숙소 픽업] 프라하 공항 - 호텔, 부다페스트 호텔 - 공항 픽업\/샌딩 서비스(편도,1회)",
+        "[자유일정 시 가이드 서비스] 프라하 시내투어 반일, 체스키크롬로프 투어, 부다페스트 야경투어",
+        "[여행자 보험]"
+    ],
+    "excluded_text": [
+        "[왕복항공권] 유류할증료 및 텍스포함",
+        "[일정표상의 숙박] 전 일정 시내중심 준특급 호텔",
+        "[일정표상의 식사] 전 일정 호텔 조식 서비스",
+        "[중간구간 교통] 프라하-빈-부다페스트 열차티켓(2등석)",
+        "[공항\/숙소 픽업] 프라하 공항 - 호텔, 부다페스트 호텔 - 공항 픽업\/샌딩 서비스(편도,1회)",
+        "[자유일정 시 가이드 서비스] 프라하 시내투어 반일, 체스키크롬로프 투어, 부다페스트 야경투어",
+        "[여행자 보험]"
+    ],
+    "etcTour": [
+        {
+            "_id": "682e8bc9a34dcba21d3841e2",
+            "title": "프라하 블타바강 유람선티켓",
+            "description": "블타바 강을 따라 약 50분간 프라하의 멋진 풍경을 크루즈로 즐겨보세요.",
+            "info_list": [
+                {
+                    "_id": "682e8bc9a34dcba21d3841e3",
+                    "label": "요금",
+                    "value": "성인 : 27,000KRW \/  아동 : 27,000KRW \/  유아 : 0KRW"
+                },
+                {
+                    "_id": "682e8bc9a34dcba21d3841e4",
+                    "label": "소요시간",
+                    "value": "약 50분"
+                },
+                {
+                    "_id": "682e8bc9a34dcba21d3841e5",
+                    "label": "대체일정",
+                    "value": ""
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/c7d22590-221a-4516-9f44-e7e82b6ae0e5.jpg"
+        },
+        {
+            "_id": "682e8bc9a34dcba21d3841e6",
+            "title": "프라하 시내 스냅촬영(60분)",
+            "description": "전문사진 작가와 함께 프라하에서 남기는 둘만의 소중한 추억!",
+            "info_list": [
+                {
+                    "_id": "682e8bc9a34dcba21d3841e7",
+                    "label": "요금",
+                    "value": "성인 : 90,000KRW \/  아동 : 90,000KRW \/  유아 : 0KRW"
+                },
+                {
+                    "_id": "682e8bc9a34dcba21d3841e8",
+                    "label": "소요시간",
+                    "value": "60분"
+                },
+                {
+                    "_id": "682e8bc9a34dcba21d3841e9",
+                    "label": "대체일정",
+                    "value": ""
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/cbd45275-4655-4483-9329-9b008c213c38.jpg"
+        },
+        {
+            "_id": "682e8bc9a34dcba21d3841ea",
+            "title": "비엔나 시내투어(반일)",
+            "description": "쉔부른 궁전부터 시작되는 비엔나 시내 반일투어",
+            "info_list": [
+                {
+                    "_id": "682e8bc9a34dcba21d3841eb",
+                    "label": "요금",
+                    "value": "성인 : 145,000KRW \/  아동 : 0KRW \/  유아 : 0KRW"
+                },
+                {
+                    "_id": "682e8bc9a34dcba21d3841ec",
+                    "label": "소요시간",
+                    "value": "약 04시간30분"
+                },
+                {
+                    "_id": "682e8bc9a34dcba21d3841ed",
+                    "label": "대체일정",
+                    "value": ""
+                }
+            ],
+            "img": ""
+        }
+    ],
+    "description_images": [],
+    "featured": false
+}

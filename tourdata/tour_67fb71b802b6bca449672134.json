@@ -1,0 +1,62 @@
+{
+    "tourReviews": [],
+    "_id": "67fb71b802b6bca449672134",
+    "imgs": [
+        "https:\/\/tourdbzone.b-cdn.net\/product\/0ef76a34-2749-4f47-a70b-1c51c005f653.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/24104d81-ac75-400a-a39a-13e8a2fb0c7b.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/e6a183ed-4dbe-4c80-a9c1-ff1fd755a706.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/04a71bee-b719-47d6-8ea2-9cec3cea16dc.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/5d110f67-6847-46f1-98d7-2a20f5dd862a.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/db61ccb7-77b0-4fd1-9e6f-a059fd4212c7.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/a12141d1-d76f-46c3-8de8-87d8d7e73197.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/17142258-948f-430a-bd0b-a5b72447d157.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/1bd3da65-968b-4370-9ddc-888273d0f0d0.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/ea206486-6c81-4d62-866f-9068087a4184.jpg"
+    ],
+    "title": "●출발확정\/집중모객●오사카3일 #1일자유#도톤보리중심+천연온천호텔연박#무료야식&간식#고베",
+    "price": 849000,
+    "price_k": 849000,
+    "price_b": 100000,
+    "category": [
+        "해외여행",
+        "일본",
+        "오사카"
+    ],
+    "transportation": [
+        "티웨이항공 : 인천 <->오사카 티웨이항공"
+    ],
+    "meal": [],
+    "tourism": [
+        "오사카성 : 최초로 일본을 통일한 도요토미 히데요시가 세운 성 (천수각 불포함)",
+        "도톤보리, 신사이바시 : 언제나 활기가 넘치는 오사카 제일의 번화가",
+        "기타노이진칸 거리 : 언덕을 따라 옹기종기 모인 양식 건물들이 동화같은 거리",
+        "하버랜드 모자이크 :  고베 항만의 풍경을 즐길 수 있는 해양공원 및 대형 쇼핑센터"
+    ],
+    "stay": [
+        "도미인 프리미엄 난바 아넥스 호텔 : 뛰어난 접근성을 자랑하는 천연 온천이 가능한 시내호텔"
+    ],
+    "insurance": [
+        "해외 여행자보험(최대1억원)"
+    ],
+    "included_text": [
+        "[왕복항공권]",
+        "[TAX]",
+        "[유류할증료]",
+        "[일정표상의 숙박]2인 1실 기준 (3인실 불가)",
+        "[일정표상의 식사]",
+        "[여행자 보험]최대 1억원 여행자보험",
+        "[전용차량]"
+    ],
+    "excluded_text": [
+        "[왕복항공권]",
+        "[TAX]",
+        "[유류할증료]",
+        "[일정표상의 숙박]2인 1실 기준 (3인실 불가)",
+        "[일정표상의 식사]",
+        "[여행자 보험]최대 1억원 여행자보험",
+        "[전용차량]"
+    ],
+    "etcTour": [],
+    "description_images": [],
+    "featured": false
+}

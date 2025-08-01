@@ -1,0 +1,117 @@
+{
+    "tourReviews": [],
+    "_id": "67fb71b802b6bca449672268",
+    "imgs": [
+        "https:\/\/tourdbzone.b-cdn.net\/product\/17d2da67-097f-460a-9f81-6c6e644b40ab.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/434e1551-1635-431e-9448-464eb2cb25ad.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/b25d5b69-4b32-4f27-975e-c0816a270ab4.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/f0cae234-fb4a-4ed5-a252-b50d892b0ac5.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/92ac0ddd-305b-4450-9922-40c9dc26f49b.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/3777e864-26ec-46de-9146-4bfb8b08adcc.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/089c36b7-5f7f-4b9e-8247-915cbd8f4440.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/d0fad060-8bc7-41ca-bc0c-03be6ef7f99a.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/a3c1ce73-9d40-480b-8352-b13844bc9853.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/f32a02eb-1fd8-4692-a4fd-2f1cdfd0685b.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/f9049a73-d83c-4cfd-9a0a-14762e42fca6.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/4278c3c9-313f-437f-abab-6ad3838d3380.jpg"
+    ],
+    "title": "[2인실 1인요금\/2박3일] 제주 오길 참 잘했다🌝 (카멜리아힐+천제연폭포+에코랜드) 🚌",
+    "price": 389000,
+    "price_k": 389000,
+    "price_b": 0,
+    "category": [
+        "국내여행",
+        "제주 패키지여행",
+        "2박 3일 패키지"
+    ],
+    "transportation": [
+        "김포-제주 왕복 항공권 : 김포-제주 왕복 항공권",
+        "* 지방 공항 출발의 경우 별도 문의  : 지방 공항 출발의 경우 별도 문의 해주시기 바랍니다.",
+        "★위 항공 일정은 예정 시간입니다.★ : 출발 3일 전 별도 안내 예정, 시간대 지정 불가"
+    ],
+    "meal": [
+        "토종돼지불고기+좁쌀막걸리 : 불고기와 막걸리의 안성맞춤 조합",
+        "고등어조림 : 제주도 가면 먹어야 할 음식",
+        "전복해물뚝배기 : 제주의 신선한 해산물이 듬뿍 들어간 전복해물뚝배기"
+    ],
+    "tourism": [
+        "카멜리아 힐 : 제주의 아름다운 꽃밭에서 인생샷 건지기!",
+        "성읍 민속마을 : 타임머신을 타고 옛날로 돌아간 듯 옛 제주를 그대로 느낄 수 있는 곳",
+        "아리랑 혼 공연 : 해외15개국 117개 도시 초청공연",
+        "아트서커스 : 화려하고 멋진 서커스공연",
+        "송악산 둘레길 : 서남부의 절경을 선사하는 산방산의 이웃산",
+        "새별오름 : 오름지대 중에서 으뜸가는 서부의 대표 오름",
+        "한라수목원 : 제주의 자생수종과 아열대 식물이 전시되어 있는 수목원",
+        "에코랜드 : 1800년대 증기 기관차인 볼드윈 기종 모델의 기차를 타고, 약 4.5km 거리의 곶자왈을 체험하는 테마파크"
+    ],
+    "stay": [
+        "일반호텔 또는 동급 : 출발 전 별도 안내 (숙소 지정 불가)"
+    ],
+    "insurance": [
+        "▶국내여행자보험 불포함안내◀ 2014년 8월 7일부터 출발하는 모든 국내여행상품은 개인정보보호법(주민등록번호 처리의 제한)등 관련법률에 의거하여 개인정보(주민번호)수집이 불가함에 따라 국내여행자보험가입이 불포함으로 변경되었습니다. 여행자보험가입을 원하실 경우에는 개별가입을 권장합니다. 보장내용 및 금액 상세보기\n\n보장내용 및 금액 상세보기"
+    ],
+    "included_text": [
+        "[왕복항공권]LCC(티웨이\/진에어\/제주항공\/이스타\/에어부산 중 랜덤 배정)",
+        "[일정표상의 관광지 입장료]포함",
+        "[전용차량]포함",
+        "[일정표상의 숙박]파크사이드\/썬랜드\/펄리플러스 中 랜덤배정",
+        "[일정표상의 식사]조식2회, 중식 2회, 석식 1회"
+    ],
+    "excluded_text": [
+        "[왕복항공권]LCC(티웨이\/진에어\/제주항공\/이스타\/에어부산 중 랜덤 배정)",
+        "[일정표상의 관광지 입장료]포함",
+        "[전용차량]포함",
+        "[일정표상의 숙박]파크사이드\/썬랜드\/펄리플러스 中 랜덤배정",
+        "[일정표상의 식사]조식2회, 중식 2회, 석식 1회"
+    ],
+    "etcTour": [
+        {
+            "_id": "682e8c0fa34dcba21d386010",
+            "title": "아트서커스 or 더마파크",
+            "description": "아트서커스 또는 더마파크 中 택 1",
+            "info_list": [
+                {
+                    "_id": "682e8c0fa34dcba21d386011",
+                    "label": "요금",
+                    "value": "성인 : 22,000KRW \/  아동 : 22,000KRW \/  유아 : 0KRW"
+                },
+                {
+                    "_id": "682e8c0fa34dcba21d386012",
+                    "label": "소요시간",
+                    "value": ""
+                },
+                {
+                    "_id": "682e8c0fa34dcba21d386013",
+                    "label": "대체일정",
+                    "value": ""
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/95972cf8-f881-4b9f-ad81-6cdb649e4dea.jpg"
+        },
+        {
+            "_id": "682e8c0fa34dcba21d386014",
+            "title": "아리랑 혼",
+            "description": "해외15개국 117개 도시 초청공연",
+            "info_list": [
+                {
+                    "_id": "682e8c0fa34dcba21d386015",
+                    "label": "요금",
+                    "value": "성인 : 22,000KRW \/  아동 : 22,000KRW \/  유아 : 0KRW"
+                },
+                {
+                    "_id": "682e8c0fa34dcba21d386016",
+                    "label": "소요시간",
+                    "value": "1시간"
+                },
+                {
+                    "_id": "682e8c0fa34dcba21d386017",
+                    "label": "대체일정",
+                    "value": ""
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/17c7e811-1e52-4291-bc3f-ffff4fb27c5f.jpg"
+        }
+    ],
+    "description_images": [],
+    "featured": false
+}

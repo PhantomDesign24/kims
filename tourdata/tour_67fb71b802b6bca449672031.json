@@ -1,0 +1,119 @@
+{
+    "tourReviews": [],
+    "_id": "67fb71b802b6bca449672031",
+    "imgs": [
+        "https:\/\/tourdbzone.b-cdn.net\/product\/d8fff86d-17ec-49f8-8c7f-fc4ec34e23c9.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/3ccc6ff7-d8d5-42d6-91ff-d808b0b94f98.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/0ae1a797-8869-4719-988e-7c8f9e8c4362.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/a28b184a-e352-4bf0-8d82-96fbbf85a217.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/246cdc7a-fd86-4389-8410-384c78b48627.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/65ab6a35-d2f4-4618-b86c-b6d10094bcc3.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/69e41859-1064-4096-aac0-92f44905604a.jpg"
+    ],
+    "title": "[부산출발]액티비티천국라오스<노팁&풀옵션>비엔티엔\/방비엥\/루앙프라방 에어부산 4박6일",
+    "price": 1199000,
+    "price_k": 1199000,
+    "price_b": 150000,
+    "category": [
+        "지방출발",
+        "동남아(부산출발)",
+        "라오스"
+    ],
+    "transportation": [],
+    "meal": [],
+    "tourism": [
+        "롱테일보트 : 쏭강을 가로지르는 롱테일보트 체험",
+        "짚라인 : 라오스 엑티비티의 하이라이트 짚라인 체험",
+        "버기카 : 요정이 사는 듯한 숲 속의 에메랄드 빛 천연풀장 블루라군을 버기카를 통해 이동합니다.",
+        "탁발행렬  : 붉은 가사를 입은 스님들의 탁발하는 발걸음에서 하루가 시작된다.",
+        "탐쌍동굴 : 코끼리 모양의 종유석이 있는 탐쌍동굴 관광합니다.",
+        "쏭강 카약 래프팅 : 쏭강에서의 카약 래프팅체험(약1시간소요)",
+        "탐논동굴 : 탑논동굴에서 튜브를 타고 직접 들어가서 동굴의 신비함을 체험합니다.",
+        "블루라군 : 매력적인 에메랄드 빛을 가진 천연 풀장",
+        "빠뚜싸이 : 라오스를 대표하는 얼굴로 1957년 건립 된 건축물"
+    ],
+    "stay": [
+        "더 그랜드 리버사이드 호텔 방비엥 : 4성급 또는 동급",
+        "타위쑥호텔 : 방비엥 시내쪽에 가깝게 위치해 있으며 호텔 바로 앞 쏭강이 있습니다.",
+        "VANSANA LPQ HOTEL : 반사나 루앙 호텔"
+    ],
+    "insurance": [
+        "해외 여행자보험(최대1억원\/DB손해보험)"
+    ],
+    "included_text": [
+        "[왕복항공권]",
+        "[가이드\/기사 경비]",
+        "[선택관광 비용]",
+        "[일정표상의 숙박]",
+        "[일정표상의 식사]",
+        "[일정표상의 관광지 입장료]",
+        "[여행자 보험]",
+        "[전용차량]"
+    ],
+    "excluded_text": [
+        "[왕복항공권]",
+        "[가이드\/기사 경비]",
+        "[선택관광 비용]",
+        "[일정표상의 숙박]",
+        "[일정표상의 식사]",
+        "[일정표상의 관광지 입장료]",
+        "[여행자 보험]",
+        "[전용차량]"
+    ],
+    "etcTour": [
+        {
+            "_id": "682e8bc9a34dcba21d3840ba",
+            "title": "평양식당",
+            "description": "북한식당",
+            "info_list": [
+                {
+                    "_id": "682e8bc9a34dcba21d3840bb",
+                    "label": "요금",
+                    "value": "성인 : 50USD \/  아동 : 50USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8bc9a34dcba21d3840bc",
+                    "label": "소요시간",
+                    "value": ""
+                },
+                {
+                    "_id": "682e8bc9a34dcba21d3840bd",
+                    "label": "대체일정",
+                    "value": "미진행시 일반식사로 진행됩니다."
+                }
+            ],
+            "img": ""
+        },
+        {
+            "_id": "682e8bc9a34dcba21d3840be",
+            "title": "전신마사지 2시간",
+            "description": "전신마사지 2시간 (팁 $5 별도)",
+            "info_list": [
+                {
+                    "_id": "682e8bc9a34dcba21d3840bf",
+                    "label": "요금",
+                    "value": "성인 : 40USD \/  아동 : 40USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8bc9a34dcba21d3840c0",
+                    "label": "소요시간",
+                    "value": ""
+                },
+                {
+                    "_id": "682e8bc9a34dcba21d3840c1",
+                    "label": "대체일정",
+                    "value": ""
+                }
+            ],
+            "img": ""
+        }
+    ],
+    "description_images": [
+        "https:\/\/tourdbzone.b-cdn.net\/description\/a6e54f80-1aa6-4fbd-a520-8d8de1e780c1.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/1762e3f9-4f98-4891-b8ca-73be09d37b4b.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/6ba82e90-25fd-47f4-86d4-9989eb0897b8.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/2cb2194c-8776-4bf2-abd4-794c026c343c.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/161fd36f-d60d-4a0e-b058-25fe2fa0d859.jpg"
+    ],
+    "featured": false
+}

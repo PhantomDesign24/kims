@@ -1,0 +1,385 @@
+{
+    "tourReviews": [],
+    "_id": "67fb71b802b6bca449672078",
+    "imgs": [
+        "https:\/\/tourdbzone.b-cdn.net\/product\/6887c016-8f42-47ba-83e2-7464fee5c100.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/548b44ad-bdfd-4043-9d12-56ac0e83bcbe.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/1cdba511-1ee4-4975-8d8a-81454e11364b.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/d52ed10b-39ef-405e-a4ee-9021aa38c44b.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/b710ecba-133d-4421-8ef0-c38b67dbabb8.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/620d50be-bb6d-4dc9-ae78-43b4f5b41687.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/06d503cb-6e0d-4427-9614-3df9b6ffa6f0.jpg"
+    ],
+    "title": "[Hi,하이난][부산출발\/실속] 하이난(싼야) 3박5일 노쇼핑\/힐링 관광",
+    "price": 499000,
+    "price_k": 499000,
+    "price_b": 150000,
+    "category": [
+        "지방출발",
+        "중국\/몽골(부산출발)",
+        "하이난(싼야)"
+    ],
+    "transportation": [],
+    "meal": [],
+    "tourism": [
+        "남산풍경구 : 싼야의 대표적인 종합풍경구",
+        "대소동천 : 빼어난 절경으로 사람들의 시선을 사로 잡는 풍경구",
+        "천애해각 (전동카 불포함) : 중국 2위안 화폐에 등장하는 곳으로, 수백개의 기임과석이 장관인 곳",
+        "푸싱제 : 삼아 최대의 번화가",
+        "녹회두 (야경\/전동카 불포함) : 싼야 시내의 야경이 한 눈에 보이는 데이트 장소"
+    ],
+    "stay": [
+        "티벳\/코니퍼\/피닉스글로리아\/웨트랜드\/라파운틴 또는 동급 : 티벳\/코니퍼\/피닉스글로리아\/웨트랜드\/라파운틴 또는 동급"
+    ],
+    "insurance": [
+        "해외 여행자보험(최대1억원\/DB손해보험)"
+    ],
+    "included_text": [
+        "[왕복항공권]왕복항공료 (여정변경불가)",
+        "[TAX]김해공항세,현지공항세,관광기금,제세공과금",
+        "[유류할증료]일정표상 유류할증료 기준",
+        "[일정표상의 숙박]일정표상 호텔 (2인1실 기준)",
+        "[일정표상의 식사]일정표상 식사",
+        "[일정표상의 관광지 입장료]일정표상 기재된 관광지 입장료",
+        "[여행자 보험]최대 1억원 (KB손해보험)",
+        "[전용차량]행사인원에 따라 배정"
+    ],
+    "excluded_text": [
+        "[왕복항공권]왕복항공료 (여정변경불가)",
+        "[TAX]김해공항세,현지공항세,관광기금,제세공과금",
+        "[유류할증료]일정표상 유류할증료 기준",
+        "[일정표상의 숙박]일정표상 호텔 (2인1실 기준)",
+        "[일정표상의 식사]일정표상 식사",
+        "[일정표상의 관광지 입장료]일정표상 기재된 관광지 입장료",
+        "[여행자 보험]최대 1억원 (KB손해보험)",
+        "[전용차량]행사인원에 따라 배정"
+    ],
+    "etcTour": [
+        {
+            "_id": "682e8bf1a34dcba21d3851f4",
+            "title": "아룡만 열대천당 산림공원",
+            "description": "열대산림이 자연그대로 보존된공원",
+            "info_list": [
+                {
+                    "_id": "682e8bf1a34dcba21d3851f5",
+                    "label": "요금",
+                    "value": "성인 : 70USD \/  아동 : 70USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8bf1a34dcba21d3851f6",
+                    "label": "소요시간",
+                    "value": "약 2시간"
+                },
+                {
+                    "_id": "682e8bf1a34dcba21d3851f7",
+                    "label": "대체일정",
+                    "value": "주변 자유시간 (가이드 미동행)"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/39dd7606-0a24-4a86-878c-7fd6a1f0e125.jpg"
+        },
+        {
+            "_id": "682e8bf1a34dcba21d3851f8",
+            "title": "원숭이섬",
+            "description": "원숭이들의 기예쇼를 볼수 있는 곳",
+            "info_list": [
+                {
+                    "_id": "682e8bf1a34dcba21d3851f9",
+                    "label": "요금",
+                    "value": "성인 : 50USD \/  아동 : 50USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8bf1a34dcba21d3851fa",
+                    "label": "소요시간",
+                    "value": "약 2시간"
+                },
+                {
+                    "_id": "682e8bf1a34dcba21d3851fb",
+                    "label": "대체일정",
+                    "value": "주변 자유시간 (가이드 미동행)"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/820ad532-dcd3-4a88-8ad5-680e36e3eb71.jpg"
+        },
+        {
+            "_id": "682e8bf1a34dcba21d3851fc",
+            "title": "남산사",
+            "description": "삼아의 대표적인 높이 108미터 규모의 해상관음상",
+            "info_list": [
+                {
+                    "_id": "682e8bf1a34dcba21d3851fd",
+                    "label": "요금",
+                    "value": "성인 : 80USD \/  아동 : 80USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8bf1a34dcba21d3851fe",
+                    "label": "소요시간",
+                    "value": "약 2시간"
+                },
+                {
+                    "_id": "682e8bf1a34dcba21d3851ff",
+                    "label": "대체일정",
+                    "value": "주변 자유시간 (가이드 미동행)"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/b5aac4ea-e293-4bfb-b861-3b124b3a5f87.jpg"
+        },
+        {
+            "_id": "682e8bf1a34dcba21d385200",
+            "title": "삥랑빌리지",
+            "description": "전통 소수민족인 이족과 묘족의 삶을 엿볼수 있는 곳",
+            "info_list": [
+                {
+                    "_id": "682e8bf1a34dcba21d385201",
+                    "label": "요금",
+                    "value": "성인 : 60USD \/  아동 : 60USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8bf1a34dcba21d385202",
+                    "label": "소요시간",
+                    "value": "약 2시간"
+                },
+                {
+                    "_id": "682e8bf1a34dcba21d385203",
+                    "label": "대체일정",
+                    "value": "주변 자유시간 (가이드 미동행)"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/aaab277e-f74a-44dc-bf40-7bc343a8fc3e.jpg"
+        },
+        {
+            "_id": "682e8bf1a34dcba21d385204",
+            "title": "전신마사지 (60분, ※매너팁 별도)",
+            "description": "여행의 피로를 싹 풀어주는 전신마사지 (60분, ※매너팁 별도)",
+            "info_list": [
+                {
+                    "_id": "682e8bf1a34dcba21d385205",
+                    "label": "요금",
+                    "value": "성인 : 40USD \/  아동 : 40USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8bf1a34dcba21d385206",
+                    "label": "소요시간",
+                    "value": "약 1시간"
+                },
+                {
+                    "_id": "682e8bf1a34dcba21d385207",
+                    "label": "대체일정",
+                    "value": "마사지샵 휴게실에서 휴식 (가이드 미동행)"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/ceb90de7-1550-43f0-954b-4cb99b5d9b50.jpg"
+        },
+        {
+            "_id": "682e8bf1a34dcba21d385208",
+            "title": "스쿠버다이빙",
+            "description": "대동해 해양스포츠",
+            "info_list": [
+                {
+                    "_id": "682e8bf1a34dcba21d385209",
+                    "label": "요금",
+                    "value": "성인 : 60USD \/  아동 : 60USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8bf1a34dcba21d38520a",
+                    "label": "소요시간",
+                    "value": ""
+                },
+                {
+                    "_id": "682e8bf1a34dcba21d38520b",
+                    "label": "대체일정",
+                    "value": ""
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/7d602ed5-1f56-4643-8b52-9ae4bdb8ebda.jpg"
+        },
+        {
+            "_id": "682e8bf1a34dcba21d38520c",
+            "title": "제트스키",
+            "description": "대동해에서 즐기는 제트스키",
+            "info_list": [
+                {
+                    "_id": "682e8bf1a34dcba21d38520d",
+                    "label": "요금",
+                    "value": "성인 : 30USD \/  아동 : 30USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8bf1a34dcba21d38520e",
+                    "label": "소요시간",
+                    "value": ""
+                },
+                {
+                    "_id": "682e8bf1a34dcba21d38520f",
+                    "label": "대체일정",
+                    "value": ""
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/dc6a7dba-9c22-45a7-b280-915cbfefa87b.jpg"
+        },
+        {
+            "_id": "682e8bf1a34dcba21d385210",
+            "title": "스피드보트",
+            "description": "대동해에서 즐기는 스피드보트",
+            "info_list": [
+                {
+                    "_id": "682e8bf1a34dcba21d385211",
+                    "label": "요금",
+                    "value": "성인 : 20USD \/  아동 : 20USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8bf1a34dcba21d385212",
+                    "label": "소요시간",
+                    "value": ""
+                },
+                {
+                    "_id": "682e8bf1a34dcba21d385213",
+                    "label": "대체일정",
+                    "value": ""
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/748494ab-61c4-46d0-b1e0-e5fb24585986.jpg"
+        },
+        {
+            "_id": "682e8bf1a34dcba21d385214",
+            "title": "페러세일링",
+            "description": "대동해에서 즐기는 페러세일링",
+            "info_list": [
+                {
+                    "_id": "682e8bf1a34dcba21d385215",
+                    "label": "요금",
+                    "value": "성인 : 70USD \/  아동 : 70USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8bf1a34dcba21d385216",
+                    "label": "소요시간",
+                    "value": ""
+                },
+                {
+                    "_id": "682e8bf1a34dcba21d385217",
+                    "label": "대체일정",
+                    "value": ""
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/5d94d651-e648-465c-896c-400f00c0047c.jpg"
+        },
+        {
+            "_id": "682e8bf1a34dcba21d385218",
+            "title": "바나나보트",
+            "description": "대동해에서 즐기는 바나나보트",
+            "info_list": [
+                {
+                    "_id": "682e8bf1a34dcba21d385219",
+                    "label": "요금",
+                    "value": "성인 : 25USD \/  아동 : 25USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8bf1a34dcba21d38521a",
+                    "label": "소요시간",
+                    "value": ""
+                },
+                {
+                    "_id": "682e8bf1a34dcba21d38521b",
+                    "label": "대체일정",
+                    "value": ""
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/3de41ee7-1684-42b9-b21e-1c002a1070d3.jpg"
+        },
+        {
+            "_id": "682e8bf1a34dcba21d38521c",
+            "title": "주강남전온천*",
+            "description": "여행 종합 테마파크인 온천",
+            "info_list": [
+                {
+                    "_id": "682e8bf1a34dcba21d38521d",
+                    "label": "요금",
+                    "value": "성인 : 60USD \/  아동 : 60USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8bf1a34dcba21d38521e",
+                    "label": "소요시간",
+                    "value": ""
+                },
+                {
+                    "_id": "682e8bf1a34dcba21d38521f",
+                    "label": "대체일정",
+                    "value": "."
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/4ab9c9a0-77de-4001-b9d4-84b4774dabca.jpg"
+        },
+        {
+            "_id": "682e8bf1a34dcba21d385220",
+            "title": "전신마사지 (2시간, ※매너팁별도)",
+            "description": "여행의 피로를 싹",
+            "info_list": [
+                {
+                    "_id": "682e8bf1a34dcba21d385221",
+                    "label": "요금",
+                    "value": "성인 : 60USD \/  아동 : 60USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8bf1a34dcba21d385222",
+                    "label": "소요시간",
+                    "value": ""
+                },
+                {
+                    "_id": "682e8bf1a34dcba21d385223",
+                    "label": "대체일정",
+                    "value": "없음 (마사지샵 내부 대기)"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/f5c2fcbd-3f97-43bf-bb43-8154d54c2977.jpg"
+        },
+        {
+            "_id": "682e8bf1a34dcba21d385224",
+            "title": "로맨스파크(천고정쇼)",
+            "description": "최첨단기술과 3D입체를 이용하여 수백명의 배우들과 결합하여 천지를 감동시키는 천년역사쇼 공연이다",
+            "info_list": [
+                {
+                    "_id": "682e8bf1a34dcba21d385225",
+                    "label": "요금",
+                    "value": "성인 : 70USD \/  아동 : 70USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8bf1a34dcba21d385226",
+                    "label": "소요시간",
+                    "value": "약1시간"
+                },
+                {
+                    "_id": "682e8bf1a34dcba21d385227",
+                    "label": "대체일정",
+                    "value": ""
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/8bbe423c-88e1-4546-8f2d-d5df3ce53b28.jpg"
+        },
+        {
+            "_id": "682e8bf1a34dcba21d385228",
+            "title": "봉황령(케이블카)",
+            "description": "중국 하이난 싼야시내에서 가장 높은 곳에 있는 전망대입니다.",
+            "info_list": [
+                {
+                    "_id": "682e8bf1a34dcba21d385229",
+                    "label": "요금",
+                    "value": "성인 : 30USD \/  아동 : 30USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8bf1a34dcba21d38522a",
+                    "label": "소요시간",
+                    "value": ""
+                },
+                {
+                    "_id": "682e8bf1a34dcba21d38522b",
+                    "label": "대체일정",
+                    "value": ""
+                }
+            ],
+            "img": ""
+        }
+    ],
+    "description_images": [
+        "https:\/\/tourdbzone.b-cdn.net\/description\/70a9ebfd-f15c-4263-9e54-070d4106b36e.jpg"
+    ],
+    "featured": false
+}

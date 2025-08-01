@@ -1,0 +1,53 @@
+{
+    "tourReviews": [],
+    "_id": "67fb71b802b6bca44967225e",
+    "imgs": [
+        "https:\/\/tourdbzone.b-cdn.net\/product\/6d82b159-8c02-47cd-b811-23a03980ae7a.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/310c6900-b311-4954-9d1a-f1143b4a2173.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/e18e219c-c423-45f5-b71a-84fa645cc7bc.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/21777760-361d-4018-b84c-d4b8693fec45.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/a571dea9-6423-4282-9201-0328d0874ecf.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/ae459051-4854-49ba-9fbe-9f6203d7dd6a.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/b4b0bd6a-73e4-4b27-8bb8-bd1a0b734395.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/9dcffd23-ba41-4bf4-886f-766984fa8876.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/c1219248-60d6-4b98-9ffe-b1a7bf356964.jpg"
+    ],
+    "title": "[봄날의 특가✨][2인실 1인요금]#왕복항공#그랜드하얏트호텔#렌터카 자유여행 2박3일",
+    "price": 629000,
+    "price_k": 629000,
+    "price_b": 0,
+    "category": [
+        "자유여행",
+        "제주도",
+        "제주시"
+    ],
+    "transportation": [
+        "[김포↔제주] 왕복항공권 : 김포출발 13~14시대 \/ 제주출발 20~21시대",
+        "렌터카(중형급\/LPG) 제공 : 렌터카(중형급\/LPG) 제공"
+    ],
+    "meal": [],
+    "tourism": [],
+    "stay": [
+        "그랜드 하얏트 제주 : 제주도 핵심 랜드마크 특급호텔"
+    ],
+    "insurance": [
+        "여행자보험이 적용되지 않는 상품입니다."
+    ],
+    "included_text": [
+        "[왕복항공권]김포-제주 왕복 대한항공",
+        "[일정표상의 숙박]그랜드하얏트호텔 2박(시티뷰 킹룸\/조식불포함)",
+        "[전용차량]중형렌터카(LPG)",
+        "[유류할증료]",
+        "[TAX]"
+    ],
+    "excluded_text": [
+        "[왕복항공권]김포-제주 왕복 대한항공",
+        "[일정표상의 숙박]그랜드하얏트호텔 2박(시티뷰 킹룸\/조식불포함)",
+        "[전용차량]중형렌터카(LPG)",
+        "[유류할증료]",
+        "[TAX]"
+    ],
+    "etcTour": [],
+    "description_images": [],
+    "featured": false
+}

@@ -1,0 +1,229 @@
+{
+    "tourReviews": [],
+    "_id": "67fb71b802b6bca449672051",
+    "imgs": [
+        "https:\/\/tourdbzone.b-cdn.net\/product\/29eac391-cda5-40f2-9ac5-809b9ef779b8.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/47d29d91-cd2f-4acd-95a1-be6523dcfef5.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/8c00a9fc-3b41-4b84-abdb-6c21c92f464a.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/87952fd3-0a13-4dce-83b4-3efafaf1ced5.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/9c941c8a-b6e0-4001-9abf-2edac62cff7f.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/a806b94b-2416-442c-8e3d-960404532411.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/80fa1aed-3c72-423d-9e83-e9836552f563.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/9cd035b6-bf8d-4eee-ba90-da60dfe4ae70.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/a81b17ec-1e9c-464f-8cc7-055060fc133b.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/246b81cb-a625-4214-b956-b80f02a93bd2.jpg"
+    ],
+    "title": "[부산출발]#신규취항 #발리 #2명이상출발 #마사지60분 #우붓관광 #실속 #가성비굿👍 #3박5일",
+    "price": 859000,
+    "price_k": 859000,
+    "price_b": 150000,
+    "category": [
+        "지방출발",
+        "동남아(부산출발)",
+        "청주출발",
+        "발리"
+    ],
+    "transportation": [
+        "BX,에어부산 : 부산 ↔ 발리 직항노선"
+    ],
+    "meal": [],
+    "tourism": [
+        "우붓왕궁 : 우붓 마지막 왕이 살던 옛 궁전",
+        "사라스와띠 사원 : 아름다운 연꽃사원",
+        "가루다공원  : 발리의 최대 테마파크",
+        "▷ 울루와뚜 절벽사원  : 발리 최남단에 위치한 절벽에 세워진 사원",
+        "빠당빠당 비치 : 영화 \"먹고,기도하고,사랑하라\"의 촬영지로 유명한 해변"
+    ],
+    "stay": [
+        "스위스벨 투반 호텔  : 꾸따 시내와 비치에 근접하여 자유일정이 용이하고 뛰어난 가성비의 호텔입니다.",
+        "솔리아 레기안 : 솔리아 레기안"
+    ],
+    "insurance": [
+        "해외 여행자보험(최대1억원\/KB손해보험)"
+    ],
+    "included_text": [
+        "[왕복항공권]",
+        "[일정표상의 숙박]",
+        "[일정표상의 식사]",
+        "[일정표상의 관광지 입장료]",
+        "[여행자 보험]",
+        "[전용차량]"
+    ],
+    "excluded_text": [
+        "[왕복항공권]",
+        "[일정표상의 숙박]",
+        "[일정표상의 식사]",
+        "[일정표상의 관광지 입장료]",
+        "[여행자 보험]",
+        "[전용차량]"
+    ],
+    "etcTour": [
+        {
+            "_id": "682e8bdba34dcba21d384ba4",
+            "title": "■ 데이 크루즈",
+            "description": "유람선을 타고 바다로 나가 워터슬라이드,바나나보트,스노클링 체험 (중식 제공)",
+            "info_list": [
+                {
+                    "_id": "682e8bdba34dcba21d384ba5",
+                    "label": "요금",
+                    "value": "성인 : 155USD \/  아동 : 155USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8bdba34dcba21d384ba6",
+                    "label": "소요시간",
+                    "value": "약 7시간"
+                },
+                {
+                    "_id": "682e8bdba34dcba21d384ba7",
+                    "label": "대체일정",
+                    "value": "자유시간"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/67357dc1-4d60-454d-bbc5-b5f90adc869c.jpg"
+        },
+        {
+            "_id": "682e8bdba34dcba21d384ba8",
+            "title": "누사페니다 섬투어",
+            "description": "인스타 핫플레이스",
+            "info_list": [
+                {
+                    "_id": "682e8bdba34dcba21d384ba9",
+                    "label": "요금",
+                    "value": "성인 : 110USD \/  아동 : 110USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8bdba34dcba21d384baa",
+                    "label": "소요시간",
+                    "value": ""
+                },
+                {
+                    "_id": "682e8bdba34dcba21d384bab",
+                    "label": "대체일정",
+                    "value": "없음"
+                }
+            ],
+            "img": ""
+        },
+        {
+            "_id": "682e8bdba34dcba21d384bac",
+            "title": "초콜릿 스파",
+            "description": "초콜릿 스파",
+            "info_list": [
+                {
+                    "_id": "682e8bdba34dcba21d384bad",
+                    "label": "요금",
+                    "value": "성인 : 70USD \/  아동 : 70USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8bdba34dcba21d384bae",
+                    "label": "소요시간",
+                    "value": "2시간"
+                },
+                {
+                    "_id": "682e8bdba34dcba21d384baf",
+                    "label": "대체일정",
+                    "value": "없음"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/08bd7f19-6372-4a24-8a65-24888ec66ca6.jpg"
+        },
+        {
+            "_id": "682e8bdba34dcba21d384bb0",
+            "title": "발리북부투어",
+            "description": "바뉴말라 폭포, 한다라게이트, 울룬 다누 브라딴 사원 + 스윙 현지식 중석식 포함",
+            "info_list": [
+                {
+                    "_id": "682e8bdba34dcba21d384bb1",
+                    "label": "요금",
+                    "value": "성인 : 100USD \/  아동 : 100USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8bdba34dcba21d384bb2",
+                    "label": "소요시간",
+                    "value": ""
+                },
+                {
+                    "_id": "682e8bdba34dcba21d384bb3",
+                    "label": "대체일정",
+                    "value": ""
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/dc3fb20e-973d-4d20-9886-5d3ab78da63f.jpg"
+        },
+        {
+            "_id": "682e8bdba34dcba21d384bb4",
+            "title": "아융강 래프팅",
+            "description": "전문 가이드와 함께 안전교육 및 장비 사용 관련 안내 후 아융강을 따라 펼쳐진 열대 우림 래프팅 + 현지식 중식 제공",
+            "info_list": [
+                {
+                    "_id": "682e8bdba34dcba21d384bb5",
+                    "label": "요금",
+                    "value": "성인 : 80USD \/  아동 : 60USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8bdba34dcba21d384bb6",
+                    "label": "소요시간",
+                    "value": "4시간"
+                },
+                {
+                    "_id": "682e8bdba34dcba21d384bb7",
+                    "label": "대체일정",
+                    "value": ""
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/648a73ea-0407-40f0-8b3a-b67c0d8f0245.jpg"
+        },
+        {
+            "_id": "682e8bdba34dcba21d384bb8",
+            "title": "동부투어",
+            "description": "렘뿌양 사원, 따만우중, 띠르따 강가 + 현지식 중식",
+            "info_list": [
+                {
+                    "_id": "682e8bdba34dcba21d384bb9",
+                    "label": "요금",
+                    "value": "성인 : 80USD \/  아동 : 80USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8bdba34dcba21d384bba",
+                    "label": "소요시간",
+                    "value": "10시간"
+                },
+                {
+                    "_id": "682e8bdba34dcba21d384bbb",
+                    "label": "대체일정",
+                    "value": ""
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/2ccfbacb-6c1d-4a40-9c07-ab7a9964f53b.jpg"
+        },
+        {
+            "_id": "682e8bdba34dcba21d384bbc",
+            "title": "우붓스윙",
+            "description": "인스타 명소 우붓에서 정글뷰 or 계단식 논뷰를 배경으로 사진 촬영 ▶ 스윙 + 사진 + 현지식",
+            "info_list": [
+                {
+                    "_id": "682e8bdba34dcba21d384bbd",
+                    "label": "요금",
+                    "value": "성인 : 50USD \/  아동 : 35USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8bdba34dcba21d384bbe",
+                    "label": "소요시간",
+                    "value": "2시간"
+                },
+                {
+                    "_id": "682e8bdba34dcba21d384bbf",
+                    "label": "대체일정",
+                    "value": ""
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/ffc7219a-067a-4cc7-82fa-936e7147308e.jpg"
+        }
+    ],
+    "description_images": [
+        "https:\/\/tourdbzone.b-cdn.net\/description\/769d3abc-901b-4f6e-aed9-e43c912b3f52.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/e7ab771f-cac9-4f4f-b9fd-19ba1d8b02c9.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/5b887694-fd55-4e8f-bb8d-9f0cc780bc69.jpg"
+    ],
+    "featured": false
+}

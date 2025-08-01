@@ -1,0 +1,86 @@
+{
+    "tourReviews": [],
+    "_id": "67fb71b802b6bca449671f04",
+    "imgs": [
+        "https:\/\/tourdbzone.b-cdn.net\/product\/df266f77-e5b9-4996-ab3c-0eadefdfe2b2.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/0cb6d50c-5ac6-4cab-b74e-a12509afa150.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/e039e2ec-d025-4902-95bf-a7dd6363264e.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/2d8f598d-8108-4510-8c95-51d595fb328f.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/8cd3d272-f994-4e97-afd3-63d7c22f8b18.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/65f6a359-9e20-45db-b578-b175f2c4c012.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/942ed466-2591-427d-9ff3-0700661886f5.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/9fe12807-2930-4651-968c-5ea80c8ec034.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/579a30b2-3d6c-443d-8bbf-224b62afb292.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/0c3b44a0-0228-4169-832f-39cb0d7f15e8.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/8671a556-bfab-4a31-8fb9-2c240534879e.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/83405d33-42e9-4372-824f-7a8ec582575c.jpg"
+    ],
+    "title": "[여정+][체코+오스트리아+헝가리 완벽일주 12일] #반자유#공항픽업#가이드투어",
+    "price": 4440000,
+    "price_k": 3440000,
+    "price_b": 0,
+    "category": [
+        "자유여행",
+        "여정+"
+    ],
+    "transportation": [
+        "🛫 대한항공 : 실시간 항공 예약으로 기본운임 마감시 변동될수 있으며, 리턴 변경 및 일정 추가 가능 합니다."
+    ],
+    "meal": [],
+    "tourism": [
+        "🚩 프라하 시내 오전 투어[프라하 성 내부 입장]  : 핵심 관광지에서 골목 구석구석까지 전문 가이드와 함께하는 투어",
+        "🚩  [쇤부른,벨베데레 입장] 비엔나 시내 전일 투어 : 쇤부른 궁전부터 비엔나 시내까지 하루에 볼 수 있는 투어 입니다._입장료불포함",
+        "✨ 부다페스트 야경 투어 : 아름다운 야경을 편하게 차량으로 즐길 수 있는 투어"
+    ],
+    "stay": [
+        "🏰 준특급(일급), 준급호텔 : 전 일정 시내중심, 조식 포함, 가성비 좋은 호텔로 진행 됩니다."
+    ],
+    "insurance": [
+        "해외 여행자보험(최대1억원\/KB손해보험)"
+    ],
+    "included_text": [
+        "[왕복항공권] 대한항공 왕복 국제선 항공권 및 텍스",
+        "[일정표상의 숙박] 전 일정 시내중심 준급,준특급 호텔 숙박",
+        "[일정표상의 식사] 전 일정 호텔 조식 서비스",
+        "[중간구간 교통] 프라하-체스키크롬로프-잘츠부르크 이동 셔틀버스, 잘츠부르크-비엔나-부다페스트 이동 열차티켓(2등석)",
+        "[공항\/숙소 픽업] 프라하 공항 - 호텔 전용차량 픽업 서비스(편도,1회)",
+        "[자유일정 시 가이드 서비스] 프라하 시내 투어(오전), 비엔나 시내 투어(오전), 부다페스트 시내 야경투어",
+        "[여행자 보험] KB손해보험 최대 1억원 상품"
+    ],
+    "excluded_text": [
+        "[왕복항공권] 대한항공 왕복 국제선 항공권 및 텍스",
+        "[일정표상의 숙박] 전 일정 시내중심 준급,준특급 호텔 숙박",
+        "[일정표상의 식사] 전 일정 호텔 조식 서비스",
+        "[중간구간 교통] 프라하-체스키크롬로프-잘츠부르크 이동 셔틀버스, 잘츠부르크-비엔나-부다페스트 이동 열차티켓(2등석)",
+        "[공항\/숙소 픽업] 프라하 공항 - 호텔 전용차량 픽업 서비스(편도,1회)",
+        "[자유일정 시 가이드 서비스] 프라하 시내 투어(오전), 비엔나 시내 투어(오전), 부다페스트 시내 야경투어",
+        "[여행자 보험] KB손해보험 최대 1억원 상품"
+    ],
+    "etcTour": [
+        {
+            "_id": "682e8b97a34dcba21d383cb0",
+            "title": "프라하 블타바강 유람선티켓",
+            "description": "블타바 강을 따라 약 50분간 프라하의 멋진 풍경을 크루즈로 즐겨보세요.",
+            "info_list": [
+                {
+                    "_id": "682e8b97a34dcba21d383cb1",
+                    "label": "요금",
+                    "value": "성인 : 27,000KRW \/  아동 : 27,000KRW \/  유아 : 0KRW"
+                },
+                {
+                    "_id": "682e8b97a34dcba21d383cb2",
+                    "label": "소요시간",
+                    "value": "약 50분"
+                },
+                {
+                    "_id": "682e8b97a34dcba21d383cb3",
+                    "label": "대체일정",
+                    "value": ""
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/8ec09342-09dc-4260-a64e-78476a8fae5a.jpg"
+        }
+    ],
+    "description_images": [],
+    "featured": false
+}

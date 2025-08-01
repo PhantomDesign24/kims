@@ -1,0 +1,134 @@
+{
+    "tourReviews": [],
+    "_id": "67fb71b802b6bca44967205b",
+    "imgs": [
+        "https:\/\/tourdbzone.b-cdn.net\/product\/dcea865c-bcf0-49b0-81ca-3ca8a8cc3f93.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/22c8445d-9f7b-49b3-bb7b-34c2230cf63a.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/40c9e798-fdba-4977-ad11-91b01628c2b7.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/387a8b2b-ca1b-4e84-a3a7-14395914a2ad.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/48d7c817-1f95-4b6d-a2b0-f022c8ba12bf.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/3ef86d04-df04-4fbe-9d87-c65f0a219330.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/1595b7c6-12ae-4ffb-bf90-2bcdf43b471c.jpg"
+    ],
+    "title": "[부산출발] ONLY 마카오 1일 자유일정+노쇼핑 2박4일",
+    "price": 1249000,
+    "price_k": 1249000,
+    "price_b": 150000,
+    "category": [
+        "지방출발",
+        "동남아(부산출발)",
+        "마카오\/홍콩"
+    ],
+    "transportation": [],
+    "meal": [
+        "포르투갈식 : 포르투갈식 마카오 상요리"
+    ],
+    "tourism": [
+        "성 바울 성당 유적 [Ruins of St.Paul's] : 동양과 서양의 종교와 문화가 혼합된 성당 유적",
+        "세나도 광장 [Senado Square] : 지중해 광장 느낌이 물씬 풍기는 마카오의 중심지",
+        "육포 및 쿠키거리 : 육포 상점과 아몬드 쿠키 상점이 가득한 곳",
+        "베네시안리조트 : 아시아 최대규모의 복합 리조트단지"
+    ],
+    "stay": [
+        "카사리얼 호텔 또는 동급 (2인1실) :"
+    ],
+    "insurance": [
+        "해외 여행자보험(최대1억원\/KB손해보험)"
+    ],
+    "included_text": [
+        "[왕복항공권]여정변경불가",
+        "[일정표상의 숙박]마카오 2박 (현지 상황에 따라 홍콩 숙박으로 변동될 수 있음)",
+        "[일정표상의 식사]일정표 상 기재된 식사 (예정)",
+        "[일정표상의 관광지 입장료]일정표 상 관광지 입장료",
+        "[유류할증료]",
+        "[TAX]김해공항세, 현지공항세, 관광기금, 제세공과금",
+        "[여행자 보험]최대 1억원 기준",
+        "[전용차량]행사인원에 따라 배정"
+    ],
+    "excluded_text": [
+        "[왕복항공권]여정변경불가",
+        "[일정표상의 숙박]마카오 2박 (현지 상황에 따라 홍콩 숙박으로 변동될 수 있음)",
+        "[일정표상의 식사]일정표 상 기재된 식사 (예정)",
+        "[일정표상의 관광지 입장료]일정표 상 관광지 입장료",
+        "[유류할증료]",
+        "[TAX]김해공항세, 현지공항세, 관광기금, 제세공과금",
+        "[여행자 보험]최대 1억원 기준",
+        "[전용차량]행사인원에 따라 배정"
+    ],
+    "etcTour": [
+        {
+            "_id": "682e8bd2a34dcba21d384404",
+            "title": "마카오타워 + 윈팰리스 분수쇼",
+            "description": "세계 빌딩 중 하나인 마카오타워",
+            "info_list": [
+                {
+                    "_id": "682e8bd2a34dcba21d384405",
+                    "label": "요금",
+                    "value": "성인 : 45USD \/  아동 : 45USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8bd2a34dcba21d384406",
+                    "label": "소요시간",
+                    "value": ""
+                },
+                {
+                    "_id": "682e8bd2a34dcba21d384407",
+                    "label": "대체일정",
+                    "value": ""
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/7db326dc-25f1-4070-a9dc-49c0a079ccf1.jpg"
+        },
+        {
+            "_id": "682e8bd2a34dcba21d384408",
+            "title": "마카오 데이투어(8인부터 진행)",
+            "description": "점심~저녁까지 약 7~8시간 소요되는 마카오 1일 데이투어입니다.",
+            "info_list": [
+                {
+                    "_id": "682e8bd2a34dcba21d384409",
+                    "label": "요금",
+                    "value": "성인 : 125USD \/  아동 : 125USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8bd2a34dcba21d38440a",
+                    "label": "소요시간",
+                    "value": "약 7~8시간 소요"
+                },
+                {
+                    "_id": "682e8bd2a34dcba21d38440b",
+                    "label": "대체일정",
+                    "value": ""
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/dcbe869f-0c67-413e-bbf1-8f8ba3f48807.jpg"
+        },
+        {
+            "_id": "682e8bd2a34dcba21d38440c",
+            "title": "홍콩 데이투어($100\/인, 8인부터 진행, 5~6시간 소요)",
+            "description": "홍콩의 주요 관광지를 돌아볼 수 있는 투어입니다.(약 5~6시간 소요)",
+            "info_list": [
+                {
+                    "_id": "682e8bd2a34dcba21d38440d",
+                    "label": "요금",
+                    "value": "성인 : 100USD \/  아동 : 100USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8bd2a34dcba21d38440e",
+                    "label": "소요시간",
+                    "value": "9~10시간 소요"
+                },
+                {
+                    "_id": "682e8bd2a34dcba21d38440f",
+                    "label": "대체일정",
+                    "value": ""
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/c27cdde9-2ae6-4168-8434-e7f987ac4a63.jpg"
+        }
+    ],
+    "description_images": [
+        "https:\/\/tourdbzone.b-cdn.net\/description\/4c35dcf3-97dd-4d3a-aeae-fa6941c222a2.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/56226fa6-5899-4d13-8126-faf1a51be71b.jpg"
+    ],
+    "featured": false
+}

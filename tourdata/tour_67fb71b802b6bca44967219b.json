@@ -1,0 +1,485 @@
+{
+    "tourReviews": [],
+    "_id": "67fb71b802b6bca44967219b",
+    "imgs": [
+        "https:\/\/tourdbzone.b-cdn.net\/product\/45a53326-57f5-4d6f-bb16-da690f79d3e0.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/4e92006a-12ab-4202-b18f-4eb30187b0a8.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/338dd361-82e6-4fb4-9f93-54086e9ce220.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/7883a3bb-96a9-45a4-8a72-47ced5afb5ad.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/c4db1da2-8657-49bf-a389-f634653eb28a.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/3686970f-fe10-4f60-92a3-375075e9408c.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/5a4a08c8-4ec1-454c-b340-4766cca08a5a.jpg"
+    ],
+    "title": "★출발확정★[★파타야 요트크루즈 포함★] 스노쿨링+알카자쇼+마사지+특식3회 방콕&파타야 5일",
+    "price": 539000,
+    "price_k": 539000,
+    "price_b": 150000,
+    "category": [
+        "해외여행",
+        "동남아",
+        "방콕\/파타야"
+    ],
+    "transportation": [],
+    "meal": [
+        "무제한 삼겹살 : 낯선 곳에서 즐기는 한식의 맛",
+        "씨푸드 : 신선한 해산물",
+        "MK수끼 : 태국을 대표하는 유명 샤브샤브 체인점"
+    ],
+    "tourism": [
+        "왓아룬(새벽사원)  조망 관광 : 낮에도 밤에도 아름다운 새벽사원",
+        "왓포사원 : 태국에서 가장 오래된 사원이자 방콕에서 가장 넓은 규모를 가진 사원",
+        "수상가옥 : 태국의 생활방식 중 하나",
+        "알카자쇼 : 세계3대 쇼 중의 하나인 트렌스젠더들의 버라이어티 쇼",
+        "럭셔리 요트 크루즈 : 에메랄드 빛 파타야에서 즐기는 요트크루즈&스노클링",
+        "황금절벽사원 : 푸미폰 국왕의 만수무강을 기원하며 조성한 황금 불상",
+        "코끼리 트래킹 : 태국의 필수 관광 코스로 코끼리를 가까이에서 보고 타 볼 수 있는 시간",
+        "플로팅마켓 : 플로팅 마켓은 파타야의 수상시장으로 예부터 전해오는 태국의 재래식 수상시장을 그대로 재현해 놓은 관광지",
+        "타이전통마사지 2시간 : 태국에서만 느낄 수 있는 피로 해소 최고인 태국 전통안마 (소아제외, 매너팁 별도)"
+    ],
+    "stay": [
+        "ZAYN 호텔 : 청결도면에서 우수 호텔로 선정되었으며 쾌적한 휴식을 원하는 여행자들에게 추천합니다.",
+        "호텔 제이 파타야 : 리노베이션 완료, 파타야 중심 위치 특급리조트 (제이파타야 불가시 동급호텔 크리스탈팰리스로 변경됩니다)",
+        "크리스탈팰리스 : 파타야의 크리스탈 팰리스 럭셔리 호텔에서 휴식, 테마 디너, 활기찬 야간 생활을 경험하세요"
+    ],
+    "insurance": [
+        "여행자 보험(KB손해보험 \/ 최대 1억원)"
+    ],
+    "included_text": [
+        "[왕복항공권]",
+        "[TAX]",
+        "[유류할증료]발권 당일 유가와 환율에 따라 변동될 수 있습니다.",
+        "[일정표상의 숙박]",
+        "[일정표상의 식사]",
+        "[일정표상의 관광지 입장료]",
+        "[여행자 보험]",
+        "[전용차량]"
+    ],
+    "excluded_text": [
+        "[왕복항공권]",
+        "[TAX]",
+        "[유류할증료]발권 당일 유가와 환율에 따라 변동될 수 있습니다.",
+        "[일정표상의 숙박]",
+        "[일정표상의 식사]",
+        "[일정표상의 관광지 입장료]",
+        "[여행자 보험]",
+        "[전용차량]"
+    ],
+    "etcTour": [
+        {
+            "_id": "682e8c0fa34dcba21d386140",
+            "title": "태국전통마사지 2시간",
+            "description": "지압과 더불어 머리에서 발끝까지 전신 맛사지",
+            "info_list": [
+                {
+                    "_id": "682e8c0fa34dcba21d386141",
+                    "label": "요금",
+                    "value": "성인 : 40USD \/  아동 : 40USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8c0fa34dcba21d386142",
+                    "label": "소요시간",
+                    "value": "2시간"
+                },
+                {
+                    "_id": "682e8c0fa34dcba21d386143",
+                    "label": "대체일정",
+                    "value": "기본일정 또는 전용차량대기"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/80648049-e4da-4ee2-bb89-0c6af1368412.jpg"
+        },
+        {
+            "_id": "682e8c0fa34dcba21d386144",
+            "title": "복합마사지 2시간",
+            "description": "발마사지+오일마사지+한방마사지+지압마사지",
+            "info_list": [
+                {
+                    "_id": "682e8c0fa34dcba21d386145",
+                    "label": "요금",
+                    "value": "성인 : 100USD \/  아동 : 100USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8c0fa34dcba21d386146",
+                    "label": "소요시간",
+                    "value": "2시간"
+                },
+                {
+                    "_id": "682e8c0fa34dcba21d386147",
+                    "label": "대체일정",
+                    "value": "기본일정 또는 전용차량대기"
+                }
+            ],
+            "img": ""
+        },
+        {
+            "_id": "682e8c0fa34dcba21d386148",
+            "title": "한방SPA 2시간",
+            "description": "피부를 탄력있고 윤택하게  해주는 최고의 맛사지",
+            "info_list": [
+                {
+                    "_id": "682e8c0fa34dcba21d386149",
+                    "label": "요금",
+                    "value": "성인 : 100USD \/  아동 : 100USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8c0fa34dcba21d38614a",
+                    "label": "소요시간",
+                    "value": "2시간"
+                },
+                {
+                    "_id": "682e8c0fa34dcba21d38614b",
+                    "label": "대체일정",
+                    "value": "기본일정 또는 전용차량대기"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/1f4c6cd2-4dde-4463-b587-7b8321eefaec.jpg"
+        },
+        {
+            "_id": "682e8c0fa34dcba21d38614c",
+            "title": "발맛사지 1시간",
+            "description": "제2의 심장이라는 발의 피로를 풀어주는 마사지",
+            "info_list": [
+                {
+                    "_id": "682e8c0fa34dcba21d38614d",
+                    "label": "요금",
+                    "value": "성인 : 30USD \/  아동 : 30USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8c0fa34dcba21d38614e",
+                    "label": "소요시간",
+                    "value": "1시간"
+                },
+                {
+                    "_id": "682e8c0fa34dcba21d38614f",
+                    "label": "대체일정",
+                    "value": "기본일정 또는 전용차량대기"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/28a79745-5a97-467c-b82f-c0386bb33210.jpg"
+        },
+        {
+            "_id": "682e8c0fa34dcba21d386150",
+            "title": "아로마테라피 SPA",
+            "description": "태국 왕실 전통 아로마 테라피스파",
+            "info_list": [
+                {
+                    "_id": "682e8c0fa34dcba21d386151",
+                    "label": "요금",
+                    "value": "성인 : 200USD \/  아동 : 200USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8c0fa34dcba21d386152",
+                    "label": "소요시간",
+                    "value": "2시간 30분"
+                },
+                {
+                    "_id": "682e8c0fa34dcba21d386153",
+                    "label": "대체일정",
+                    "value": "기본일정 또는 전용차량대기"
+                }
+            ],
+            "img": ""
+        },
+        {
+            "_id": "682e8c0fa34dcba21d386154",
+            "title": "방콕 시티투어 1",
+            "description": "아시아티크 자유관광+ 선상디너크루즈",
+            "info_list": [
+                {
+                    "_id": "682e8c0fa34dcba21d386155",
+                    "label": "요금",
+                    "value": "성인 : 100USD \/  아동 : 100USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8c0fa34dcba21d386156",
+                    "label": "소요시간",
+                    "value": "약 2시간"
+                },
+                {
+                    "_id": "682e8c0fa34dcba21d386157",
+                    "label": "대체일정",
+                    "value": "공항이동"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/e3dbb2d9-7c36-4e99-a3d3-01b5aef0a549.jpg"
+        },
+        {
+            "_id": "682e8c0fa34dcba21d386158",
+            "title": "방콕 시티투어 2",
+            "description": "아시아티크 자유관광 + 욧시암크루즈 + 툭툭체험",
+            "info_list": [
+                {
+                    "_id": "682e8c0fa34dcba21d386159",
+                    "label": "요금",
+                    "value": "성인 : 100USD \/  아동 : 100USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8c0fa34dcba21d38615a",
+                    "label": "소요시간",
+                    "value": "약 2시간"
+                },
+                {
+                    "_id": "682e8c0fa34dcba21d38615b",
+                    "label": "대체일정",
+                    "value": "공항이동"
+                }
+            ],
+            "img": ""
+        },
+        {
+            "_id": "682e8c0fa34dcba21d38615c",
+            "title": "아시아티크 자유관광+디너크루즈",
+            "description": "짜오프라야강변에 위치한 방콕 최대의 현대식 야시장 관광과 크루즈탑승해서 먹는 선상 호텔뷔페!",
+            "info_list": [
+                {
+                    "_id": "682e8c0fa34dcba21d38615d",
+                    "label": "요금",
+                    "value": "성인 : 100USD \/  아동 : 100USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8c0fa34dcba21d38615e",
+                    "label": "소요시간",
+                    "value": "약1시간"
+                },
+                {
+                    "_id": "682e8c0fa34dcba21d38615f",
+                    "label": "대체일정",
+                    "value": "공항이동"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/a08842da-fd56-479e-8bf5-5efb79dbebc6.jpg"
+        },
+        {
+            "_id": "682e8c0fa34dcba21d386160",
+            "title": "짜오프라야 선상디너",
+            "description": "짜오프라강변을 운항하며 멋진 음악과 먹는 선상호텔뷔페",
+            "info_list": [
+                {
+                    "_id": "682e8c0fa34dcba21d386161",
+                    "label": "요금",
+                    "value": "성인 : 70USD \/  아동 : 70USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8c0fa34dcba21d386162",
+                    "label": "소요시간",
+                    "value": "약 1시간30분"
+                },
+                {
+                    "_id": "682e8c0fa34dcba21d386163",
+                    "label": "대체일정",
+                    "value": "공항이동"
+                }
+            ],
+            "img": ""
+        },
+        {
+            "_id": "682e8c0fa34dcba21d386164",
+            "title": "알카쟈쇼\/티파티쇼 (VIP)",
+            "description": "세계3대 이색쇼중 하나인 알카쟈쇼! 트랜스젠더들의 화려한 퍼레이드",
+            "info_list": [
+                {
+                    "_id": "682e8c0fa34dcba21d386165",
+                    "label": "요금",
+                    "value": "성인 : 50USD \/  아동 : 50USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8c0fa34dcba21d386166",
+                    "label": "소요시간",
+                    "value": "약 1시간"
+                },
+                {
+                    "_id": "682e8c0fa34dcba21d386167",
+                    "label": "대체일정",
+                    "value": "호텔 또는 전용차량 대기"
+                }
+            ],
+            "img": ""
+        },
+        {
+            "_id": "682e8c0fa34dcba21d386168",
+            "title": "선셋요트",
+            "description": "그림같은 태국의 붉은석양아래 요트체험 원숭이섬+바다낚시+음료&맥주&과일 제공",
+            "info_list": [
+                {
+                    "_id": "682e8c0fa34dcba21d386169",
+                    "label": "요금",
+                    "value": "성인 : 200USD \/  아동 : 200USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8c0fa34dcba21d38616a",
+                    "label": "소요시간",
+                    "value": "약 4시간"
+                },
+                {
+                    "_id": "682e8c0fa34dcba21d38616b",
+                    "label": "대체일정",
+                    "value": "기본일정 또는 호텔자유시간"
+                }
+            ],
+            "img": ""
+        },
+        {
+            "_id": "682e8c0fa34dcba21d38616c",
+            "title": "요트크루즈",
+            "description": "럭셔리요트를 타고 호핑투어 및 스노쿨링 체험",
+            "info_list": [
+                {
+                    "_id": "682e8c0fa34dcba21d38616d",
+                    "label": "요금",
+                    "value": "성인 : 200USD \/  아동 : 200USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8c0fa34dcba21d38616e",
+                    "label": "소요시간",
+                    "value": "약 4시간"
+                },
+                {
+                    "_id": "682e8c0fa34dcba21d38616f",
+                    "label": "대체일정",
+                    "value": "기본일정 또는 호텔자유시간"
+                }
+            ],
+            "img": ""
+        },
+        {
+            "_id": "682e8c0fa34dcba21d386170",
+            "title": "파타야 시티투어",
+            "description": "워킹스트리트\/노천바\/쏭태우 등  파타야의 밤을 체험",
+            "info_list": [
+                {
+                    "_id": "682e8c0fa34dcba21d386171",
+                    "label": "요금",
+                    "value": "성인 : 60USD \/  아동 : 60USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8c0fa34dcba21d386172",
+                    "label": "소요시간",
+                    "value": "약 1시간"
+                },
+                {
+                    "_id": "682e8c0fa34dcba21d386173",
+                    "label": "대체일정",
+                    "value": "기본일정 또는 호텔자유시간"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/f1db9e3b-8b6f-4d79-9012-bc95da57f497.jpg"
+        },
+        {
+            "_id": "682e8c0fa34dcba21d386174",
+            "title": "파탸야 약식투어",
+            "description": "파타야 현지 재래 야시장을 체험 - 열대과일음료 1인 1잔",
+            "info_list": [
+                {
+                    "_id": "682e8c0fa34dcba21d386175",
+                    "label": "요금",
+                    "value": "성인 : 30USD \/  아동 : 30USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8c0fa34dcba21d386176",
+                    "label": "소요시간",
+                    "value": "약 1시간"
+                },
+                {
+                    "_id": "682e8c0fa34dcba21d386177",
+                    "label": "대체일정",
+                    "value": "기본일정 또는 호텔자유시간"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/b54c62b2-3013-4323-b279-85c1ac952e0e.jpg"
+        },
+        {
+            "_id": "682e8c0fa34dcba21d386178",
+            "title": "파라셀링",
+            "description": "낙하산을 타고 파타야 바다위를 나는 해양스포츠",
+            "info_list": [
+                {
+                    "_id": "682e8c0fa34dcba21d386179",
+                    "label": "요금",
+                    "value": "성인 : 30USD \/  아동 : 30USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8c0fa34dcba21d38617a",
+                    "label": "소요시간",
+                    "value": "약 5분"
+                },
+                {
+                    "_id": "682e8c0fa34dcba21d38617b",
+                    "label": "대체일정",
+                    "value": "산호섬 자유시간"
+                }
+            ],
+            "img": ""
+        },
+        {
+            "_id": "682e8c0fa34dcba21d38617c",
+            "title": "제트스키",
+            "description": "제트스키를 이용한 스피드 체험",
+            "info_list": [
+                {
+                    "_id": "682e8c0fa34dcba21d38617d",
+                    "label": "요금",
+                    "value": "성인 : 30USD \/  아동 : 30USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8c0fa34dcba21d38617e",
+                    "label": "소요시간",
+                    "value": "약 5분"
+                },
+                {
+                    "_id": "682e8c0fa34dcba21d38617f",
+                    "label": "대체일정",
+                    "value": "산호섬 자유시간"
+                }
+            ],
+            "img": ""
+        },
+        {
+            "_id": "682e8c0fa34dcba21d386180",
+            "title": "바나나보트",
+            "description": "가장 대중적인 해양스포츠",
+            "info_list": [
+                {
+                    "_id": "682e8c0fa34dcba21d386181",
+                    "label": "요금",
+                    "value": "성인 : 20USD \/  아동 : 20USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8c0fa34dcba21d386182",
+                    "label": "소요시간",
+                    "value": "약 5분"
+                },
+                {
+                    "_id": "682e8c0fa34dcba21d386183",
+                    "label": "대체일정",
+                    "value": "산호섬 자유시간"
+                }
+            ],
+            "img": ""
+        },
+        {
+            "_id": "682e8c0fa34dcba21d386184",
+            "title": "씨워킹",
+            "description": "산소 헬멧을 쓰고 안전하게 바다 밑으로 들어가 물고기들과 사진도 찍고 먹이주기 체험하기!(수중촬영 30$ 별도)",
+            "info_list": [
+                {
+                    "_id": "682e8c0fa34dcba21d386185",
+                    "label": "요금",
+                    "value": "성인 : 80USD \/  아동 : 80USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8c0fa34dcba21d386186",
+                    "label": "소요시간",
+                    "value": "약 20분"
+                },
+                {
+                    "_id": "682e8c0fa34dcba21d386187",
+                    "label": "대체일정",
+                    "value": "산호섬 자유시간"
+                }
+            ],
+            "img": ""
+        }
+    ],
+    "description_images": [],
+    "featured": false
+}

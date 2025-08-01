@@ -1,0 +1,81 @@
+{
+    "tourReviews": [],
+    "_id": "67fb71b802b6bca449672133",
+    "imgs": [
+        "https:\/\/tourdbzone.b-cdn.net\/product\/c4e0cd08-78d8-477b-9489-94fe42388b3c.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/f33a32ac-a7e3-478e-94f1-9e3a2a3770aa.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/b5eda0f2-e933-484d-8086-afdd8bb6ff9f.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/d3910a94-a55a-40e8-80e5-615be351ff3d.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/e6ed4830-0f8f-4b31-8382-d37c16c13f67.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/4c67658e-7da7-46c1-9e8d-b6b47a02fde3.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/fe1f0349-15d6-4d21-9523-05144f0046c6.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/a14b85c6-0024-479f-ba08-759ffeeadd18.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/d4cc8919-2e01-4e1b-86f2-0d5061c1e0ba.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/f6d542b2-d2b1-427b-93ab-95997ef37233.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/8c3a767f-4978-4ddf-b268-7d231b260343.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/c498068b-1226-4ca0-a959-e1977c052562.jpg"
+    ],
+    "title": "교토3일 #이네후나야,유람선#아마노하시다테,모노레일#오사카#온천호텔♨",
+    "price": 899000,
+    "price_k": 899000,
+    "price_b": 100000,
+    "category": [
+        "해외여행",
+        "일본",
+        "오사카"
+    ],
+    "transportation": [
+        "에어부산 : 인천 <->오사카 에어부산 이용",
+        "이스타 항공 : 인천 <->오사카 이스타항공",
+        "티웨이항공 : 인천 <->오사카 티웨이항공"
+    ],
+    "meal": [
+        "일정표를 참고해주세요 : * 현지 상황에 따라 변동 가능성 有"
+    ],
+    "tourism": [
+        "이네만 유람선 : 이네후나야 마을을 돌아보는 유람선 탑승 (약 25분 탑승)",
+        "이네후나야 : 일본의 베네치아로 불리는 바다마을",
+        "치온지 : 지혜를 내려준다는 문수보살을 모시는 사찰",
+        "아마노하시다테 뷰랜드 : 일본의 3대 절경으로 유명한 아마노하시다테",
+        "기요미즈데라 (청수사) : 나무 기둥위에 아슬아슬하게 세워진 모습이 이채로운 교토 대표 관광지",
+        "니넨자카, 산넨자카 : 교토에서 옛 수도의 모습을 가장 잘 간직한 언덕 길",
+        "오사카성 : 최초로 일본을 통일한 도요토미 히데요시가 세운 성 (천수각 불포함)",
+        "도톤보리, 신사이바시 : 언제나 활기가 넘치는 오사카 제일의 번화가"
+    ],
+    "stay": [
+        "온야도노노 교토 시키조 : 온천시설이있는 교토 온야도 노노 호텔."
+    ],
+    "insurance": [
+        "해외 여행자보험(최대1억원)"
+    ],
+    "included_text": [
+        "[일정표상의 숙박]2인 1실 기준 (3인실불가\/더블룸기준)",
+        "[여행자 보험]최대 1억원 여행자보험",
+        "[왕복항공권]",
+        "[TAX]",
+        "[유류할증료]",
+        "[일정표상의 식사]",
+        "[일정표상의 관광지 입장료]",
+        "[전용차량]"
+    ],
+    "excluded_text": [
+        "[일정표상의 숙박]2인 1실 기준 (3인실불가\/더블룸기준)",
+        "[여행자 보험]최대 1억원 여행자보험",
+        "[왕복항공권]",
+        "[TAX]",
+        "[유류할증료]",
+        "[일정표상의 식사]",
+        "[일정표상의 관광지 입장료]",
+        "[전용차량]"
+    ],
+    "etcTour": [],
+    "description_images": [
+        "https:\/\/tourdbzone.b-cdn.net\/description\/59a99b4e-99a1-427e-85ff-c1f0fb104a10.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/36ecfdfb-ea09-433e-84f9-05f389c10c74.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/945c5bed-3e75-47ae-83c1-fa37d5abbd08.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/75c68a64-2d88-4cf8-8464-4549ecfa9e79.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/59c16582-3c68-40a5-bdcb-8b047b5f34c4.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/95b4b926-c209-454f-a720-ce480197b47a.jpg"
+    ],
+    "featured": false
+}

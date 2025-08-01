@@ -1,0 +1,69 @@
+{
+    "tourReviews": [],
+    "_id": "67fb71b802b6bca44967209e",
+    "imgs": [
+        "https:\/\/tourdbzone.b-cdn.net\/product\/8db1bc88-ae29-4c75-a3e6-24e3ba0d3b8c.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/1eb5e653-1667-4f20-8642-c9b3d217b873.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/742a55cb-675a-4195-b18c-938f61ea0cdc.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/0472b025-fa95-45b7-aa86-703584944092.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/55faf6d8-5945-45ac-9327-0628bb67aaab.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/97d84eda-6971-44a6-a3e9-bb6de22f0294.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/9706966f-7f6a-4fb5-931f-863180ab7cc5.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/97cfe2ea-b71b-41b0-972e-87a9b1dfc600.jpg"
+    ],
+    "title": "[부산출발] 동경 디즈니랜드 + 짱구 떡잎마을  3박4일",
+    "price": 1129000,
+    "price_k": 1129000,
+    "price_b": 150000,
+    "category": [
+        "지방출발",
+        "일본(부산출발)",
+        "도쿄\/나고야"
+    ],
+    "transportation": [
+        "에어부산 : 인천 <->나리타 에어부산 이용"
+    ],
+    "meal": [
+        "일정표를 참고해주세요. :"
+    ],
+    "tourism": [
+        "디즈니 랜드 도쿄 : 디즈니 랜드 도쿄",
+        "시부야 : 쇼핑과 젊음의 거리",
+        "신주쿠 : 도쿄도 신주쿠구에 있는 지명의 이름으로, 이 지역에 위치하는 신주쿠역과 이를 중심으로 하는 거리를 일컫는다.",
+        "미야시타 파크 : 시부야 핫 스팟 미야시타 파크"
+    ],
+    "stay": [
+        "마이스테이즈 프레미아 나리타  : 사쿠라노야마 공원에서 3km 거리에 있는 이 편안한 호텔은 나리타 국제 공항과 10세기 불교 사원인 나리타산신쇼지에서 4km 거리에 있습니다",
+        "R&B 호텔 오츠카에키 기타구치 또는 동급 : 나리타 공항에서 전철로 약1시간, 도쿄 역에서 전철로 약20분 거리에 위치한 호텔"
+    ],
+    "insurance": [
+        "해외 여행자보험(최대1억원\/KB손해보험)"
+    ],
+    "included_text": [
+        "[왕복항공권]",
+        "[유류할증료]발권 시점 기준\/추후 변동 가능성 있음",
+        "[여행자 보험] 최대 1억원 여행자보험\/ KB손해보험",
+        "[일정표상의 숙박]",
+        "[일정표상의 식사]",
+        "[일정표상의 관광지 입장료]",
+        "[전용차량]"
+    ],
+    "excluded_text": [
+        "[왕복항공권]",
+        "[유류할증료]발권 시점 기준\/추후 변동 가능성 있음",
+        "[여행자 보험] 최대 1억원 여행자보험\/ KB손해보험",
+        "[일정표상의 숙박]",
+        "[일정표상의 식사]",
+        "[일정표상의 관광지 입장료]",
+        "[전용차량]"
+    ],
+    "etcTour": [],
+    "description_images": [
+        "https:\/\/tourdbzone.b-cdn.net\/description\/bac2cb67-4c14-48c5-b5ba-8fd9054f7b5f.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/76ddce7d-aa50-4b70-8aeb-9d9a9621da48.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/709599aa-2d3d-4d3a-adad-6b0d5b5ee4b8.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/6290142c-e597-43f3-af8f-a420737953e8.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/b20cd403-7cb6-4702-8918-a43e1974787d.jpg"
+    ],
+    "featured": false
+}

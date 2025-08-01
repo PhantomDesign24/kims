@@ -1,0 +1,107 @@
+{
+    "tourReviews": [],
+    "_id": "67fb71b802b6bca449671f47",
+    "imgs": [
+        "https:\/\/tourdbzone.b-cdn.net\/product\/11a2cac4-feca-4189-898f-3f416ec124bc.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/7a697f79-714f-49d6-b86d-f99bb01282bf.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/0937e672-1bdc-4026-afa0-e810e9bc0ebf.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/4011073c-791b-4182-8469-7f9ddd1eb959.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/530ebbbb-76d5-4815-bb31-b18fa46820f4.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/b7d1e4fe-56a1-4316-91e3-00bb3dea02ef.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/db32e53b-b61e-4ea6-9809-109d56426b92.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/5d21c396-9701-461f-8c22-4e7761fd86b4.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/c5f9e01a-2b2b-41fb-99a4-b307a2e431f0.jpg"
+    ],
+    "title": "[반자유][동유럽(체\/오\/헝) 완벽일주 12일] 체스키&할슈타트&잘츠부르크+공항픽업",
+    "price": 3850000,
+    "price_k": 3530000,
+    "price_b": 0,
+    "category": [
+        "자유여행",
+        "유럽",
+        "동유럽\/발칸"
+    ],
+    "transportation": [
+        "🛫 대한항공 : 실시간 항공 예약으로 기본운임 마감시 변동될수 있으며, 리턴 변경 및 추가 가능 합니다."
+    ],
+    "meal": [],
+    "tourism": [
+        "🚩 프라하 시내 오전 투어[프라하 성 내부 입장]  : 핵심 관광지에서 골목 구석구석까지 전문 가이드와 함께하는 투어",
+        "🚩 비엔나 시내 전문 가이드투어(오전) : 합스부르크가의 영화를 엿볼 수 있는 쉔브룬 궁전과 비엔나 시내를 전문 가이드와 함께 둘러보는 워킹 투어입니다.",
+        "✨ 부다페스트 야경 투어 : 아름다운 야경을 편하게 차량으로 즐길 수 있는 투어"
+    ],
+    "stay": [
+        "🏰 준특급(일급)호텔 : 전 일정 시내중심 준특급 호텔 숙박으로 진행됩니다."
+    ],
+    "insurance": [
+        "해외 여행자보험(최대1억원\/KB손해보험)"
+    ],
+    "included_text": [
+        "[왕복항공권] 대한항공 왕복 국제선 항공권 및 텍스",
+        "[일정표상의 숙박] 전 일정 시내중심 준특급 호텔 숙박",
+        "[일정표상의 식사] 전 일정 호텔 조식 서비스",
+        "[중간구간 교통] 프라하-체스키크롬로프-할슈타트 이동 셔틀버스, 할슈타트-잘츠부르크-비엔나-부다페스트 이동 열차티켓(2등석)",
+        "[공항\/숙소 픽업] 프라하 공항 - 호텔, 부다페스트 호텔 - 공항 전용차량 픽업\/샌딩 서비스(편도,2회)",
+        "[자유일정 시 가이드 서비스] 프라하 시내투어(오전), 비엔나 시내투어(오전), 부다페스트 야경투어",
+        "[여행자 보험] KB손해보험 최대 1억원 상품"
+    ],
+    "excluded_text": [
+        "[왕복항공권] 대한항공 왕복 국제선 항공권 및 텍스",
+        "[일정표상의 숙박] 전 일정 시내중심 준특급 호텔 숙박",
+        "[일정표상의 식사] 전 일정 호텔 조식 서비스",
+        "[중간구간 교통] 프라하-체스키크롬로프-할슈타트 이동 셔틀버스, 할슈타트-잘츠부르크-비엔나-부다페스트 이동 열차티켓(2등석)",
+        "[공항\/숙소 픽업] 프라하 공항 - 호텔, 부다페스트 호텔 - 공항 전용차량 픽업\/샌딩 서비스(편도,2회)",
+        "[자유일정 시 가이드 서비스] 프라하 시내투어(오전), 비엔나 시내투어(오전), 부다페스트 야경투어",
+        "[여행자 보험] KB손해보험 최대 1억원 상품"
+    ],
+    "etcTour": [
+        {
+            "_id": "682e8ba1a34dcba21d383d86",
+            "title": "프라하 시내 스냅촬영(60분)",
+            "description": "전문사진 작가와 함께 프라하에서 남기는 둘만의 소중한 추억!",
+            "info_list": [
+                {
+                    "_id": "682e8ba1a34dcba21d383d87",
+                    "label": "요금",
+                    "value": "성인 : 90,000KRW \/  아동 : 90,000KRW \/  유아 : 0KRW"
+                },
+                {
+                    "_id": "682e8ba1a34dcba21d383d88",
+                    "label": "소요시간",
+                    "value": "60분"
+                },
+                {
+                    "_id": "682e8ba1a34dcba21d383d89",
+                    "label": "대체일정",
+                    "value": ""
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/61c66ed0-fd44-4073-8720-56c3e24ce831.jpg"
+        },
+        {
+            "_id": "682e8ba1a34dcba21d383d8a",
+            "title": "독일 드레스덴&작센 스위스 투어",
+            "description": "독일의 피렌체라 불리는 드레스덴과 아름다운 경관을 자랑하는 작센스위스까지 둘러보는 투어",
+            "info_list": [
+                {
+                    "_id": "682e8ba1a34dcba21d383d8b",
+                    "label": "요금",
+                    "value": "성인 : 80,000KRW \/  아동 : 80,000KRW \/  유아 : 0KRW"
+                },
+                {
+                    "_id": "682e8ba1a34dcba21d383d8c",
+                    "label": "소요시간",
+                    "value": "약 10시간"
+                },
+                {
+                    "_id": "682e8ba1a34dcba21d383d8d",
+                    "label": "대체일정",
+                    "value": ""
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/20eded01-54a0-4546-be0e-b33b96cf2c55.jpg"
+        }
+    ],
+    "description_images": [],
+    "featured": false
+}

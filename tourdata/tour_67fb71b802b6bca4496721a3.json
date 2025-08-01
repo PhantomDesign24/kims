@@ -1,0 +1,54 @@
+{
+    "tourReviews": [],
+    "_id": "67fb71b802b6bca4496721a3",
+    "imgs": [
+        "https:\/\/tourdbzone.b-cdn.net\/product\/50e49e1d-2b8b-4f29-a297-910908081748.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/1f744187-9b16-4587-b73a-eafbc73ec69d.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/98a5c437-17fe-46f1-bdda-0bc9dc0d0e4a.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/e70b57a3-8148-40fb-bac0-072b7a743389.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/bcaa8f46-a8b8-4645-99a1-267742c98e37.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/c32f2b09-002c-4a4a-9b2b-7a9592c570be.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/f69102bd-8ff0-468b-a080-cffbf8a1f4e7.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/27ef002c-06b3-4ed2-972a-3ab3dfb33645.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/66d9da93-fb35-439b-875c-f2d4cd048819.jpg"
+    ],
+    "title": "[치앙마이자유여행] '5성급 월드체인' 인터컨티넨탈호텔\/조식포함+여행자보험 6일",
+    "price": 1519000,
+    "price_k": 1519000,
+    "price_b": 150000,
+    "category": [
+        "해외여행",
+        "동남아",
+        "치앙마이"
+    ],
+    "transportation": [
+        "인천↔치앙마이 직항 \/ 저비용항공사 : 위탁수하물15㎏, 기내수하물10㎏ 포함"
+    ],
+    "meal": [],
+    "tourism": [],
+    "stay": [
+        "인터컨티넨탈 치앙마이 : 인터컨티넨탈 호텔은 유서 깊은 구시가지와 나이트 바자 인근에 있는 5성급 호텔입니다."
+    ],
+    "insurance": [
+        "해외 여행자보험(최대1억원\/KB손해보험)"
+    ],
+    "included_text": [
+        "[왕복항공권]위탁수하물15㎏, 기내수하물10㎏ 포함",
+        "[TAX]환율에 따른 변동 가능",
+        "[유류할증료]유가 변동에 따른 매월 변동",
+        "[일정표상의 숙박]멜리아 호텔 또는 동급 예정",
+        "[조식]",
+        "[여행자 보험]"
+    ],
+    "excluded_text": [
+        "[왕복항공권]위탁수하물15㎏, 기내수하물10㎏ 포함",
+        "[TAX]환율에 따른 변동 가능",
+        "[유류할증료]유가 변동에 따른 매월 변동",
+        "[일정표상의 숙박]멜리아 호텔 또는 동급 예정",
+        "[조식]",
+        "[여행자 보험]"
+    ],
+    "etcTour": [],
+    "description_images": [],
+    "featured": false
+}

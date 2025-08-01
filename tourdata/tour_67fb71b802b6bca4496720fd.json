@@ -1,0 +1,319 @@
+{
+    "tourReviews": [],
+    "_id": "67fb71b802b6bca4496720fd",
+    "imgs": [
+        "https:\/\/tourdbzone.b-cdn.net\/product\/31d633dd-4e05-4765-a19b-f9c3aa137237.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/295957e2-8eb3-445b-8c0a-db973b97eb54.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/9071e2ff-4db3-4423-8f1f-bcf470894c3c.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/33abcb04-615d-4f7c-9475-f1b5c553aace.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/86c1f48e-86fc-411e-bd05-dbb9bbc9d21c.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/54fdb70a-ef5d-4de4-84f9-ae1d8f25afa5.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/49e88c1d-0bf5-48d2-a331-9769e2a5bdb2.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/b5572ad8-a2d8-432e-8509-2d36a85c1cb6.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/cd3e9d2c-aee9-4ee8-8a99-c99ac6ca935c.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/3e5ed915-a6d8-4b5e-ba1e-b9db57f28244.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/13d605b8-4c82-4090-a43e-324e84ec2fe0.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/cdbfe0c7-39d4-44b4-8d73-d158befd8412.jpg"
+    ],
+    "title": "[연합][산동항공\/오후출발]#청도2박3일 #월드체인호텔 #4대특식 #리무진버스 #명월산해간불야성",
+    "price": 299000,
+    "price_k": 299000,
+    "price_b": 100000,
+    "category": [
+        "해외여행",
+        "중국\/몽골\/중앙아시아",
+        "상해\/청도\/대련"
+    ],
+    "transportation": [],
+    "meal": [],
+    "tourism": [
+        "올림픽요트경기장 : 2008년 북경 올림픽의 요트경기가 열린 곳",
+        "잔교(차창관광) : 청도의 상징적인 건축물 잔교",
+        "천주교성당(외관) : 유럽식 건물양식을 느낄 수 있는 천주교성당",
+        "5.4광장 : 청도의 대표 조형물이 있는 광장"
+    ],
+    "stay": [
+        "지묵 더블트리 힐튼 호텔 또는 동급 : 현대적인 객실 및 각종 편의 시설로 이루어진 총 395개의 객실을 보유한 월드체인 특급호텔이다.",
+        "교주 쉐라톤 호텔 또는 동급 : 쉐라톤 중 최상급인 정통S쉐라톤의 특급 호텔이다."
+    ],
+    "insurance": [
+        "해외 여행자보험(최대1억원\/KB손해보험)"
+    ],
+    "included_text": [
+        "[왕복항공권]",
+        "[TAX]",
+        "[일정표상의 숙박](2인 1실 \/ 3인 예약 시 간이침대 제공)",
+        "[일정표상의 식사]",
+        "[일정표상의 관광지 입장료]",
+        "[여행자 보험]",
+        "[전용차량]",
+        "[유류할증료]"
+    ],
+    "excluded_text": [
+        "[왕복항공권]",
+        "[TAX]",
+        "[일정표상의 숙박](2인 1실 \/ 3인 예약 시 간이침대 제공)",
+        "[일정표상의 식사]",
+        "[일정표상의 관광지 입장료]",
+        "[여행자 보험]",
+        "[전용차량]",
+        "[유류할증료]"
+    ],
+    "etcTour": [
+        {
+            "_id": "682e8c35a34dcba21d386ff0",
+            "title": "맥주박물관",
+            "description": "100년 전통 세계맥주!칭다오맥주의 역사를 보여주는 곳",
+            "info_list": [
+                {
+                    "_id": "682e8c35a34dcba21d386ff1",
+                    "label": "요금",
+                    "value": "성인 : 30USD \/  아동 : 30USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8c35a34dcba21d386ff2",
+                    "label": "소요시간",
+                    "value": "약 1시간"
+                },
+                {
+                    "_id": "682e8c35a34dcba21d386ff3",
+                    "label": "대체일정",
+                    "value": "박물관 입구 근처 자유시간 (가이드 미동행)"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/d058516d-c8b8-4942-b28d-dac90414133a.jpg"
+        },
+        {
+            "_id": "682e8c35a34dcba21d386ff4",
+            "title": "노산풍경구(케이블카포함)",
+            "description": "만족도가 높은 관광지 노산풍경구",
+            "info_list": [
+                {
+                    "_id": "682e8c35a34dcba21d386ff5",
+                    "label": "요금",
+                    "value": "성인 : 100USD \/  아동 : 100USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8c35a34dcba21d386ff6",
+                    "label": "소요시간",
+                    "value": "약 3시간-4시간"
+                },
+                {
+                    "_id": "682e8c35a34dcba21d386ff7",
+                    "label": "대체일정",
+                    "value": "노산 입구 지정장소 자유시간 (가이드 미동행)"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/7f2378fe-cffe-4709-bf5a-d95aaa9be9c7.jpg"
+        },
+        {
+            "_id": "682e8c35a34dcba21d386ff8",
+            "title": "양꼬치 무제한+냉면+맥주 1병",
+            "description": "본고장에서 맛보는 양꼬치 & 칭다오 맥주 + 냉면",
+            "info_list": [
+                {
+                    "_id": "682e8c35a34dcba21d386ff9",
+                    "label": "요금",
+                    "value": "성인 : 30USD \/  아동 : 30USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8c35a34dcba21d386ffa",
+                    "label": "소요시간",
+                    "value": "약 1시간"
+                },
+                {
+                    "_id": "682e8c35a34dcba21d386ffb",
+                    "label": "대체일정",
+                    "value": "일반식사 제공 (전원 동의시 진행)"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/edf804f2-9bb6-4aa4-ac7a-ab091d22892e.jpg"
+        },
+        {
+            "_id": "682e8c35a34dcba21d386ffc",
+            "title": "팔대협 유람선(해상유람선)",
+            "description": "시원한 바닷바람과 함께, 약 40분 간의 시간을 거쳐, 잔교, 소청도, 소어산 청도 옛도시 등등의 풍경을 유람선에서 볼 수 있습니다",
+            "info_list": [
+                {
+                    "_id": "682e8c35a34dcba21d386ffd",
+                    "label": "요금",
+                    "value": "성인 : 30USD \/  아동 : 30USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8c35a34dcba21d386ffe",
+                    "label": "소요시간",
+                    "value": "약 1시간"
+                },
+                {
+                    "_id": "682e8c35a34dcba21d386fff",
+                    "label": "대체일정",
+                    "value": "유람선 입구 자유시간(가이드 미동행)"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/9b221fcf-b53b-400d-89e0-c5bf378e7424.jpg"
+        },
+        {
+            "_id": "682e8c35a34dcba21d387000",
+            "title": "해천빌딩전망대",
+            "description": "해천빌딩전망대",
+            "info_list": [
+                {
+                    "_id": "682e8c35a34dcba21d387001",
+                    "label": "요금",
+                    "value": "성인 : 50USD \/  아동 : 50USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8c35a34dcba21d387002",
+                    "label": "소요시간",
+                    "value": "40분"
+                },
+                {
+                    "_id": "682e8c35a34dcba21d387003",
+                    "label": "대체일정",
+                    "value": ""
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/d6d1bc7b-049e-4035-bf2f-9e61ab69c7de.jpg"
+        },
+        {
+            "_id": "682e8c35a34dcba21d387004",
+            "title": "중산공원+태평산리프트",
+            "description": "중산공원+태평산리프트",
+            "info_list": [
+                {
+                    "_id": "682e8c35a34dcba21d387005",
+                    "label": "요금",
+                    "value": "성인 : 50USD \/  아동 : 50USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8c35a34dcba21d387006",
+                    "label": "소요시간",
+                    "value": "약 40분"
+                },
+                {
+                    "_id": "682e8c35a34dcba21d387007",
+                    "label": "대체일정",
+                    "value": "입구 근처 자유시간 (가이드 미동행)"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/451e72f1-dfe8-40e4-b4d3-b52e1906b300.jpg"
+        },
+        {
+            "_id": "682e8c35a34dcba21d387008",
+            "title": "극지해양세계+마법의 볼스크린",
+            "description": "해양테마파크로 다양한 남극과 북극에 사는 동물을 볼 수 있는 곳",
+            "info_list": [
+                {
+                    "_id": "682e8c35a34dcba21d387009",
+                    "label": "요금",
+                    "value": "성인 : 100USD \/  아동 : 100USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8c35a34dcba21d38700a",
+                    "label": "소요시간",
+                    "value": "약 2시간-2시간 30분"
+                },
+                {
+                    "_id": "682e8c35a34dcba21d38700b",
+                    "label": "대체일정",
+                    "value": "주변 바닷가 자유시간(가이드 미동행)"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/fe4d9a1a-a4b2-4926-9929-ffa047d4544a.jpg"
+        },
+        {
+            "_id": "682e8c35a34dcba21d38700c",
+            "title": "발+전신마사지",
+            "description": "여행의 피로를 풀어줄 발+전신마사지 90분",
+            "info_list": [
+                {
+                    "_id": "682e8c35a34dcba21d38700d",
+                    "label": "요금",
+                    "value": "성인 : 50USD \/  아동 : 50USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8c35a34dcba21d38700e",
+                    "label": "소요시간",
+                    "value": "약90분"
+                },
+                {
+                    "_id": "682e8c35a34dcba21d38700f",
+                    "label": "대체일정",
+                    "value": "마사지샵에서 휴식(가이드 미동행)"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/3d55ef92-b4b9-4cc1-b982-0d9946e80284.jpg"
+        },
+        {
+            "_id": "682e8c35a34dcba21d387010",
+            "title": "와인박물관 + 영빈관",
+            "description": "와인의 역사와 전시, 문화 교류를 느낄 수 있는 곳",
+            "info_list": [
+                {
+                    "_id": "682e8c35a34dcba21d387011",
+                    "label": "요금",
+                    "value": "성인 : 50USD \/  아동 : 50USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8c35a34dcba21d387012",
+                    "label": "소요시간",
+                    "value": "약 40분"
+                },
+                {
+                    "_id": "682e8c35a34dcba21d387013",
+                    "label": "대체일정",
+                    "value": "입구 근처 자유시간(가이드 미동행)"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/824aa2b1-c366-4aa9-b644-c5c39c25c1c2.jpg"
+        },
+        {
+            "_id": "682e8c35a34dcba21d387014",
+            "title": "발마사지",
+            "description": "여행의 피로를 풀어주는 마사지 체험",
+            "info_list": [
+                {
+                    "_id": "682e8c35a34dcba21d387015",
+                    "label": "요금",
+                    "value": "성인 : 30USD \/  아동 : 30USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8c35a34dcba21d387016",
+                    "label": "소요시간",
+                    "value": "약 50분"
+                },
+                {
+                    "_id": "682e8c35a34dcba21d387017",
+                    "label": "대체일정",
+                    "value": "주변 자유 시간(가이드 미동행)"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/ad1cb22f-f9c1-469d-9ae5-4a52fd65ab72.jpg"
+        },
+        {
+            "_id": "682e8c35a34dcba21d387018",
+            "title": "야경해상유람선",
+            "description": "시원한 바다바람을 만끽하며 아름다운 야경전망과 바다를 같이 즐길 수 있는 유람선",
+            "info_list": [
+                {
+                    "_id": "682e8c35a34dcba21d387019",
+                    "label": "요금",
+                    "value": "성인 : 50USD \/  아동 : 50USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8c35a34dcba21d38701a",
+                    "label": "소요시간",
+                    "value": "약 40분"
+                },
+                {
+                    "_id": "682e8c35a34dcba21d38701b",
+                    "label": "대체일정",
+                    "value": "부두옆 자유 시간 (가이드 미동행)"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/baaf0138-156a-4b79-a78d-3a82c1716876.jpg"
+        }
+    ],
+    "description_images": [],
+    "featured": false
+}

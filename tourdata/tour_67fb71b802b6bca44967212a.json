@@ -1,0 +1,140 @@
+{
+    "tourReviews": [],
+    "_id": "67fb71b802b6bca44967212a",
+    "imgs": [
+        "https:\/\/tourdbzone.b-cdn.net\/product\/85202614-0758-43fe-a086-7a70e33c1d2f.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/b19694aa-67ee-4725-8c1c-2c5d5d6a639a.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/ed1f42eb-b18e-4dcb-b5f5-3b64c8bcb9a2.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/506f9e07-a9e1-4f9d-ad9f-40ec4098c533.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/95814ce4-f001-468e-8e88-61aa68208454.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/1984830d-06a4-447b-925a-df66d005650f.jpg"
+    ],
+    "title": "[3色여행] 홍콩\/마카오\/심천 4일 #풀패키지 #오전출발 #심천민속공연 #빅토리아피크",
+    "price": 1399000,
+    "price_k": 1399000,
+    "price_b": 150000,
+    "category": [
+        "해외여행",
+        "대만\/홍콩\/마카오",
+        "홍콩\/마카오"
+    ],
+    "transportation": [
+        "아시아나항공 : 스타얼라이언스 회원사인 대한민국 국적항공사"
+    ],
+    "meal": [
+        "얌차식 : 홍콩식 딤섬",
+        "매케니즈식 : 중국과 포루투갈식 방식이 혼합된 요리"
+    ],
+    "tourism": [
+        "홍콩 핵심투어 : 소호거리\/헐리우드로드\/리펄스베이\/빅토리아피크 등",
+        "마카오 핵심투어 : 성바울성당\/세나도\/베네시안리조트",
+        "OCT 하버(欢乐海岸) : 인공호수를 중심으로 조성된 예술 단지",
+        "동문시장(DONGMEN MARKET) : 탕후루, 꼬치 등 먹거리가 가득한 동문시장에서 즐기는 맛있는 여행",
+        "심천 소수민족공연 _ 1부 : 1부 공연은 '동방의 상'이라는 주제로 실내 공연장에서 열립니다. (약 50분)"
+    ],
+    "stay": [
+        "이즈 츄엔완(Hotel Ease Tsuen Wan) : 츄엔안 구에 위치, 깔끔한인테리어, 24시간 자판기 이용 가능한 호텔",
+        "홍콩 그랜드 베이뷰 호텔(Grand Bay View Hotel & Resort) : 츄엔완 구에 위치하며 멋진 일몰 풍경을 감상할 수 있는 호텔",
+        "코지 오아시스 홍콩(HOTEL COZI OASIS) : 츄엔안구 위치, 주변에 즐길거리가 많은 호텔",
+        "도르셋 쿤통 홍콩(Dorsett Kwun Tong Hong Kong) 또는 동급 : 쿤통지역에 위치, 쿤통역 도보 10분이내 근접 위치",
+        "도르셋 츄엔 완 홍콩(Dorsett Tsuen Wan Hong Kong) : 츄엔안 구의 번화한 지역에 위치, 지하철역 근접한 호텔",
+        "하버 플라자 노스 포인트(Harbour Plaza North Point) : 홍콩섬에 위치하며 지하철역이 근접해 있는 호텔",
+        "코지 하버뷰 호텔 홍콩(HOTEL COZI HARBOUR VIEW) 또는 동급 : 쿤통지역에 위치한 비즈니스 호텔",
+        "심천(선전) BHD 인터내셔널 호텔 또는 동급 : 편리한 위치를 자랑하는 본 숙소에서는 도시의 필수 관광지까지 쉽게 이동할 수 있습니다."
+    ],
+    "insurance": [
+        "해외 여행자보험(최대1억원\/KB손해보험)"
+    ],
+    "included_text": [
+        "[왕복항공권]유류할증료 및 TAX",
+        "[일정표상의 숙박]2인1실 기준, 3인 예약시 엑스트라베드 추가",
+        "[일정표상의 식사]",
+        "[일정표상의 관광지 입장료]",
+        "[전용차량]",
+        "[여행자 보험]KB손해보험(만 90세이상 제외)"
+    ],
+    "excluded_text": [
+        "[왕복항공권]유류할증료 및 TAX",
+        "[일정표상의 숙박]2인1실 기준, 3인 예약시 엑스트라베드 추가",
+        "[일정표상의 식사]",
+        "[일정표상의 관광지 입장료]",
+        "[전용차량]",
+        "[여행자 보험]KB손해보험(만 90세이상 제외)"
+    ],
+    "etcTour": [
+        {
+            "_id": "682e8bfba34dcba21d3857f8",
+            "title": "홍콩나이트시티투어",
+            "description": "스타페리, 2층버스, 야시장관광이 포함되어있습니다.(8명 이상 진행시 가능)",
+            "info_list": [
+                {
+                    "_id": "682e8bfba34dcba21d3857f9",
+                    "label": "요금",
+                    "value": "성인 : 30USD \/  아동 : 30USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8bfba34dcba21d3857fa",
+                    "label": "소요시간",
+                    "value": "약 1시간30분 소요"
+                },
+                {
+                    "_id": "682e8bfba34dcba21d3857fb",
+                    "label": "대체일정",
+                    "value": "가이드 미동행 차량(택스 또는 버스)로 호텔 귀가"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/afc35d61-96a8-47ce-9d63-d656660b7178.jpg"
+        },
+        {
+            "_id": "682e8bfba34dcba21d3857fc",
+            "title": "윈분수쇼 + 마카오타워 + 코타이스트립 야경",
+            "description": "화려한 분수쇼와 세계10대 빌딩을 볼 수 있다.",
+            "info_list": [
+                {
+                    "_id": "682e8bfba34dcba21d3857fd",
+                    "label": "요금",
+                    "value": "성인 : 45USD \/  아동 : 45USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8bfba34dcba21d3857fe",
+                    "label": "소요시간",
+                    "value": "약 1시간 30분"
+                },
+                {
+                    "_id": "682e8bfba34dcba21d3857ff",
+                    "label": "대체일정",
+                    "value": "근처 자유시간(가이드 미동행)"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/99256e88-d8b8-4688-a37d-189c5d602e2d.jpg"
+        },
+        {
+            "_id": "682e8bfba34dcba21d385800",
+            "title": "심천 코끼리열차 + 발마사지",
+            "description": "소인국내 코끼리열차탑승 + 발마사지 45분",
+            "info_list": [
+                {
+                    "_id": "682e8bfba34dcba21d385801",
+                    "label": "요금",
+                    "value": "성인 : 45USD \/  아동 : 45USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8bfba34dcba21d385802",
+                    "label": "소요시간",
+                    "value": "약 30분 소요"
+                },
+                {
+                    "_id": "682e8bfba34dcba21d385803",
+                    "label": "대체일정",
+                    "value": "미참여시 개별자유시간 또는 도보이동입니다."
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/715b72fe-93a6-4a9c-863d-53c87b743d50.jpg"
+        }
+    ],
+    "description_images": [
+        "https:\/\/tourdbzone.b-cdn.net\/description\/11b81726-bb96-4bba-aa4d-2e43eb4e7ea8.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/491f2357-9f68-411a-82bd-010d8e72c184.jpg"
+    ],
+    "featured": false
+}

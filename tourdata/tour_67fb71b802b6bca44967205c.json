@@ -1,0 +1,134 @@
+{
+    "tourReviews": [],
+    "_id": "67fb71b802b6bca44967205c",
+    "imgs": [
+        "https:\/\/tourdbzone.b-cdn.net\/product\/af333cf1-50bb-47c1-9006-e113b854f1fa.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/602954d1-a70c-44ac-a183-dd4d9f4ab29c.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/eaf5365a-70a1-48f7-a0d2-dc958e8b334c.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/1a1bafd5-4439-4fcc-bc8c-c78bb9de93f4.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/d87f0a61-20e2-4464-9236-9bda6bfee3bf.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/4aca7c40-d382-4181-9567-17f5dc55d711.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/8e5fed4a-bafa-4d56-a08c-0ef5b3e4daf3.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/7b65b605-4bbe-4fd4-bdf2-2951d88627b5.jpg"
+    ],
+    "title": "[부산출발][마카오IN-홍콩OUT] 마카오&홍콩&심천 3박5일",
+    "price": 1129000,
+    "price_k": 1129000,
+    "price_b": 150000,
+    "category": [
+        "지방출발",
+        "동남아(부산출발)",
+        "마카오\/홍콩"
+    ],
+    "transportation": [],
+    "meal": [],
+    "tourism": [
+        "성 바울 성당 유적 [Ruins of St.Paul's] : 동양과 서양의 종교와 문화가 혼합된 성당 유적",
+        "세나도 광장 [Senado Square] : 지중해 광장 느낌이 물씬 풍기는 마카오의 중심지",
+        "육포 및 쿠키거리 : 육포 상점과 아몬드 쿠키 상점이 가득한 곳",
+        "미드레벨 에스컬레이터 : 세계에서 가장 긴 에스컬레이터",
+        "헐리우드로드 : 벽에 다양한 그림을 볼 수 있는 개성있는 거리",
+        "소호 거리 : 길거리 예술가들의 화려한 캔버스",
+        "MGM호텔 마카오 실내정원 : MGM 호텔 실내정원 그랜드 프라사 관광"
+    ],
+    "stay": [
+        "도르셋 쿤통 홍콩(Dorsett Kwun Tong Hong Kong) 또는 동급 : 쿤통지역에 위치, 쿤통역 도보 10분이내 근접 위치",
+        "센츄리프라자 또는 동급 : 심천에 위치한 호텔"
+    ],
+    "insurance": [
+        "해외 여행자보험(최대1억원\/KB손해보험)"
+    ],
+    "included_text": [
+        "[왕복항공권]여정변경불가",
+        "[TAX]김해공항세, 현지공항세, 관광기금, 제세공과금",
+        "[유류할증료]발권일 기준",
+        "[일정표상의 숙박]2인1실 숙박 (3인1실 시, 엑스트라베드 제공\/금액 인상&amp;인하 없음)",
+        "[일정표상의 식사]일정표 상 기재된 식사 (예정)",
+        "[일정표상의 관광지 입장료]일정표 상 관광지 입장료",
+        "[여행자 보험]최대 1억원 기준",
+        "[전용차량]행사인원에 따라 배정"
+    ],
+    "excluded_text": [
+        "[왕복항공권]여정변경불가",
+        "[TAX]김해공항세, 현지공항세, 관광기금, 제세공과금",
+        "[유류할증료]발권일 기준",
+        "[일정표상의 숙박]2인1실 숙박 (3인1실 시, 엑스트라베드 제공\/금액 인상&amp;인하 없음)",
+        "[일정표상의 식사]일정표 상 기재된 식사 (예정)",
+        "[일정표상의 관광지 입장료]일정표 상 관광지 입장료",
+        "[여행자 보험]최대 1억원 기준",
+        "[전용차량]행사인원에 따라 배정"
+    ],
+    "etcTour": [
+        {
+            "_id": "682e8bdba34dcba21d384c24",
+            "title": "홍콩나이트시티투어",
+            "description": "스타페리, 2층버스, 야시장관광이 포함되어있습니다.(8명 이상 진행시 가능)",
+            "info_list": [
+                {
+                    "_id": "682e8bdba34dcba21d384c25",
+                    "label": "요금",
+                    "value": "성인 : 30USD \/  아동 : 30USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8bdba34dcba21d384c26",
+                    "label": "소요시간",
+                    "value": "약 1시간30분 소요"
+                },
+                {
+                    "_id": "682e8bdba34dcba21d384c27",
+                    "label": "대체일정",
+                    "value": "가이드 미동행 차량(택스 또는 버스)로 호텔 귀가"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/806e53d9-4262-4665-b335-112e3867e1b0.jpg"
+        },
+        {
+            "_id": "682e8bdba34dcba21d384c28",
+            "title": "발마사지",
+            "description": "여행의 피로를 싹 풀어주는 발마사지  (40분, ※매너팁 별도)",
+            "info_list": [
+                {
+                    "_id": "682e8bdba34dcba21d384c29",
+                    "label": "요금",
+                    "value": "성인 : 30USD \/  아동 : 30USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8bdba34dcba21d384c2a",
+                    "label": "소요시간",
+                    "value": "약 40분"
+                },
+                {
+                    "_id": "682e8bdba34dcba21d384c2b",
+                    "label": "대체일정",
+                    "value": "마사지샵에 휴식공간을 마련해주거나 자유시간"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/d74176ea-f21c-4699-8e9c-94d67f97403b.jpg"
+        },
+        {
+            "_id": "682e8bdba34dcba21d384c2c",
+            "title": "마카오타워 + 윈팰리스 분수쇼",
+            "description": "세계 빌딩 중 하나인 마카오타워",
+            "info_list": [
+                {
+                    "_id": "682e8bdba34dcba21d384c2d",
+                    "label": "요금",
+                    "value": "성인 : 45USD \/  아동 : 45USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8bdba34dcba21d384c2e",
+                    "label": "소요시간",
+                    "value": ""
+                },
+                {
+                    "_id": "682e8bdba34dcba21d384c2f",
+                    "label": "대체일정",
+                    "value": ""
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/b4069ed2-c34b-42c1-80cf-be79981d95d2.jpg"
+        }
+    ],
+    "description_images": [],
+    "featured": false
+}

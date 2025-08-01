@@ -1,0 +1,218 @@
+{
+    "tourReviews": [],
+    "_id": "67fb71b802b6bca449672044",
+    "imgs": [
+        "https:\/\/tourdbzone.b-cdn.net\/product\/205edb34-80e6-4b35-8ce2-4b1631217fb8.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/92573263-0c25-42c7-bf07-ef90601b21b5.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/213aa8d1-6948-48ad-8e24-a9d13a2236b3.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/c0cf9604-10c7-4df6-a084-aec1509c98df.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/b328c5bd-0201-4868-9c74-767c6a391397.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/fdf5e600-9575-47e9-a000-fef3d182733f.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/b3f5de95-aa4e-40be-8aeb-7a19dfc5f5a4.jpg"
+    ],
+    "title": "[부산출발] 세부 마리바고 리조트 세미 패키지 5일 <스톤마사지UP + 망고1KG 증정>",
+    "price": 1029000,
+    "price_k": 739000,
+    "price_b": 150000,
+    "category": [
+        "지방출발",
+        "동남아(부산출발)",
+        "세부\/보라카이"
+    ],
+    "transportation": [],
+    "meal": [],
+    "tourism": [
+        "열대과일 구매체험 : 현장에서 느끼는 열대과일 구매 체험",
+        "세부 막탄 시내관광 : 막탄슈라인, 라푸라푸 동상, 막탄 성당",
+        "전신마사지→스톤 마사지 1시간 업그레이드 : 필리핀 전통 스톤마사지"
+    ],
+    "stay": [
+        "마리바고 블루워터 리조트 : 자연친화적인 고급 해변 리조트!"
+    ],
+    "insurance": [
+        "해외 여행자보험(최대1억원\/KB손해보험)"
+    ],
+    "included_text": [
+        "[왕복항공권]",
+        "[TAX]",
+        "[유류할증료]",
+        "[일정표상의 숙박]마리바고 블루워터 리조트 [디럭스룸\/2인1실 기준, 아동노베드]",
+        "[일정표상의 식사]",
+        "[일정표상의 관광지 입장료]",
+        "[여행자 보험]"
+    ],
+    "excluded_text": [
+        "[왕복항공권]",
+        "[TAX]",
+        "[유류할증료]",
+        "[일정표상의 숙박]마리바고 블루워터 리조트 [디럭스룸\/2인1실 기준, 아동노베드]",
+        "[일정표상의 식사]",
+        "[일정표상의 관광지 입장료]",
+        "[여행자 보험]"
+    ],
+    "etcTour": [
+        {
+            "_id": "682e8bd2a34dcba21d3842f4",
+            "title": "체험다이빙",
+            "description": "세부의 아름다운 수중세계 탐험을 도와드립니다!",
+            "info_list": [
+                {
+                    "_id": "682e8bd2a34dcba21d3842f5",
+                    "label": "요금",
+                    "value": "성인 : 110USD \/  아동 : 110USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8bd2a34dcba21d3842f6",
+                    "label": "소요시간",
+                    "value": "약60분"
+                },
+                {
+                    "_id": "682e8bd2a34dcba21d3842f7",
+                    "label": "대체일정",
+                    "value": "선택관광 미참여시에는 다이빙샵내 대기로 진행됩니다."
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/a972e41d-cacc-4061-b597-db921e2f6646.jpg"
+        },
+        {
+            "_id": "682e8bd2a34dcba21d3842f8",
+            "title": "호핑투어 (스노클링, 줄낚시,중식)",
+            "description": "(현지지불 $80 상당 - 선결제시 1인 5만원)",
+            "info_list": [
+                {
+                    "_id": "682e8bd2a34dcba21d3842f9",
+                    "label": "요금",
+                    "value": "성인 : 80USD \/  아동 : 80USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8bd2a34dcba21d3842fa",
+                    "label": "소요시간",
+                    "value": "약 4시간"
+                },
+                {
+                    "_id": "682e8bd2a34dcba21d3842fb",
+                    "label": "대체일정",
+                    "value": "선택관광 미참여시에는 개인 자유일정으로 진행되며. 가이드나 인솔자가 동행하지 않습니다 \/ 리조트내 휴식"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/ffc3f121-b6b0-4764-92b8-5b31502a1ab3.jpg"
+        },
+        {
+            "_id": "682e8bd2a34dcba21d3842fc",
+            "title": "아로마전신 오일마사지",
+            "description": "피로를 사르륵 녹이는 힐링 아이템",
+            "info_list": [
+                {
+                    "_id": "682e8bd2a34dcba21d3842fd",
+                    "label": "요금",
+                    "value": "성인 : 80USD \/  아동 : 80USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8bd2a34dcba21d3842fe",
+                    "label": "소요시간",
+                    "value": "80분"
+                },
+                {
+                    "_id": "682e8bd2a34dcba21d3842ff",
+                    "label": "대체일정",
+                    "value": "선택관광 미참여시에는 개인 자유일정으로 진행되며. 가이드나 인솔자가 동행하지 않습니다 \/리조트내 휴식"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/87fe770d-d7e0-43f0-acca-74d0abba9c31.jpg"
+        },
+        {
+            "_id": "682e8bd2a34dcba21d384300",
+            "title": "씨워커",
+            "description": "아름다운 바다속을 걸으며 열대어와 함께하는 환상의 추억",
+            "info_list": [
+                {
+                    "_id": "682e8bd2a34dcba21d384301",
+                    "label": "요금",
+                    "value": "성인 : 120USD \/  아동 : 120USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8bd2a34dcba21d384302",
+                    "label": "소요시간",
+                    "value": "약 1시간"
+                },
+                {
+                    "_id": "682e8bd2a34dcba21d384303",
+                    "label": "대체일정",
+                    "value": "선택관광 미참여시에는 개인 자유일정으로 진행되며. 가이드나 인솔자가 동행하지 않습니다 \/ 리조트내 휴식"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/2c825527-9fa1-4998-a167-bebf7b3d0e0d.jpg"
+        },
+        {
+            "_id": "682e8bd2a34dcba21d384304",
+            "title": "스톤마사지,태반마사지",
+            "description": "마사지",
+            "info_list": [
+                {
+                    "_id": "682e8bd2a34dcba21d384305",
+                    "label": "요금",
+                    "value": "성인 : 50USD \/  아동 : 50USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8bd2a34dcba21d384306",
+                    "label": "소요시간",
+                    "value": "약60분"
+                },
+                {
+                    "_id": "682e8bd2a34dcba21d384307",
+                    "label": "대체일정",
+                    "value": "선택관광 미참여시에는 개인 자유일정으로 진행되며. 가이드나 인솔자가 동행하지 않습니다 \/ 마사지샵 대기"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/fb63d96b-7106-458b-a35f-3f6edb8ec315.jpg"
+        },
+        {
+            "_id": "682e8bd2a34dcba21d384308",
+            "title": "P-파라세일링",
+            "description": "하늘에서 보는 아름다운 세부를 느낄 수 있는 체험",
+            "info_list": [
+                {
+                    "_id": "682e8bd2a34dcba21d384309",
+                    "label": "요금",
+                    "value": "성인 : 80USD \/  아동 : 80USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8bd2a34dcba21d38430a",
+                    "label": "소요시간",
+                    "value": "약 15분"
+                },
+                {
+                    "_id": "682e8bd2a34dcba21d38430b",
+                    "label": "대체일정",
+                    "value": "선택관광 미참여시에는 개인 자유일정으로 진행되며. 가이드나 인솔자가 동행하지 않습니다 \/ 리조트내 휴식"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/c77748f6-b10f-4f2b-b12a-e4edd0406b35.jpg"
+        },
+        {
+            "_id": "682e8bd2a34dcba21d38430c",
+            "title": "디스코팡팡",
+            "description": "UFO (디스코팡팡)",
+            "info_list": [
+                {
+                    "_id": "682e8bd2a34dcba21d38430d",
+                    "label": "요금",
+                    "value": "성인 : 30USD \/  아동 : 30USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8bd2a34dcba21d38430e",
+                    "label": "소요시간",
+                    "value": "10분"
+                },
+                {
+                    "_id": "682e8bd2a34dcba21d38430f",
+                    "label": "대체일정",
+                    "value": "워터볼"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/47f4e4e7-c375-4552-abc2-6eeda312e63c.jpg"
+        }
+    ],
+    "description_images": [],
+    "featured": false
+}

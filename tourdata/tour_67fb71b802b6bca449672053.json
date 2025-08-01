@@ -1,0 +1,115 @@
+{
+    "tourReviews": [],
+    "_id": "67fb71b802b6bca449672053",
+    "imgs": [
+        "https:\/\/tourdbzone.b-cdn.net\/product\/a9cba631-f444-4726-8e61-39aae9ab7bf8.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/0e8de310-4164-4f7c-a6ea-8e411d658421.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/bfb91113-7975-45b0-89e1-3849722edf6b.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/c3e67aaf-22c0-40f7-bc6c-b671b948a1e9.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/553e63c1-3729-4521-a5d8-f55db354864c.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/328cba1e-4498-4b83-9c33-9f0cb7ed7e65.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/d9d46157-fa3e-4504-a44a-8559196ef780.jpg"
+    ],
+    "title": "[부산출발\/에어부산] 다시그대만 타이페이\/단수이 3박4일",
+    "price": 849000,
+    "price_k": 849000,
+    "price_b": 150000,
+    "category": [
+        "지방출발",
+        "동남아(부산출발)",
+        "대구출발",
+        "대만"
+    ],
+    "transportation": [],
+    "meal": [
+        "샤브샤브 : 끓는 국물에 신선한 채소 및 고기를 데쳐 먹는 요리",
+        "딤섬 : 대만식 딤섬"
+    ],
+    "tourism": [
+        "국립고궁박물관 : 중국의 보물들을 한 자리에서 만나볼 수 있는 세계 4대 박물관 중 하나입니다.",
+        "라오허제 야시장 : 먹거리 위주의 야시장을 원한다면 라오허제 야시장입니다.",
+        "스펀 (천등날리기 4인1개 포함) : 오래된 철로와 주변으로 펼쳐진 가게들이 이색적인 느낌을 선사합니다.",
+        "예류지질공원 : 침식작용에 의해 생성된 기암 괴석이 많은 관광지입니다",
+        "지우펀 : 이색적인 홍등거리와 일본과 대만이 어우러진 골목과 다양한 가게들을 만나볼 수 있습니다.",
+        "화산1914 창의문화원구 : 대만의 홍대, 문화와 트렌드를 느낄 수 있는 화산 1914입니다."
+    ],
+    "stay": [
+        "이더호텔 또는 동급 : 깔끔하고 세련된 호텔입니다."
+    ],
+    "insurance": [
+        "해외 여행자보험(최대1억원\/DB손해보험)"
+    ],
+    "included_text": [
+        "[왕복항공권]일정표 상 왕복항공권",
+        "[TAX]김해공항세, 현지공항세, 관광기금, 제세공과금",
+        "[유류할증료]예약 당시 기준 유류할증료",
+        "[일정표상의 숙박]시외 4성 (2인 1실)",
+        "[일정표상의 식사]일정표 상 기재된 식사",
+        "[일정표상의 관광지 입장료]일정표 상 기재된 관광지",
+        "[여행자 보험]최대 1억원",
+        "[전용차량]행사인원에 맞춰 배정"
+    ],
+    "excluded_text": [
+        "[왕복항공권]일정표 상 왕복항공권",
+        "[TAX]김해공항세, 현지공항세, 관광기금, 제세공과금",
+        "[유류할증료]예약 당시 기준 유류할증료",
+        "[일정표상의 숙박]시외 4성 (2인 1실)",
+        "[일정표상의 식사]일정표 상 기재된 식사",
+        "[일정표상의 관광지 입장료]일정표 상 기재된 관광지",
+        "[여행자 보험]최대 1억원",
+        "[전용차량]행사인원에 맞춰 배정"
+    ],
+    "etcTour": [
+        {
+            "_id": "682e8bdba34dcba21d384c3c",
+            "title": "타이베이101 전망대",
+            "description": "타이베이 시내의 전경을 한 눈에 볼 수 있는 대만의 랜드마크",
+            "info_list": [
+                {
+                    "_id": "682e8bdba34dcba21d384c3d",
+                    "label": "요금",
+                    "value": "성인 : 35USD \/  아동 : 35USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8bdba34dcba21d384c3e",
+                    "label": "소요시간",
+                    "value": "약 60분 소요"
+                },
+                {
+                    "_id": "682e8bdba34dcba21d384c3f",
+                    "label": "대체일정",
+                    "value": "타이베이101 건물 내 혹은 주변에서 자유일정(가이드 미동행)"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/4384e804-2515-4c93-ab3a-6516627e11f7.jpg"
+        },
+        {
+            "_id": "682e8bdba34dcba21d384c40",
+            "title": "발마사지",
+            "description": "세부 발 마사지",
+            "info_list": [
+                {
+                    "_id": "682e8bdba34dcba21d384c41",
+                    "label": "요금",
+                    "value": "성인 : 30USD \/  아동 : 30USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8bdba34dcba21d384c42",
+                    "label": "소요시간",
+                    "value": "약 30분"
+                },
+                {
+                    "_id": "682e8bdba34dcba21d384c43",
+                    "label": "대체일정",
+                    "value": "선택관광 미참여시에는 개인 자유일정으로 진행되며. 가이드나 인솔자가 동행하지 않습니다 \/ 리조트내 휴식"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/797a4336-6f5a-4e90-885d-e7e354f4181d.jpg"
+        }
+    ],
+    "description_images": [
+        "https:\/\/tourdbzone.b-cdn.net\/description\/cef537cd-c3f6-4032-833d-aae99dc6a67a.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/8a3e2a3f-c2fe-4036-9a18-876082f92de2.jpg"
+    ],
+    "featured": false
+}

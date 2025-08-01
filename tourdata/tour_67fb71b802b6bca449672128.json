@@ -1,0 +1,181 @@
+{
+    "tourReviews": [],
+    "_id": "67fb71b802b6bca449672128",
+    "imgs": [
+        "https:\/\/tourdbzone.b-cdn.net\/product\/6c3672ad-c4a5-49b8-abef-6f035e2631ca.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/a14baf19-0304-442c-ba02-66357cb32223.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/e205846f-a754-4e14-a23a-031444aa4d49.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/42cf9c32-e1ff-408a-8330-cc565e600bd5.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/0e62dce6-0859-4703-b274-444aae4531f5.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/7ffeb88e-023c-4fbb-a89e-292ca6b5b483.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/d5dadd64-461a-47ae-8a68-c491da743890.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/6b3ad296-e501-4362-b101-1f81e6f75cf9.jpg"
+    ],
+    "title": "[NO!쇼핑][마카오 3박4일] #오후출발 #하루패키지 #자유일정포함 #베네시안 #에어마카오항공",
+    "price": 679000,
+    "price_k": 679000,
+    "price_b": 150000,
+    "category": [
+        "해외여행",
+        "대만\/홍콩\/마카오",
+        "홍콩\/마카오"
+    ],
+    "transportation": [
+        "에어마카오 : 에어마카오"
+    ],
+    "meal": [
+        "포르투갈식 : 포르투갈식 마카오 상요리"
+    ],
+    "tourism": [
+        "성 바울 성당 유적 [Ruins of St.Paul's] : 동양과 서양의 종교와 문화가 혼합된 성당 유적",
+        "세나도 광장 [Senado Square] : 지중해 광장 느낌이 물씬 풍기는 마카오의 중심지",
+        "육포 및 쿠키거리 : 육포 상점과 아몬드 쿠키 상점이 가득한 곳",
+        "베네시안리조트 : 아시아 최대규모의 복합 리조트단지"
+    ],
+    "stay": [
+        "리젠시 아트 호텔(REGENCY ART HOTEL) : 타이파에 위치하고 야외수영장이 있는 리노베이션된 4성급 호텔",
+        "그랜드 뷰 호텔 마카오(GRANDVIEW HOTEL MACAU) : 본 호텔 또는 동급으로 배정됩니다.",
+        "마카오 카사레알호텔(Casa Real Hotel) 시내 4성급 : 본 호텔 또는 동급으로 배정됩니다.",
+        "포우사다 마리나 인판테 호텔 마카오(Pousada Marina Infante Hotel) : 본 호텔 또는 동급으로 배정됩니다."
+    ],
+    "insurance": [
+        "해외 여행자보험(최대1억원\/KB손해보험)"
+    ],
+    "included_text": [
+        "[왕복항공권]유류할증료 및 TAX",
+        "[여행자 보험]KB손해보험(만 90세이상 제외)",
+        "[전용차량]인원수 비례 배정",
+        "[일정표상의 숙박]또는 동급 (2인 1실 기준, 3인 예약시 엑스트라베드 추가)",
+        "[일정표상의 식사]",
+        "[일정표상의 관광지 입장료]"
+    ],
+    "excluded_text": [
+        "[왕복항공권]유류할증료 및 TAX",
+        "[여행자 보험]KB손해보험(만 90세이상 제외)",
+        "[전용차량]인원수 비례 배정",
+        "[일정표상의 숙박]또는 동급 (2인 1실 기준, 3인 예약시 엑스트라베드 추가)",
+        "[일정표상의 식사]",
+        "[일정표상의 관광지 입장료]"
+    ],
+    "etcTour": [
+        {
+            "_id": "682e8c21a34dcba21d3867c0",
+            "title": "윈분수쇼 + 마카오타워 + 코타이스트립 야경",
+            "description": "화려한 분수쇼와 세계10대 빌딩을 볼 수 있다.",
+            "info_list": [
+                {
+                    "_id": "682e8c21a34dcba21d3867c1",
+                    "label": "요금",
+                    "value": "성인 : 45USD \/  아동 : 45USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8c21a34dcba21d3867c2",
+                    "label": "소요시간",
+                    "value": "약 1시간 30분"
+                },
+                {
+                    "_id": "682e8c21a34dcba21d3867c3",
+                    "label": "대체일정",
+                    "value": "근처 자유시간(가이드 미동행)"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/04b6e088-14ee-4fb5-8ed7-48ed5db52900.jpg"
+        },
+        {
+            "_id": "682e8c21a34dcba21d3867c4",
+            "title": "주하이(주해)데이투어(8인이상 가능)",
+            "description": "마카오에서 도보로 이동 가능한 주하이 데이투어",
+            "info_list": [
+                {
+                    "_id": "682e8c21a34dcba21d3867c5",
+                    "label": "요금",
+                    "value": "성인 : 170USD \/  아동 : 170USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8c21a34dcba21d3867c6",
+                    "label": "소요시간",
+                    "value": "6~7시간소요"
+                },
+                {
+                    "_id": "682e8c21a34dcba21d3867c7",
+                    "label": "대체일정",
+                    "value": "미참여시 자유일정"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/ae6d47aa-b981-4b25-b279-c1a54f841a61.jpg"
+        },
+        {
+            "_id": "682e8c21a34dcba21d3867c8",
+            "title": "홍콩 데이투어(8인이상 진행가능)",
+            "description": "홍콩의 핵심 관광지와 야시장 관광",
+            "info_list": [
+                {
+                    "_id": "682e8c21a34dcba21d3867c9",
+                    "label": "요금",
+                    "value": "성인 : 180USD \/  아동 : 180USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8c21a34dcba21d3867ca",
+                    "label": "소요시간",
+                    "value": "7~8시간"
+                },
+                {
+                    "_id": "682e8c21a34dcba21d3867cb",
+                    "label": "대체일정",
+                    "value": "자유시간"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/64cc23bf-2144-4dd2-82f7-4e5a620fe0a4.jpg"
+        },
+        {
+            "_id": "682e8c21a34dcba21d3867cc",
+            "title": "마카오 고즈넉 투어+중식(8인부터 가능)",
+            "description": "콜로안빌리지(COLOANE)+선착장+성사비에르성당+아마사원+에그타르트(1인\/1개)+중식",
+            "info_list": [
+                {
+                    "_id": "682e8c21a34dcba21d3867cd",
+                    "label": "요금",
+                    "value": "성인 : 50USD \/  아동 : 50USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8c21a34dcba21d3867ce",
+                    "label": "소요시간",
+                    "value": "약 2~3시간 소요"
+                },
+                {
+                    "_id": "682e8c21a34dcba21d3867cf",
+                    "label": "대체일정",
+                    "value": "자유일정 후 가이드와 미팅\/공항이동"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/2fde6f91-e273-4195-8886-7117882d4f17.jpg"
+        },
+        {
+            "_id": "682e8c21a34dcba21d3867d0",
+            "title": "스튜디오 시티 워터파크 티켓",
+            "description": "우주를 테마로 한 마카오 최대의 워터파크",
+            "info_list": [
+                {
+                    "_id": "682e8c21a34dcba21d3867d1",
+                    "label": "요금",
+                    "value": "성인 : 80USD \/  아동 : 45USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8c21a34dcba21d3867d2",
+                    "label": "소요시간",
+                    "value": "11:00~20:00"
+                },
+                {
+                    "_id": "682e8c21a34dcba21d3867d3",
+                    "label": "대체일정",
+                    "value": "자유일정"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/80d8cc7e-d9dc-4519-b631-331f26f7177d.jpg"
+        }
+    ],
+    "description_images": [
+        "https:\/\/tourdbzone.b-cdn.net\/description\/a92deed5-8b54-45b9-b55f-387d8176800a.jpg"
+    ],
+    "featured": false
+}

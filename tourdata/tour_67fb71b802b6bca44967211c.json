@@ -1,0 +1,83 @@
+{
+    "tourReviews": [],
+    "_id": "67fb71b802b6bca44967211c",
+    "imgs": [
+        "https:\/\/tourdbzone.b-cdn.net\/product\/d93d7eb1-1eb6-498b-9860-0ff44735370a.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/5506d095-0e5b-4ae5-bf51-1b164e35442c.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/3e76c2e9-1f96-4b9b-b3cb-c9770a5ca4bd.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/d0386ffc-5aeb-4591-8666-fcf5a42d61a0.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/db466b5b-b09d-45df-8748-04c4de8b7f4b.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/7e2c326f-8c50-45b6-8436-f46b40c4ca6a.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/74b6e0aa-7795-41f0-a4a8-40f0b0f4cb27.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/db2d6e47-d82c-480c-878e-4f433a26b6c3.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/a148b315-ae76-4ec9-8563-c5664d990bfb.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/f4497b3a-57af-45e2-aae0-a374e56fdc75.jpg"
+    ],
+    "title": "[제주항공\/오전출발] 대만 단수이 NO쇼핑 3박4일 예류+스펀+지우펀+3대특식+101타워포함",
+    "price": 1159000,
+    "price_k": 1159000,
+    "price_b": 150000,
+    "category": [
+        "해외여행",
+        "대만\/홍콩\/마카오",
+        "대만 타이페이"
+    ],
+    "transportation": [],
+    "meal": [
+        "딤섬 : 대만식 딤섬",
+        "샤브샤브 : 끓는 국물에 신선한 채소 및 고기를 데쳐 먹는 요리",
+        "우육면 : 본 고장에서 즐기는 우육면"
+    ],
+    "tourism": [],
+    "stay": [],
+    "insurance": [
+        "해외 여행자보험(최대1억원\/KB손해보험)"
+    ],
+    "included_text": [
+        "[왕복항공권]",
+        "[TAX]인천공항세, 현지공항세, 관광기금, 제세공과금",
+        "[유류할증료]",
+        "[일정표상의 숙박]2인1실 기준",
+        "[일정표상의 식사]",
+        "[일정표상의 관광지 입장료]",
+        "[여행자 보험]KB손해보험",
+        "[전용차량]"
+    ],
+    "excluded_text": [
+        "[왕복항공권]",
+        "[TAX]인천공항세, 현지공항세, 관광기금, 제세공과금",
+        "[유류할증료]",
+        "[일정표상의 숙박]2인1실 기준",
+        "[일정표상의 식사]",
+        "[일정표상의 관광지 입장료]",
+        "[여행자 보험]KB손해보험",
+        "[전용차량]"
+    ],
+    "etcTour": [
+        {
+            "_id": "682e8bfba34dcba21d385518",
+            "title": "발마사지",
+            "description": "여행의 피로를 씻어주는 시원한 발마사지입니다.",
+            "info_list": [
+                {
+                    "_id": "682e8bfba34dcba21d385519",
+                    "label": "요금",
+                    "value": "성인 : 30USD \/  아동 : 30USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8bfba34dcba21d38551a",
+                    "label": "소요시간",
+                    "value": "약 30분 소요"
+                },
+                {
+                    "_id": "682e8bfba34dcba21d38551b",
+                    "label": "대체일정",
+                    "value": "마사지샵 근처 자유시간(가이드 미동행)"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/11786615-4df8-406e-ae8c-42e6c0780b33.jpg"
+        }
+    ],
+    "description_images": [],
+    "featured": false
+}

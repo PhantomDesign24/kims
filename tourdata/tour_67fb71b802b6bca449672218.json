@@ -1,0 +1,189 @@
+{
+    "tourReviews": [],
+    "_id": "67fb71b802b6bca449672218",
+    "imgs": [
+        "https:\/\/tourdbzone.b-cdn.net\/product\/f85a832b-69f9-4dff-82b1-3b8743192fc8.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/7a7d618a-5db1-4fa2-a87a-9f358bf9f335.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/462bd3ba-793b-49ec-8f82-9458c1fbc861.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/af7fd883-36d7-497e-a936-2aecb8176416.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/3af6a504-3a9e-43d3-8bfd-66ce117f3496.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/0409b972-80f7-42e0-b848-f3f5a0e41df3.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/5e3bf3f7-cf80-4e47-bf6f-6ffc95a884f2.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/bacf9dda-d30d-47df-a277-62aa7c127d3c.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/bd8553cc-f9f3-47c4-90ca-d859abd3054a.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/70448427-ee80-4fda-a05f-d149841fda4d.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/7dbc9e6f-16b5-438f-b573-814580cff6e9.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/06d4b798-f525-4ed5-be9a-d42a0b15fc9e.jpg"
+    ],
+    "title": "[전일정 5성급] 비엔티엔\/루앙프라방\/방비엥 #3박5일 #에어부산 #쾅시폭포 #블루라군",
+    "price": 769000,
+    "price_k": 769000,
+    "price_b": 150000,
+    "category": [
+        "해외여행",
+        "동남아",
+        "라오스\/미얀마"
+    ],
+    "transportation": [],
+    "meal": [],
+    "tourism": [
+        "탐쌍동굴 : 코끼리 모양의 종유석이 있는 탐쌍동굴 관광합니다.",
+        "쏭강 카약 래프팅 : 쏭강에서의 카약 래프팅체험(약1시간소요)",
+        "탐논동굴 : 탑논동굴에서 튜브를 타고 직접 들어가서 동굴의 신비함을 체험합니다.",
+        "왓호파깨우 : 평화로운 기운이 느껴지는 에메랄드 불상을 추억하는 사원",
+        "왓 시싸켓 : 수천 개의 불상이 놓인 비엔티엔에서 가장 오래된 사원",
+        "빠뚜싸이 : 라오스를 대표하는 얼굴로 1957년 건립 된 건축물",
+        "탓루앙사원 : 부처님의 사리가 모셔진 라오스의 심장",
+        "쾅시폭포 : 루앙프라방의 대표 관광지로서, 가장 아름다운 폭포"
+    ],
+    "stay": [
+        "KINTON HOTEL : 방비엥에 위치한 24년 신축 5성급 호텔",
+        "S Vangvieng Boutique : 방비엥 시내에 위치한 5성급 호텔",
+        "무엉탄 럭셔리 비엔티안 호텔 : 또는 동급",
+        "더 큐브 호텔 비엔티안(유은호텔) : 또는 동급",
+        "돈찬팰리스 비엔티엔 : 공항 15분 거리에 위치한 5성급 호텔"
+    ],
+    "insurance": [
+        "해외 여행자보험(최대1억원\/KB손해보험)"
+    ],
+    "included_text": [
+        "[왕복항공권]",
+        "[TAX]",
+        "[유류할증료]유류할증료는 출발하는 월에 따라 적용되며 인상되거나 인하될 수 있습니다.",
+        "[일정표상의 관광지 입장료]",
+        "[일정표상의 숙박]숙박은 2인1실 기준입니다.",
+        "[전용차량]",
+        "[여행자 보험]KB손해보험 1억원 여행자 보험가입"
+    ],
+    "excluded_text": [
+        "[왕복항공권]",
+        "[TAX]",
+        "[유류할증료]유류할증료는 출발하는 월에 따라 적용되며 인상되거나 인하될 수 있습니다.",
+        "[일정표상의 관광지 입장료]",
+        "[일정표상의 숙박]숙박은 2인1실 기준입니다.",
+        "[전용차량]",
+        "[여행자 보험]KB손해보험 1억원 여행자 보험가입"
+    ],
+    "etcTour": [
+        {
+            "_id": "682e8c35a34dcba21d3870ec",
+            "title": "롱테일보트",
+            "description": "모터보트를 타고 쏭강을 관광하는 보트 체험",
+            "info_list": [
+                {
+                    "_id": "682e8c35a34dcba21d3870ed",
+                    "label": "요금",
+                    "value": "성인 : 30USD \/  아동 : 30USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8c35a34dcba21d3870ee",
+                    "label": "소요시간",
+                    "value": "약 30분"
+                },
+                {
+                    "_id": "682e8c35a34dcba21d3870ef",
+                    "label": "대체일정",
+                    "value": "자유행동시간이며 가이드가 동행하지않습니다.(차량대기)"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/5c76bc13-359b-4b2d-80a4-540a30654d42.jpg"
+        },
+        {
+            "_id": "682e8c35a34dcba21d3870f0",
+            "title": "버기카",
+            "description": "블루라군까지 운전하여 다녀올 수 있는 액티비티 체험",
+            "info_list": [
+                {
+                    "_id": "682e8c35a34dcba21d3870f1",
+                    "label": "요금",
+                    "value": "성인 : 50USD \/  아동 : 50USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8c35a34dcba21d3870f2",
+                    "label": "소요시간",
+                    "value": "약 1시간"
+                },
+                {
+                    "_id": "682e8c35a34dcba21d3870f3",
+                    "label": "대체일정",
+                    "value": "자유행동시간이며 가이드가 동행하지않습니다.(차량대기)"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/d479e788-dbfa-4878-ac74-b76d497be952.jpg"
+        },
+        {
+            "_id": "682e8c35a34dcba21d3870f4",
+            "title": "전신마사지 2시간",
+            "description": "여행의 피로를 풀어주는 마사지",
+            "info_list": [
+                {
+                    "_id": "682e8c35a34dcba21d3870f5",
+                    "label": "요금",
+                    "value": "성인 : 40USD \/  아동 : 40USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8c35a34dcba21d3870f6",
+                    "label": "소요시간",
+                    "value": "2시간"
+                },
+                {
+                    "_id": "682e8c35a34dcba21d3870f7",
+                    "label": "대체일정",
+                    "value": "자유행동시간이며 가이드가 동행하지않습니다.(차량대기)"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/920163c8-a827-405a-baf3-89e761ea83d4.jpg"
+        },
+        {
+            "_id": "682e8c35a34dcba21d3870f8",
+            "title": "짚라인",
+            "description": "열대우림에서 두 줄에 의지해 하늘을 가르는 짜릿한 체험",
+            "info_list": [
+                {
+                    "_id": "682e8c35a34dcba21d3870f9",
+                    "label": "요금",
+                    "value": "성인 : 60USD \/  아동 : 60USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8c35a34dcba21d3870fa",
+                    "label": "소요시간",
+                    "value": "약 1시간"
+                },
+                {
+                    "_id": "682e8c35a34dcba21d3870fb",
+                    "label": "대체일정",
+                    "value": "자유행동시간이며 가이드가 동행하지않습니다.(차량대기)"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/c3af9a04-36d1-4efe-8239-94fef6429499.jpg"
+        },
+        {
+            "_id": "682e8c35a34dcba21d3870fc",
+            "title": "평양식당",
+            "description": "북한식당",
+            "info_list": [
+                {
+                    "_id": "682e8c35a34dcba21d3870fd",
+                    "label": "요금",
+                    "value": "성인 : 50USD \/  아동 : 50USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8c35a34dcba21d3870fe",
+                    "label": "소요시간",
+                    "value": ""
+                },
+                {
+                    "_id": "682e8c35a34dcba21d3870ff",
+                    "label": "대체일정",
+                    "value": "미진행시 일반식사로 진행됩니다."
+                }
+            ],
+            "img": ""
+        }
+    ],
+    "description_images": [
+        "https:\/\/tourdbzone.b-cdn.net\/description\/e98375a0-1bdb-42db-bb4e-2936070dce2e.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/7dbe70ab-6ed9-4ef6-b361-36f4175b0939.jpg"
+    ],
+    "featured": false
+}

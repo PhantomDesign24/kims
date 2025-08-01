@@ -1,0 +1,102 @@
+{
+    "tourReviews": [],
+    "_id": "67fb71b802b6bca449672091",
+    "imgs": [
+        "https:\/\/tourdbzone.b-cdn.net\/product\/0a08be78-fd30-4645-b801-6a60eae04cad.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/95af56c2-183d-4415-a902-cb977df726c1.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/806c3171-e40d-4123-93b9-5175078440e7.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/61084bdb-6d0b-41ed-8d30-f05ea1a8895f.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/167ebc04-e396-4b44-a13c-03d6006db555.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/6f2aebc5-c560-4bf5-94a5-b469338eff73.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/d8dac83f-3034-436c-adef-2fcf7124defe.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/787e4162-47f6-48da-9dac-95cbe3431eb7.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/63ecc255-9017-495a-a0d0-f4fc91498912.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/9a092cf7-97ab-4e3b-87c6-755a992557e4.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/4d8f21b2-3ed8-4cf8-9b90-3573baaac36c.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/0602d99c-7091-4801-8491-daa0ef39796f.jpg"
+    ],
+    "title": "[조\/석][4인부터 출발확정\/시내2박] 오사카\/나라\/고베\/교토 or USJ 꽉찬3일",
+    "price": 989000,
+    "price_k": 989000,
+    "price_b": 150000,
+    "category": [
+        "지방출발",
+        "일본(부산출발)",
+        "대구출발",
+        "오사카"
+    ],
+    "transportation": [
+        "에어부산 : 김해국제공항<-> 간사이국제공항 에어부산 이용"
+    ],
+    "meal": [
+        "일정표를 참고해주세요. :"
+    ],
+    "tourism": [
+        "사슴공원 : 길거리에 사슴이 자유롭게 돌아다니는 나라의 대표 공원",
+        "도톤보리, 신사이바시 : 언제나 활기가 넘치는 오사카 제일의 번화가",
+        "기요미즈데라 (청수사) : 나무 기둥위에 아슬아슬하게 세워진 모습이 이채로운 교토 대표 관광지",
+        "니넨자카, 산넨자카 : 교토에서 옛 수도의 모습을 가장 잘 간직한 언덕 길",
+        "노노미야 신사 : 인연의 신을 모시는 아기자기한 신사",
+        "도게츠교 : '달이 건너는 다리'라는 낭만적인 이름을 가진 다리",
+        "치쿠린 : 하늘을 가릴 만큼 곧게 뻗은 대나무가 빼곡히 들어선 산책로",
+        "오사카성 : 최초로 일본을 통일한 도요토미 히데요시가 세운 성 (천수각 불포함)",
+        "하버랜드 모자이크 :  고베 항만의 풍경을 즐길 수 있는 해양공원 및 대형 쇼핑센터"
+    ],
+    "stay": [
+        "파크센트럴 사쿠라 호텔 신사이바시 또는 동급 : 시내 도보 15분-20분거리에 위치한 호텔",
+        "아이피 시티 호텔 또는 동급 : 신사이바시역에서 도보 3분내 거리, 도톤보리에서 도보 15분내 거리  위치",
+        "오사카 후지야 호텔 또는 동급 : 도톤보리 시내 위치한 자유여행에 매우 적합한 호텔"
+    ],
+    "insurance": [
+        "해외 여행자보험(최대1억원\/KB손해보험)"
+    ],
+    "included_text": [
+        "[왕복항공권]",
+        "[유류할증료] 발권 시점 기준\/추후 변동 가능성 있음",
+        "[제세공과금] 국내공항세, 현지공항세, 전쟁보험료, 관광진흥기금",
+        "[여행자 보험] 최대 1억원 여행자보험\/KB손해보험",
+        "[일정표상의 관광지 입장료]",
+        "[일정표상의 식사]",
+        "[일정표상의 숙박]2인1실(트윈)"
+    ],
+    "excluded_text": [
+        "[왕복항공권]",
+        "[유류할증료] 발권 시점 기준\/추후 변동 가능성 있음",
+        "[제세공과금] 국내공항세, 현지공항세, 전쟁보험료, 관광진흥기금",
+        "[여행자 보험] 최대 1억원 여행자보험\/KB손해보험",
+        "[일정표상의 관광지 입장료]",
+        "[일정표상의 식사]",
+        "[일정표상의 숙박]2인1실(트윈)"
+    ],
+    "etcTour": [
+        {
+            "_id": "682e8bdba34dcba21d384c8c",
+            "title": "유니버셜 스튜디오",
+            "description": "유니버셜 스튜디오",
+            "info_list": [
+                {
+                    "_id": "682e8bdba34dcba21d384c8d",
+                    "label": "요금",
+                    "value": "성인 : 80,000KRW \/  아동 : 80,000KRW \/  유아 : 0KRW"
+                },
+                {
+                    "_id": "682e8bdba34dcba21d384c8e",
+                    "label": "소요시간",
+                    "value": "8시간 예상"
+                },
+                {
+                    "_id": "682e8bdba34dcba21d384c8f",
+                    "label": "대체일정",
+                    "value": "일정표에 표기"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/bafcc4a9-316e-4dce-8335-a044191df2d8.jpg"
+        }
+    ],
+    "description_images": [
+        "https:\/\/tourdbzone.b-cdn.net\/description\/a48a552e-4b4a-4996-989a-637873699966.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/79f9397d-20af-47c8-9444-d67ac9632daa.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/e63eb1da-c24b-4df9-a247-f28f09b83aaa.jpg"
+    ],
+    "featured": false
+}

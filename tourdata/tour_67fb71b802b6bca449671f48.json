@@ -1,0 +1,112 @@
+{
+    "tourReviews": [],
+    "_id": "67fb71b802b6bca449671f48",
+    "imgs": [
+        "https:\/\/tourdbzone.b-cdn.net\/product\/8ad09662-bccb-4f9e-9f29-77cbd36aa101.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/243270b5-1303-4b05-bfd8-292bf00bb668.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/984f5806-305e-4e77-bb88-0d52fb136d71.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/c391dc90-cb50-4f17-96e0-6ade76b36df2.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/6b20f2f4-f39a-4ba0-9abe-39a4437ab4f5.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/897f2b05-5b0e-4fa9-b633-26cabd4c28d6.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/d928e7b9-3aba-4a63-afb0-5b0a5d7c525c.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/12a75e90-dc2e-4ee6-b865-dc123f2a4c43.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/9723e2af-9150-4922-830d-96cb2c792fec.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/9153ce46-0a4d-4fc7-a6f6-7778dff08ef3.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/f1200113-2fc2-4b26-87f1-12282ef55bef.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/426f7a60-0258-4db6-adbe-51613275f93d.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/1e199de6-fcb4-411f-b3d0-7676da1950c1.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/59eb2f24-0752-454a-9d85-fe3be373f37e.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/ab0dd184-5378-4cf5-9fff-b12a45694e95.jpg"
+    ],
+    "title": "[프라하+할슈타트+비엔나 8일] #반자유#공항픽업#가이드투어",
+    "price": 3190000,
+    "price_k": 2870000,
+    "price_b": 0,
+    "category": [
+        "자유여행",
+        "유럽",
+        "동유럽\/발칸"
+    ],
+    "transportation": [
+        "🛫 대한항공 : 실시간 항공 예약으로 기본운임 마감시 변동될수 있으며, 리턴 변경 및 일정 추가 가능 합니다."
+    ],
+    "meal": [],
+    "tourism": [
+        "🚩 프라하 시내 오전 투어[프라하 성 내부 입장]  : 핵심 관광지에서 골목 구석구석까지 전문 가이드와 함께하는 투어",
+        "🚩 비엔나 시내오전투어 : [합스부르크650년 ]공인가이드와 오전투어 비엔나필수명소 [오전투어 ]쉰부른\/구시가지\/벨베데레"
+    ],
+    "stay": [
+        "🏰 준특급(일급), 준급호텔 : 전 일정 시내중심, 조식 포함, 가성비 좋은 호텔로 진행 됩니다."
+    ],
+    "insurance": [
+        "해외 여행자보험(최대1억원\/KB손해보험)"
+    ],
+    "included_text": [
+        "[왕복항공권]및 유류할증료, 항공TAX",
+        "[일정표상의 숙박] 전 일정 시내중심 준급,준특급 호텔 숙박",
+        "[일정표상의 식사] 전 일정 호텔 조식 서비스",
+        "[중간구간 교통] 프라하-체스키크롬로프-할슈타트 이동 셔틀버스, 할슈타트-비엔나 이동 열차(2등석)",
+        "[공항\/숙소 픽업] 프라하 공항 - 호텔 전용차량 픽업 서비스(편도,1회)",
+        "[자유일정 시 가이드 서비스] 프라하 시내 가이드투어(오전), 비엔나 시내 가이드투어(오전)",
+        "[여행자 보험]"
+    ],
+    "excluded_text": [
+        "[왕복항공권]및 유류할증료, 항공TAX",
+        "[일정표상의 숙박] 전 일정 시내중심 준급,준특급 호텔 숙박",
+        "[일정표상의 식사] 전 일정 호텔 조식 서비스",
+        "[중간구간 교통] 프라하-체스키크롬로프-할슈타트 이동 셔틀버스, 할슈타트-비엔나 이동 열차(2등석)",
+        "[공항\/숙소 픽업] 프라하 공항 - 호텔 전용차량 픽업 서비스(편도,1회)",
+        "[자유일정 시 가이드 서비스] 프라하 시내 가이드투어(오전), 비엔나 시내 가이드투어(오전)",
+        "[여행자 보험]"
+    ],
+    "etcTour": [
+        {
+            "_id": "682e8ba1a34dcba21d383d66",
+            "title": "프라하 블타바강 유람선티켓",
+            "description": "블타바 강을 따라 약 50분간 프라하의 멋진 풍경을 크루즈로 즐겨보세요.",
+            "info_list": [
+                {
+                    "_id": "682e8ba1a34dcba21d383d67",
+                    "label": "요금",
+                    "value": "성인 : 27,000KRW \/  아동 : 27,000KRW \/  유아 : 0KRW"
+                },
+                {
+                    "_id": "682e8ba1a34dcba21d383d68",
+                    "label": "소요시간",
+                    "value": "약 50분"
+                },
+                {
+                    "_id": "682e8ba1a34dcba21d383d69",
+                    "label": "대체일정",
+                    "value": ""
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/7a79dbf5-dd46-480f-b80a-c49639891356.jpg"
+        },
+        {
+            "_id": "682e8ba1a34dcba21d383d6a",
+            "title": "프라하 야경투어",
+            "description": "유럽 3대 야경, 아름다운 프라하의 밤으로 떠나는 여행",
+            "info_list": [
+                {
+                    "_id": "682e8ba1a34dcba21d383d6b",
+                    "label": "요금",
+                    "value": "성인 : 30,000KRW \/  아동 : 30,000KRW \/  유아 : 0KRW"
+                },
+                {
+                    "_id": "682e8ba1a34dcba21d383d6c",
+                    "label": "소요시간",
+                    "value": "약 2시간"
+                },
+                {
+                    "_id": "682e8ba1a34dcba21d383d6d",
+                    "label": "대체일정",
+                    "value": ""
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/a95bfa46-b076-40a0-8002-3162cabd3213.jpg"
+        }
+    ],
+    "description_images": [],
+    "featured": false
+}

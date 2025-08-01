@@ -1,0 +1,223 @@
+{
+    "tourReviews": [],
+    "_id": "67fb71b802b6bca449672235",
+    "imgs": [
+        "https:\/\/tourdbzone.b-cdn.net\/product\/4e62e345-8312-4f9e-a9cb-0b7e6b1e3e6f.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/caf5a0b2-a995-400d-a20c-3ba871ea7b48.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/1cdc5f48-db01-4b72-ba5d-5a8de641ad3a.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/3ab298c8-c061-44e2-aab0-f4493f2fcaac.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/57ea4278-16b4-4145-a38e-b86c8ba7dbe7.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/3de3e3d1-a3e2-491a-bfd2-ffc8114345ef.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/dd65ef65-f588-4bb0-a830-cde447b37b23.jpg"
+    ],
+    "title": "[동양의 작은유럽, 호치민] 호치민\/판티엣 #실속 #요정의샘 #레드샌듄 # 3박5일",
+    "price": 769000,
+    "price_k": 769000,
+    "price_b": 150000,
+    "category": [
+        "해외여행",
+        "동남아",
+        "호치민"
+    ],
+    "transportation": [],
+    "meal": [],
+    "tourism": [
+        "레드샌듄 : 베트남의 대표적인 사막 레드 샌듄",
+        "요정의 샘 : 베트남의 작은 그랜드캐니언",
+        "화이트샌드 : 베트남의 대표적인 사막 화이트 샌듄",
+        "베트남 전쟁박물관 : 베트남 전쟁 당시 상황을 생생하게 볼 수 있는 곳",
+        "와인캐슬 : 무이네의 색다른 체험 와인캐슬"
+    ],
+    "stay": [
+        "라마다 사이공 호텔 : 탄손넛 국제공항에서 차로 15분 소요. 호치민시의 한가운데에 위치한4 성급 호텔 호치민 국제전시컨벤션센터(HIECC)에서 약 800m",
+        "샌듄스 비치 리조트  : 4성급 호텔입니다."
+    ],
+    "insurance": [
+        "해외 여행자보험(최대1억원\/KB손해보험)"
+    ],
+    "included_text": [
+        "[왕복항공권]",
+        "[TAX]",
+        "[유류할증료]유류할증료는 출발하는 월에 따라 적용되며 인하되시거나 인상되실 수있습니다.",
+        "[관광지 입장료]",
+        "[식사]",
+        "[호텔]숙박은 2인1실 기준입니다.",
+        "[전용차량]",
+        "[여행자 보험]KB손해보험 1억원 여행자 보험가입"
+    ],
+    "excluded_text": [
+        "[왕복항공권]",
+        "[TAX]",
+        "[유류할증료]유류할증료는 출발하는 월에 따라 적용되며 인하되시거나 인상되실 수있습니다.",
+        "[관광지 입장료]",
+        "[식사]",
+        "[호텔]숙박은 2인1실 기준입니다.",
+        "[전용차량]",
+        "[여행자 보험]KB손해보험 1억원 여행자 보험가입"
+    ],
+    "etcTour": [
+        {
+            "_id": "682e8c47a34dcba21d3874b1",
+            "title": "마사지2시간",
+            "description": "여행의 피로를 풀어드립니다.",
+            "info_list": [
+                {
+                    "_id": "682e8c47a34dcba21d3874b2",
+                    "label": "요금",
+                    "value": "성인 : 40USD \/  아동 : 40USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8c47a34dcba21d3874b3",
+                    "label": "소요시간",
+                    "value": "약 120분 소요"
+                },
+                {
+                    "_id": "682e8c47a34dcba21d3874b4",
+                    "label": "대체일정",
+                    "value": "자유행동시간이며 가이드가 동행하지않습니다.(차량대기)"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/59a9f33e-6810-48aa-90d7-1250dbd9755c.jpg"
+        },
+        {
+            "_id": "682e8c47a34dcba21d3874b5",
+            "title": "씨푸드+랍스터",
+            "description": "청정 바다지역에서 즐기는 씨푸드 만찬",
+            "info_list": [
+                {
+                    "_id": "682e8c47a34dcba21d3874b6",
+                    "label": "요금",
+                    "value": "성인 : 70USD \/  아동 : 70USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8c47a34dcba21d3874b7",
+                    "label": "소요시간",
+                    "value": "약 60분 소요"
+                },
+                {
+                    "_id": "682e8c47a34dcba21d3874b8",
+                    "label": "대체일정",
+                    "value": "기본 식사 제공 \/ 일반 현지식 또는 한식으로 진행 후 투어차량 내"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/8f3f8229-041f-4694-bb98-f1ba2699b182.jpg"
+        },
+        {
+            "_id": "682e8c47a34dcba21d3874b9",
+            "title": "판티엣 무이네 머드온천",
+            "description": "무이네 시내에 위치한 자스몬 탕과 머드 팩",
+            "info_list": [
+                {
+                    "_id": "682e8c47a34dcba21d3874ba",
+                    "label": "요금",
+                    "value": "성인 : 50USD \/  아동 : 50USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8c47a34dcba21d3874bb",
+                    "label": "소요시간",
+                    "value": "약 60분 소요"
+                },
+                {
+                    "_id": "682e8c47a34dcba21d3874bc",
+                    "label": "대체일정",
+                    "value": "자유행동시간이며 가이드가 동행하지않습니다.(차량대기)"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/22a92a87-4863-4682-8bad-9ff78c8f0ac9.jpg"
+        },
+        {
+            "_id": "682e8c47a34dcba21d3874bd",
+            "title": "판티엣 무이네 지프차투어",
+            "description": "지프차를 타고 신나게 달려보세요.",
+            "info_list": [
+                {
+                    "_id": "682e8c47a34dcba21d3874be",
+                    "label": "요금",
+                    "value": "성인 : 50USD \/  아동 : 50USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8c47a34dcba21d3874bf",
+                    "label": "소요시간",
+                    "value": "약 2~3시간 소요"
+                },
+                {
+                    "_id": "682e8c47a34dcba21d3874c0",
+                    "label": "대체일정",
+                    "value": "자유행동시간이며 가이드가 동행하지않습니다.(차량대기)"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/533d20e7-cd04-4f93-8407-8d24ca39c872.jpg"
+        },
+        {
+            "_id": "682e8c47a34dcba21d3874c1",
+            "title": "판티엣무이네 4륜구동 ATV",
+            "description": "스릴 만점,스트레스 해소,스트레스를 확 날리세요",
+            "info_list": [
+                {
+                    "_id": "682e8c47a34dcba21d3874c2",
+                    "label": "요금",
+                    "value": "성인 : 30USD \/  아동 : 30USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8c47a34dcba21d3874c3",
+                    "label": "소요시간",
+                    "value": "약 20분 소요"
+                },
+                {
+                    "_id": "682e8c47a34dcba21d3874c4",
+                    "label": "대체일정",
+                    "value": "자유행동시간이며 가이드가 동행하지않습니다.(차량대기)"
+                }
+            ],
+            "img": ""
+        },
+        {
+            "_id": "682e8c47a34dcba21d3874c5",
+            "title": "비텍스코 전망대",
+            "description": "호치민에서 가장 높은건물로 호치민의 전망을 감상.",
+            "info_list": [
+                {
+                    "_id": "682e8c47a34dcba21d3874c6",
+                    "label": "요금",
+                    "value": "성인 : 30USD \/  아동 : 30USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8c47a34dcba21d3874c7",
+                    "label": "소요시간",
+                    "value": "약1시간"
+                },
+                {
+                    "_id": "682e8c47a34dcba21d3874c8",
+                    "label": "대체일정",
+                    "value": ""
+                }
+            ],
+            "img": ""
+        },
+        {
+            "_id": "682e8c47a34dcba21d3874c9",
+            "title": "시티투어버스+콩까페",
+            "description": "시티 투어버스 콩 카페 (음료 1잔\/인당)",
+            "info_list": [
+                {
+                    "_id": "682e8c47a34dcba21d3874ca",
+                    "label": "요금",
+                    "value": "성인 : 40USD \/  아동 : 40USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8c47a34dcba21d3874cb",
+                    "label": "소요시간",
+                    "value": "약 1시간"
+                },
+                {
+                    "_id": "682e8c47a34dcba21d3874cc",
+                    "label": "대체일정",
+                    "value": ""
+                }
+            ],
+            "img": ""
+        }
+    ],
+    "description_images": [],
+    "featured": false
+}

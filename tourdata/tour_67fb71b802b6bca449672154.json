@@ -1,0 +1,259 @@
+{
+    "tourReviews": [],
+    "_id": "67fb71b802b6bca449672154",
+    "imgs": [
+        "https:\/\/tourdbzone.b-cdn.net\/product\/4693b92f-ebe7-4f1a-8636-f9cb9012de65.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/bfde8ea5-d8ba-4438-8ba5-f8f8e5dce79a.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/1c79ebe5-e78b-450e-803e-ba18f957b721.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/2c7d9d61-7d5c-4c8c-913a-1f02ba77beac.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/cea254d3-6115-45a2-80ad-1063bf6fc284.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/0eb6ebf5-c253-4c08-bc08-6ed98a589d5f.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/4089368a-04e6-4d50-b790-2fefac7aeceb.jpg"
+    ],
+    "title": "[실시간 항공] ♥LA더보기♥ 미서부 2대도시+4대캐년 6박8일",
+    "price": 3490000,
+    "price_k": 3189000,
+    "price_b": 500000,
+    "category": [
+        "해외여행",
+        "미주\/캐나다\/중남미",
+        "미서부"
+    ],
+    "transportation": [
+        "[에어프레미아 항공] 하이브리드 항공사 국적기 LA직항 : BOEING 787-9 드림라이너 탑승",
+        "아시아나항공 직항  : 일정 종료 후  리턴연장 가능합니다.  (예약시 문의\/추가금액별도)"
+    ],
+    "meal": [],
+    "tourism": [
+        "그랜드 캐니언 국립공원 : 유네스코 세계문화유산으로 선정된 세계 최고의 국립공원",
+        "브라이스 캐니언 국립공원 : 보는 위치에 따라 색을 바꾸는 수많은 첨탑의 협곡",
+        "자이언캐년 국립공원 : 아래에서 위로 올려다보며 감상하는 독특한 자이언 캐년",
+        "글랜캐년 : 파웰호수와 어우러진 캐년",
+        "로스앤젤레스 : 천사들의 도시 로스앤젤레스 LA",
+        "라스베가스 : 인간이 창조한 세계 최대의 엔터테인먼트 도시, 라스베가스"
+    ],
+    "stay": [
+        "골든너겟 호텔 :",
+        "옥스포드 호텔  또는 동급  : 옥스포드 호텔  또는 동급",
+        "룩소 호텔 또는 동급 : Luxor Hotel or same class",
+        "퀄리티 인 캐납 호텔 또는 햄튼 인 페이지 또는 동급 : QUALITY INN KANAB OR HAMPTON INN PAGE SAME CLASS",
+        "트레저 아일랜드 또는 동급 : 라스베이거스 스트립에 위치한 트레저 아일랜드 호텔"
+    ],
+    "insurance": [
+        "해외 여행자보험(최대1억원\/KB손해보험)\n(단, 만 80세 이상은 보혐 가입 불가능)"
+    ],
+    "included_text": [
+        "[왕복항공권]실시간항공",
+        "[유류할증료]매달 변동\/ 발권되는 시점의 유류할증료 적용으로 상품가 증감될 수 있음",
+        "[인천공항세]",
+        "[일정표상의 숙박]",
+        "[일정표상의 식사]",
+        "[여행자 보험]1억원 \/ *여행기간동안만 적용\/연령별 차등적용, *11개월 이하, 81세 이상: 보험가입 제외, *1세~14세,70세~80세]질병사망 보험금 지급불가,  ※여행지에서 상해 또는 사고를 당했을 경",
+        "[전용차량]인원별 차량 -~10명 : 15인승 밴 \/ -13명~19명 : 중형 또는 인원별 밴 (행사별로 인원을 나누는 경우) \/ -20명~54명 : 대형버스",
+        "[TAX]",
+        "[제세공과금]"
+    ],
+    "excluded_text": [
+        "[왕복항공권]실시간항공",
+        "[유류할증료]매달 변동\/ 발권되는 시점의 유류할증료 적용으로 상품가 증감될 수 있음",
+        "[인천공항세]",
+        "[일정표상의 숙박]",
+        "[일정표상의 식사]",
+        "[여행자 보험]1억원 \/ *여행기간동안만 적용\/연령별 차등적용, *11개월 이하, 81세 이상: 보험가입 제외, *1세~14세,70세~80세]질병사망 보험금 지급불가,  ※여행지에서 상해 또는 사고를 당했을 경",
+        "[전용차량]인원별 차량 -~10명 : 15인승 밴 \/ -13명~19명 : 중형 또는 인원별 밴 (행사별로 인원을 나누는 경우) \/ -20명~54명 : 대형버스",
+        "[TAX]",
+        "[제세공과금]"
+    ],
+    "etcTour": [
+        {
+            "_id": "682e8c3ea34dcba21d387242",
+            "title": "유니버셜스튜디오",
+            "description": "영화속의 감동! 테마파크, 영화 셋트장, 어트랙션 이용",
+            "info_list": [
+                {
+                    "_id": "682e8c3ea34dcba21d387243",
+                    "label": "요금",
+                    "value": "성인 : 185USD \/  아동 : 185USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8c3ea34dcba21d387244",
+                    "label": "소요시간",
+                    "value": "약 4시간"
+                },
+                {
+                    "_id": "682e8c3ea34dcba21d387245",
+                    "label": "대체일정",
+                    "value": "유니버셜 부근 시티워크(쇼핑거리)에서 자유시간 (가이드 비동반)"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/a6e32b36-a725-4719-aaaf-f5c4c4c5e56c.jpg"
+        },
+        {
+            "_id": "682e8c3ea34dcba21d387246",
+            "title": "로스앤젤레스 시내투어",
+            "description": "로스앤젤레스 시내투어  <US$250\/1인 → 2인이상>, <US$129\/1인 → 4인이상>",
+            "info_list": [
+                {
+                    "_id": "682e8c3ea34dcba21d387247",
+                    "label": "요금",
+                    "value": "성인 : 250USD \/  아동 : 250USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8c3ea34dcba21d387248",
+                    "label": "소요시간",
+                    "value": ""
+                },
+                {
+                    "_id": "682e8c3ea34dcba21d387249",
+                    "label": "대체일정",
+                    "value": "헐리우드에서 자유시간"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/adcd83a6-1490-4af0-8ade-7ce538ec712a.jpg"
+        },
+        {
+            "_id": "682e8c3ea34dcba21d38724a",
+            "title": "라스베가스 쇼 <$190 ~ $250 \/1인>",
+            "description": "라스베이거스 쇼 [다양한 쇼를 즐겨보세요]",
+            "info_list": [
+                {
+                    "_id": "682e8c3ea34dcba21d38724b",
+                    "label": "요금",
+                    "value": "성인 : 190USD \/  아동 : 190USD \/  유아 : 190USD"
+                },
+                {
+                    "_id": "682e8c3ea34dcba21d38724c",
+                    "label": "소요시간",
+                    "value": "약 2시간"
+                },
+                {
+                    "_id": "682e8c3ea34dcba21d38724d",
+                    "label": "대체일정",
+                    "value": "라스베가스 호텔에서 개인 시간 및 휴식"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/f10dd09a-b999-40b3-9045-79b507e73425.jpg"
+        },
+        {
+            "_id": "682e8c3ea34dcba21d38724e",
+            "title": "페이지 경비행기 투어",
+            "description": "페이지 경비행기 투어",
+            "info_list": [
+                {
+                    "_id": "682e8c3ea34dcba21d38724f",
+                    "label": "요금",
+                    "value": "성인 : 185USD \/  아동 : 185USD \/  유아 : 170USD"
+                },
+                {
+                    "_id": "682e8c3ea34dcba21d387250",
+                    "label": "소요시간",
+                    "value": "약 45분"
+                },
+                {
+                    "_id": "682e8c3ea34dcba21d387251",
+                    "label": "대체일정",
+                    "value": "경비행기장 주변에서 자유시간"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/94723450-6bc5-4d1e-96db-d72cffa8f04e.jpg"
+        },
+        {
+            "_id": "682e8c3ea34dcba21d387252",
+            "title": "라스베가스 쇼 <$190 ~ $250 \/1인>",
+            "description": "라스베이거스 쇼 [다양한 쇼를 즐겨보세요]",
+            "info_list": [
+                {
+                    "_id": "682e8c3ea34dcba21d387253",
+                    "label": "요금",
+                    "value": "성인 : 190USD \/  아동 : 190USD \/  유아 : 190USD"
+                },
+                {
+                    "_id": "682e8c3ea34dcba21d387254",
+                    "label": "소요시간",
+                    "value": "약 2시간"
+                },
+                {
+                    "_id": "682e8c3ea34dcba21d387255",
+                    "label": "대체일정",
+                    "value": "라스베가스 호텔에서 개인 시간 및 휴식"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/7bb3c166-6920-4697-837d-d0216f450f51.jpg"
+        },
+        {
+            "_id": "682e8c3ea34dcba21d387256",
+            "title": "원주민 가이드와 함께하는 앤텔로프캐년",
+            "description": "원주민 가이드와 함께하는 앤텔로프캐년",
+            "info_list": [
+                {
+                    "_id": "682e8c3ea34dcba21d387257",
+                    "label": "요금",
+                    "value": "성인 : 80USD \/  아동 : 80USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8c3ea34dcba21d387258",
+                    "label": "소요시간",
+                    "value": "약 1시간"
+                },
+                {
+                    "_id": "682e8c3ea34dcba21d387259",
+                    "label": "대체일정",
+                    "value": "근처에서의 자유시간"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/7153c8c1-6589-4237-8266-91c3759001a8.jpg"
+        },
+        {
+            "_id": "682e8c3ea34dcba21d38725a",
+            "title": "홀슈스밴드",
+            "description": "콜로라도 강을 휘감고 흐르는 말 편자 모양의 협곡",
+            "info_list": [
+                {
+                    "_id": "682e8c3ea34dcba21d38725b",
+                    "label": "요금",
+                    "value": "성인 : 30USD \/  아동 : 30USD \/  유아 : 30USD"
+                },
+                {
+                    "_id": "682e8c3ea34dcba21d38725c",
+                    "label": "소요시간",
+                    "value": "약 30분"
+                },
+                {
+                    "_id": "682e8c3ea34dcba21d38725d",
+                    "label": "대체일정",
+                    "value": "주변 월마트에서 자유시간"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/a7eee354-42b3-4fc8-a78d-3a2dd3c16605.jpg"
+        },
+        {
+            "_id": "682e8c3ea34dcba21d38725e",
+            "title": "그랜드캐년 경비행기",
+            "description": "경비행기를 타고 광활한 그랜드캐년을 스릴있게 즐겨보세요",
+            "info_list": [
+                {
+                    "_id": "682e8c3ea34dcba21d38725f",
+                    "label": "요금",
+                    "value": "성인 : 200USD \/  아동 : 200USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8c3ea34dcba21d387260",
+                    "label": "소요시간",
+                    "value": "약 40분"
+                },
+                {
+                    "_id": "682e8c3ea34dcba21d387261",
+                    "label": "대체일정",
+                    "value": "기념품샵에서 자유시간 (가이드 비동반)"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/b00df1e4-fecb-4741-80d7-274ba75d7bf0.jpg"
+        }
+    ],
+    "description_images": [
+        "https:\/\/tourdbzone.b-cdn.net\/description\/ca6d0956-a7ec-4789-b558-a10a0809dbba.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/73eeb922-77f9-4f3e-9748-52cfa12c84ac.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/4981eea2-7a8f-4df5-a382-b113e544c8b5.jpg"
+    ],
+    "featured": false
+}

@@ -1,0 +1,132 @@
+{
+    "_id": "67fb71b802b6bca449671f2d",
+    "imgs": [
+        "https:\/\/tourdbzone.b-cdn.net\/product\/2d189f1d-5ca6-4250-aa1a-29a5c590c2f7.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/21cb7189-d92c-45c8-a141-405986f4f76f.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/30b1ee48-de1e-42db-af1d-51efec5e1676.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/6ef95dee-26d2-4f7a-a1a9-2e43649bd871.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/2859b87d-a42d-47f1-88e8-c895c383814b.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/e8080bec-4e98-4ab9-b0ab-cc6cfd117009.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/b72fd3ba-13df-45c9-9689-7a7d4f6b387d.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/66643834-812a-49d5-a91e-9855f38cefdf.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/7e8c79d9-f5f3-4c81-9953-2860221a4a1b.jpg"
+    ],
+    "title": "[파리+바르셀로나 8일] #반자유 #공항픽업 #가이드투어",
+    "price": 2740000,
+    "price_k": 2490000,
+    "price_b": 0,
+    "category": [
+        "자유여행",
+        "유럽",
+        "프랑스"
+    ],
+    "transportation": [
+        "🛫 대한항공 or 아시아나 : 실시간 항공 예약으로 기본운임 마감시 변동될수 있으며, 리턴 변경 및 추가 가능 합니다."
+    ],
+    "meal": [],
+    "tourism": [
+        "🎨 루브르 박물관 반일투어 : 38만 점의 작품들을 가이드의 역사속 숨은 이야기와 주요 작품에 대한 설명을 들을 수 있는 투어",
+        "🎨 가우디 투어  : 스페인의 거장 '가우디' 의 숨결을  느껴볼 수 있는 투어",
+        "🚢 파리 세느강유람선 : 파리여행의 필수! 세느강 유람선 티켓으로 낭만의 여행을 즐겨 보세요."
+    ],
+    "stay": [
+        "🏰 준특급(일급), 준급호텔 : 전 일정 시내중심, 조식 포함, 가성비 좋은 호텔로 진행 됩니다."
+    ],
+    "insurance": [
+        "해외 여행자보험(최대1억원\/kb손해보험)"
+    ],
+    "included_text": [
+        "[왕복항공권] 왕복 국제선 항공권 및 텍스",
+        "[일정표상의 숙박] 전 일정 시내중심 준급호텔 숙박",
+        "[일정표상의 식사] 전 일정 호텔 조식 서비스",
+        "[공항\/숙소 픽업] 파리 공항 - 호텔 전용차량 픽업 서비스(편도,1회)",
+        "[중간구간 교통] 파리-바르셀로나 구간 항공권",
+        "[자유일정 시 가이드 서비스] 바르셀로나 가우디투어(오전), 파리 루브르 박물관 투어(반일)",
+        "[기타 관광 비용] 파리 세느강유람선 티켓, 각종 할인쿠폰",
+        "[여행자 보험]"
+    ],
+    "excluded_text": [
+        "[왕복항공권] 왕복 국제선 항공권 및 텍스",
+        "[일정표상의 숙박] 전 일정 시내중심 준급호텔 숙박",
+        "[일정표상의 식사] 전 일정 호텔 조식 서비스",
+        "[공항\/숙소 픽업] 파리 공항 - 호텔 전용차량 픽업 서비스(편도,1회)",
+        "[중간구간 교통] 파리-바르셀로나 구간 항공권",
+        "[자유일정 시 가이드 서비스] 바르셀로나 가우디투어(오전), 파리 루브르 박물관 투어(반일)",
+        "[기타 관광 비용] 파리 세느강유람선 티켓, 각종 할인쿠폰",
+        "[여행자 보험]"
+    ],
+    "etcTour": [
+        {
+            "_id": "682e8ba1a34dcba21d383d56",
+            "title": "파리시내 오전 반일투어",
+            "description": "한국인 전문 가이드와함께하는 파리시내투어",
+            "info_list": [
+                {
+                    "_id": "682e8ba1a34dcba21d383d57",
+                    "label": "요금",
+                    "value": "성인 : 45,000KRW \/  아동 : 45,000KRW \/  유아 : 0KRW"
+                },
+                {
+                    "_id": "682e8ba1a34dcba21d383d58",
+                    "label": "소요시간",
+                    "value": "약 3시간"
+                },
+                {
+                    "_id": "682e8ba1a34dcba21d383d59",
+                    "label": "대체일정",
+                    "value": "*해당투어는 현지에서 결정하는 선택관광이 아니며, 여행 출발 전 예약시 투어 추가 원하시는 분에 한해 안내 됩니다"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/54f38b65-b6fd-400a-9d59-182ce586d8a2.jpg"
+        },
+        {
+            "_id": "682e8ba1a34dcba21d383d5a",
+            "title": "몽마르트 오후 반일투어",
+            "description": "파리 최고의 전망 몽마르뜨 언덕에서 가이드와 함께 구석구석둘러보는 알찬투어",
+            "info_list": [
+                {
+                    "_id": "682e8ba1a34dcba21d383d5b",
+                    "label": "요금",
+                    "value": "성인 : 40,000KRW \/  아동 : 40,000KRW \/  유아 : 0KRW"
+                },
+                {
+                    "_id": "682e8ba1a34dcba21d383d5c",
+                    "label": "소요시간",
+                    "value": "약 3시간"
+                },
+                {
+                    "_id": "682e8ba1a34dcba21d383d5d",
+                    "label": "대체일정",
+                    "value": "*해당투어는 현지에서 결정하는 선택관광이 아니며, 여행 출발 전 예약시 투어 추가 원하시는 분에 한해 안내 됩니다"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/fd1631be-fcd2-4555-8780-3a35715cdef1.jpg"
+        },
+        {
+            "_id": "682e8ba1a34dcba21d383d5e",
+            "title": "오르세 미술관 오전 반일투어",
+            "description": "모네(Monet), 반고흐(Van Gogh)등 19세기를 대표하는 미술품들을 둘러봅니다.",
+            "info_list": [
+                {
+                    "_id": "682e8ba1a34dcba21d383d5f",
+                    "label": "요금",
+                    "value": "성인 : 60,000KRW \/  아동 : 65,000KRW \/  유아 : 0KRW"
+                },
+                {
+                    "_id": "682e8ba1a34dcba21d383d60",
+                    "label": "소요시간",
+                    "value": "약 3시간"
+                },
+                {
+                    "_id": "682e8ba1a34dcba21d383d61",
+                    "label": "대체일정",
+                    "value": "*해당투어는 현지에서 결정하는 선택관광이 아니며, 여행 출발 전 예약시 투어 추가 원하시는 분에 한해 안내 됩니다"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/b72483c3-6890-4c1f-a22a-445243d86141.jpg"
+        }
+    ],
+    "description_images": [],
+    "featured": false,
+    "tourReviews": []
+}

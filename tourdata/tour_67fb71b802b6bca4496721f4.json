@@ -1,0 +1,233 @@
+{
+    "tourReviews": [],
+    "_id": "67fb71b802b6bca4496721f4",
+    "imgs": [
+        "https:\/\/tourdbzone.b-cdn.net\/product\/503c4fbe-0bde-4a5c-897c-2a7609f7fe84.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/d04b321e-5a35-456c-a6be-00c0f1b13c58.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/8368edea-9058-4e61-8a8e-d829075cb5f6.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/bcebea3b-b14c-4ee8-8bb5-f455eaebe44d.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/ab02afae-c6d2-48d3-ad7b-a32d3cc6da63.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/cbf96ea9-2562-4341-963b-5e1320e1e6fb.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/fb40b8da-2545-433e-b8a1-07a41abd850a.jpg"
+    ],
+    "title": "●출발확정●[동유럽 짝꿍 발칸] 동유럽4국(오\/헝\/체\/독)+발칸2국(크\/슬) 9일 #프라하야경투어 #잘츠캄머굿",
+    "price": 3499000,
+    "price_k": 3499000,
+    "price_b": 0,
+    "category": [
+        "해외여행",
+        "유럽\/아프리카",
+        "동유럽"
+    ],
+    "transportation": [
+        "아시아나항공 : 마일리지: 약 50~80% 적립(좌석에 따라 상이)\/ 좌석 배정은 항공사의 고유권한으로, 일행과 좌석이 분리 될수 있습니다 (항공 좌석지정은 여행사 권한없음)\/\/출발 1~3일 전 예약 번호를 안내드리며, 출발 48시간전부터 웹 체크인을 통해 일부 좌석 지정이 가능(전세기 제외)합니다. 진행하기 어려우신분들은 출국 당일날 공항 카운터에서 배정 부탁드립니다"
+    ],
+    "meal": [
+        "6대특식 : 보헤미안립스, 스비치코바, 호이리게, 슈니첼, 송어구이, 굴라쉬"
+    ],
+    "tourism": [
+        "플리트비체 국립공원 : 유네스코 세계문화유산으로 등록된 크로아티아의 국립공원",
+        "프라하 야간투어 : 낮처럼 아름다운 프라하의 밤! 까를교. 빛과 성의 어우러짐이 아름다운 프라하성과 구시가지의 야경을 감상할 수 있습니다.",
+        "쉔부른 궁전 : 합스부르크 왕가의 여름별궁 쉔부른 궁전",
+        "미라벨 정원 : 사운드 오브 뮤직'에서 <도레미송>을 불렀던 곳"
+    ],
+    "stay": [
+        "전 일정 1-2급 호텔(3-4성급) 숙박  : 2인 1실 숙박 \/ 3인 여행 시 엑스트라 베드 제공 또는 룸조인 , 싱글룸 사용 가능"
+    ],
+    "insurance": [
+        "해외 여행자보험(최대1억원\/ KB손해보험)"
+    ],
+    "included_text": [
+        "[왕복항공권] 아시아나항공  (마일리지 약 80% 적립가능)",
+        "[TAX]",
+        "[제세공과금]",
+        "[유류할증료] 유류할증료는 매달 변동가격이 적용되므로 변경 될 수 있습니다.",
+        "[일정표상의 숙박] 1~2급 호텔 숙박 (2인 1실 기준)",
+        "[일정표상의 식사] 6대특식 포함 - 호이리게, 스비치코바, 슈니첼, 굴라쉬, 보헤미안립스, 송어구이",
+        "[일정표상의 관광지 입장료]",
+        "[여행자 보험] 1억원(KB손해보험가입) \/ *여행기간동안만 적용\/연령별 차등적용, *11개월 이하, 81세 이상, 외국인: 보험가입 제외",
+        "[전용차량] 45인승 대형버스"
+    ],
+    "excluded_text": [
+        "[왕복항공권] 아시아나항공  (마일리지 약 80% 적립가능)",
+        "[TAX]",
+        "[제세공과금]",
+        "[유류할증료] 유류할증료는 매달 변동가격이 적용되므로 변경 될 수 있습니다.",
+        "[일정표상의 숙박] 1~2급 호텔 숙박 (2인 1실 기준)",
+        "[일정표상의 식사] 6대특식 포함 - 호이리게, 스비치코바, 슈니첼, 굴라쉬, 보헤미안립스, 송어구이",
+        "[일정표상의 관광지 입장료]",
+        "[여행자 보험] 1억원(KB손해보험가입) \/ *여행기간동안만 적용\/연령별 차등적용, *11개월 이하, 81세 이상, 외국인: 보험가입 제외",
+        "[전용차량] 45인승 대형버스"
+    ],
+    "etcTour": [
+        {
+            "_id": "682e8c2ba34dcba21d386b06",
+            "title": "프라하 트램 시티투어 +카를교탑 (내부)",
+            "description": "프라하의 골목 골목을 지나는 아기자기한 트램을 탑승하여 가이드의 설명과 함께 숨은 명소를 찾아보면서 화약탑 전망대에 올라 프라하의 경치를 감상합니다.",
+            "info_list": [
+                {
+                    "_id": "682e8c2ba34dcba21d386b07",
+                    "label": "요금",
+                    "value": "성인 : 50유로 \/  아동 : 50유로 \/  유아 : 0유로"
+                },
+                {
+                    "_id": "682e8c2ba34dcba21d386b08",
+                    "label": "소요시간",
+                    "value": "약 1시간 30분 소요"
+                },
+                {
+                    "_id": "682e8c2ba34dcba21d386b09",
+                    "label": "대체일정",
+                    "value": "인솔자와 함께 구시가지 광장으로 도보이동 후 개별 자유시간을 갖습니다. (가이드 미동행)"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/c39d34ad-cb4a-4d89-a684-acfb86eeb77d.jpg"
+        },
+        {
+            "_id": "682e8c2ba34dcba21d386b0a",
+            "title": "벨베데레 궁전 미술관",
+            "description": "<키스>로 유명한 화가 클림트와 그의 제자 에곤쉴레의 작품 등을 가이드의 회화설명과 함께 내부 관람합니다.",
+            "info_list": [
+                {
+                    "_id": "682e8c2ba34dcba21d386b0b",
+                    "label": "요금",
+                    "value": "성인 : 50유로 \/  아동 : 50유로 \/  유아 : 0유로"
+                },
+                {
+                    "_id": "682e8c2ba34dcba21d386b0c",
+                    "label": "소요시간",
+                    "value": "약 1시간 소요"
+                },
+                {
+                    "_id": "682e8c2ba34dcba21d386b0d",
+                    "label": "대체일정",
+                    "value": "근처에서 개별 자유시간을 갖습니다. (가이드\/인솔자 미동행)"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/96ab3c4b-d760-4f3e-bcc9-21c0664edd3b.jpg"
+        },
+        {
+            "_id": "682e8c2ba34dcba21d386b0e",
+            "title": "부다페스트 유람선 투어",
+            "description": "유람선을 탑승하여 세계 최고의 부다페스트 다뉴브 야경을 감상합니다.",
+            "info_list": [
+                {
+                    "_id": "682e8c2ba34dcba21d386b0f",
+                    "label": "요금",
+                    "value": "성인 : 70유로 \/  아동 : 70유로 \/  유아 : 0유로"
+                },
+                {
+                    "_id": "682e8c2ba34dcba21d386b10",
+                    "label": "소요시간",
+                    "value": "약 1시간 소요"
+                },
+                {
+                    "_id": "682e8c2ba34dcba21d386b11",
+                    "label": "대체일정",
+                    "value": "선착장 근처에서 개별 자유시간을 갖습니다. (가이드\/인솔자 미동행)"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/f2afb12b-75bc-49f7-b5f3-6ed9bfe3fcbf.jpg"
+        },
+        {
+            "_id": "682e8c2ba34dcba21d386b12",
+            "title": "링스트라세(환상도로) 워킹투어+카페체험",
+            "description": "비엔나의 고풍스런 건축물이 즐비한 도로 링스트라세를 가이드의 설명과 함께 도보로 둘러보면서 비엔나의 카페를 즐길 수 있습니다.",
+            "info_list": [
+                {
+                    "_id": "682e8c2ba34dcba21d386b13",
+                    "label": "요금",
+                    "value": "성인 : 40유로 \/  아동 : 40유로 \/  유아 : 0유로"
+                },
+                {
+                    "_id": "682e8c2ba34dcba21d386b14",
+                    "label": "소요시간",
+                    "value": "약 1시간 30분 소요"
+                },
+                {
+                    "_id": "682e8c2ba34dcba21d386b15",
+                    "label": "대체일정",
+                    "value": "대성당 근처에서 개별 자유시간을 갖습니다. (가이드\/인솔자 미동행)"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/d828cb1b-3f25-46ab-aafe-a1970002b435.jpg"
+        },
+        {
+            "_id": "682e8c2ba34dcba21d386b16",
+            "title": "블레드 호수 나룻배+블레드 성 내부 관광",
+            "description": "플레트나라고 불리는 블레드 호수의 전통 나룻배를 타고 블레드 섬을 관광하며, 호숫가 언덕에 자리잡은 블레드 옛성 내부를 관람합니다.",
+            "info_list": [
+                {
+                    "_id": "682e8c2ba34dcba21d386b17",
+                    "label": "요금",
+                    "value": "성인 : 80유로 \/  아동 : 80유로 \/  유아 : 0유로"
+                },
+                {
+                    "_id": "682e8c2ba34dcba21d386b18",
+                    "label": "소요시간",
+                    "value": "약 2~3시간 소요"
+                },
+                {
+                    "_id": "682e8c2ba34dcba21d386b19",
+                    "label": "대체일정",
+                    "value": "블레드 호수 인근에서 자유시간 (인솔자\/가이드 미동행)"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/656e6560-be26-4bc8-97cc-6ed274315edf.jpg"
+        },
+        {
+            "_id": "682e8c2ba34dcba21d386b1a",
+            "title": "호엔잘츠부르크성 후니쿨라 및 성 내부",
+            "description": "호엔잘츠부르크성 후니쿨라 및 성 내부 관광",
+            "info_list": [
+                {
+                    "_id": "682e8c2ba34dcba21d386b1b",
+                    "label": "요금",
+                    "value": "성인 : 40유로 \/  아동 : 40유로 \/  유아 : 0유로"
+                },
+                {
+                    "_id": "682e8c2ba34dcba21d386b1c",
+                    "label": "소요시간",
+                    "value": "약 1시간 소요"
+                },
+                {
+                    "_id": "682e8c2ba34dcba21d386b1d",
+                    "label": "대체일정",
+                    "value": "근처에서 개별 자유시간을 갖습니다. (가이드\/인솔자 미동행)"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/aa7e877e-4797-4b1b-a851-906296e1ff21.jpg"
+        },
+        {
+            "_id": "682e8c2ba34dcba21d386b1e",
+            "title": "잘츠캄머굿 유람선+전망대",
+            "description": "잘츠캄머굿 유람선+전망대",
+            "info_list": [
+                {
+                    "_id": "682e8c2ba34dcba21d386b1f",
+                    "label": "요금",
+                    "value": "성인 : 100유로 \/  아동 : 100유로 \/  유아 : 0유로"
+                },
+                {
+                    "_id": "682e8c2ba34dcba21d386b20",
+                    "label": "소요시간",
+                    "value": "약 2~3시간 소요"
+                },
+                {
+                    "_id": "682e8c2ba34dcba21d386b21",
+                    "label": "대체일정",
+                    "value": "근처에서 개별 자유시간을 갖습니다. (가이드\/인솔자 미동행)"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/6ea2d80b-355b-4f4b-826f-38ffacaaffd7.jpg"
+        }
+    ],
+    "description_images": [
+        "https:\/\/tourdbzone.b-cdn.net\/description\/1d47986a-0c1c-4117-9962-a2cfcc4f77a7.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/565fab5c-e367-44a8-bb13-02ebd60ba3c3.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/a29631ec-15a9-46ca-b59e-d8e3d81dc30b.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/5a90138b-f7c1-4d6e-b8c4-38e8f59ccbdb.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/2fa7042a-6062-4483-aa9a-6bb364c3800f.jpg"
+    ],
+    "featured": false
+}

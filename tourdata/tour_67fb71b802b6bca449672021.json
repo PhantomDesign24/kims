@@ -1,0 +1,60 @@
+{
+    "tourReviews": [],
+    "_id": "67fb71b802b6bca449672021",
+    "imgs": [
+        "https:\/\/tourdbzone.b-cdn.net\/product\/28ba779b-0e25-4cdb-85a5-f043a9b8a7f0.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/e008a0e7-ad45-4f64-bb4d-d3053229c93a.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/1c6e65f2-feb0-454e-8a18-cb30aa936ba4.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/1dcf57dd-1bde-45a9-a65c-4933a34562f3.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/7dd7f924-66f6-4c5c-95e1-c3c14ac8bebb.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/1d591ee9-6fa6-4537-99f9-d4e5dce3fc73.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/5719e273-6bae-4e37-8708-4a2daa6bcf2b.jpg"
+    ],
+    "title": "[사이판 GOLF] #레이트체크아웃 #코랄 오션 골프&리조트 5일 #54홀",
+    "price": 2049000,
+    "price_k": 2049000,
+    "price_b": 200000,
+    "category": [
+        "골프여행",
+        "인천 출발",
+        "사이판"
+    ],
+    "transportation": [],
+    "meal": [],
+    "tourism": [],
+    "stay": [
+        "코랄오션리조트 : 코랄오션 골프앤 리조트는 골프장을 보유하고 있는 깔끔하고 이쁜 리조트입니다."
+    ],
+    "insurance": [
+        "해외 여행자보험(최대1억원\/KB손해보험)"
+    ],
+    "included_text": [
+        "[왕복항공권]",
+        "[TAX]",
+        "[유류할증료] ※실제 발권일에 따라 변동될 수 있으며 추가 결제 요청 드릴 수 있습니다.",
+        "[일정표상의 숙박] 코랄 오션 리조트 3박 (2인 1실)",
+        "[조식] 리조트식",
+        "[석식] 리조트식",
+        "[그린피]",
+        "[전동카트] 2인 1카트",
+        "[여행자 보험] KB손해보험"
+    ],
+    "excluded_text": [
+        "[왕복항공권]",
+        "[TAX]",
+        "[유류할증료] ※실제 발권일에 따라 변동될 수 있으며 추가 결제 요청 드릴 수 있습니다.",
+        "[일정표상의 숙박] 코랄 오션 리조트 3박 (2인 1실)",
+        "[조식] 리조트식",
+        "[석식] 리조트식",
+        "[그린피]",
+        "[전동카트] 2인 1카트",
+        "[여행자 보험] KB손해보험"
+    ],
+    "etcTour": [],
+    "description_images": [
+        "https:\/\/tourdbzone.b-cdn.net\/description\/2ba59e8e-14bd-4f8f-8309-21cdb0975c60.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/ce7c316a-a72c-4b11-8e9e-f0ec28ddceeb.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/7cf89ced-0732-4a16-8025-2d26d9d901e6.jpg"
+    ],
+    "featured": false
+}

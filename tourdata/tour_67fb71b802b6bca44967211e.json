@@ -1,0 +1,54 @@
+{
+    "tourReviews": [],
+    "_id": "67fb71b802b6bca44967211e",
+    "imgs": [
+        "https:\/\/tourdbzone.b-cdn.net\/product\/5232a568-411b-4a64-bfb3-d7e3896203f1.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/0b474349-0a63-4164-aa43-03fbce3302af.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/9f4edff4-5355-45a0-9b5d-aff3a89aed9a.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/017e1c7d-6e75-44b1-8f6b-2e0f7813a962.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/23e35053-88cd-4636-8ea3-378ab8df9836.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/7632bdb6-0443-4b30-a529-650642f51e61.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/a93c2c5c-9e45-4623-99ba-407425730b33.jpg"
+    ],
+    "title": "[티웨이항공\/인천출발] 대만 1일자유일정+예스지+NO쇼핑+NO옵션 2박3일",
+    "price": 999000,
+    "price_k": 999000,
+    "price_b": 150000,
+    "category": [
+        "해외여행",
+        "대만\/홍콩\/마카오",
+        "대만 타이페이"
+    ],
+    "transportation": [],
+    "meal": [],
+    "tourism": [],
+    "stay": [
+        "시내 4성급 호텔 또는 동급 : 시내 4성급 호텔"
+    ],
+    "insurance": [
+        "해외 여행자보험(최대1억원\/KB손해보험)"
+    ],
+    "included_text": [
+        "[왕복항공권]",
+        "[TAX]공항세, 관광기금, 제세공과금, 유류할증료",
+        "[유류할증료]",
+        "[일정표상의 숙박]2인1실 기준",
+        "[일정표상의 식사]",
+        "[일정표상의 관광지 입장료]",
+        "[전용차량]",
+        "[여행자 보험]KB손해보험"
+    ],
+    "excluded_text": [
+        "[왕복항공권]",
+        "[TAX]공항세, 관광기금, 제세공과금, 유류할증료",
+        "[유류할증료]",
+        "[일정표상의 숙박]2인1실 기준",
+        "[일정표상의 식사]",
+        "[일정표상의 관광지 입장료]",
+        "[전용차량]",
+        "[여행자 보험]KB손해보험"
+    ],
+    "etcTour": [],
+    "description_images": [],
+    "featured": false
+}

@@ -1,0 +1,76 @@
+{
+    "tourReviews": [],
+    "_id": "67fb71b802b6bca4496720a6",
+    "imgs": [
+        "https:\/\/tourdbzone.b-cdn.net\/product\/032a2692-53d4-42bb-8373-31bb70fa5891.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/f890e4db-3c26-40a0-a92f-5ff0b1693a13.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/146662ed-9b36-42c0-a0a9-1863ff5741e5.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/d4c600cc-daaf-44dc-a8aa-314a1f09a514.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/ef064ff9-5f04-4609-832d-85fa12fcb08e.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/b4cefcfb-48f7-4564-b003-4ebc4f6167b7.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/4996efc9-6f11-4606-846d-8bc90a3d503e.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/158a4738-878c-4b5c-9716-c5c66cd1706b.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/15c1822d-7be0-4b13-a214-3162dd157026.jpg"
+    ],
+    "title": "[부산출발][온천1박\/실속] 삿포로\/오타루\/도야\/노보리베츠\/시코츠 4일",
+    "price": 1699000,
+    "price_k": 1699000,
+    "price_b": 150000,
+    "category": [
+        "지방출발",
+        "일본(부산출발)",
+        "대구출발",
+        "북해도"
+    ],
+    "transportation": [
+        "에어부산 : 김해국제공항 <-> 신치토세국제공항 에어부산 이용"
+    ],
+    "meal": [
+        "일정표를 참고해주세요. :"
+    ],
+    "tourism": [
+        "시코츠 호수 : 일본 최북단의 얼지 않는 호수",
+        "쇼와신잔 : 활화산의 신비로운 자연 현상을 마주할 수 있는 곳",
+        "사이로 전망대 : 도야 호수를 한 눈에 담을 수 있는 전망대",
+        "도야호수 유람선 탑승 (약50분) : 북해도 최대 규모의 도야 호수 유람",
+        "노보리베츠 지옥계곡 : 지옥을 연상 시키게 하는 지옥계곡",
+        "오도리 공원 : 눈축제로 유명한 북해도 최대의 시민공원",
+        "타키노레이엔 거대대불 및 모아이상 : 건축가 안도타타오가 설계한 타키노레이엔 거대한 대불&모아이상 관광",
+        "오타루 운하 : 오타루의 운치를 오롯이 느낄 수 있는 랜드마크",
+        "기타이치 가라스무라 : 일본 전통 유리 공예 공방으로 이루어진 거리",
+        "삿포로 시로이코이비토파크(무료존) : 유럽풍의 건물에 시로이코이비토의 생산 현장 견학과 나만의 과자 체험이 가능한 작은 테마파크",
+        "북해도 신궁 : 일본의 왕들을 모셔놓은 곳이다."
+    ],
+    "stay": [
+        "도야호 만세각 호텔 : 온천 이용 가능한 호텔 \/ 양실 또는 화실 기준"
+    ],
+    "insurance": [
+        "해외 여행자보험(최대1억원\/KB손해보험)"
+    ],
+    "included_text": [
+        "[왕복항공권]",
+        "[유류할증료]발권 시점 기준\/추후 변동 가능성 있음",
+        "[제세공과금]국내공항세, 현지공항세, 전쟁보험료, 관광진흥기금",
+        "[여행자 보험]최대 1억원 여행자보험\/KB손해보험",
+        "[일정표상의 식사]",
+        "[일정표상의 관광지 입장료]",
+        "[일정표상의 숙박]트윈(2인 1실 기준)"
+    ],
+    "excluded_text": [
+        "[왕복항공권]",
+        "[유류할증료]발권 시점 기준\/추후 변동 가능성 있음",
+        "[제세공과금]국내공항세, 현지공항세, 전쟁보험료, 관광진흥기금",
+        "[여행자 보험]최대 1억원 여행자보험\/KB손해보험",
+        "[일정표상의 식사]",
+        "[일정표상의 관광지 입장료]",
+        "[일정표상의 숙박]트윈(2인 1실 기준)"
+    ],
+    "etcTour": [],
+    "description_images": [
+        "https:\/\/tourdbzone.b-cdn.net\/description\/de38f4fb-6cd8-4f87-9886-450cf21ea655.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/1b7f71c7-21e3-4501-8116-1d52436eea93.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/c0a317ad-dba4-412f-a745-ac6ea690d5fa.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/9451e5df-bc4e-4ec3-a805-0e72a8a4de0e.jpg"
+    ],
+    "featured": false
+}

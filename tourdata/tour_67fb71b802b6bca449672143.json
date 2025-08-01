@@ -1,0 +1,74 @@
+{
+    "tourReviews": [],
+    "_id": "67fb71b802b6bca449672143",
+    "imgs": [
+        "https:\/\/tourdbzone.b-cdn.net\/product\/4d95d61d-de1a-4541-8727-a062ae8b4220.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/4eb549be-d74e-4a9b-870f-a46cc9e98649.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/49b6b23e-7cc0-4a19-8572-e9b35afdc2ba.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/1f4710a7-b332-4f55-868c-22b4cf6da111.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/e5b9feb3-7f87-4922-96b9-311fd0169f58.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/81e9baef-f741-4661-bd2c-a37a55376bd4.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/b3b19da1-245f-468e-9232-f4fe0f8f6673.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/e7d8b270-2c7f-4ab5-8dcd-cc4e4d970be2.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/7068e100-58cf-477a-8f21-d470aaa7204e.jpg"
+    ],
+    "title": "[대마도2일] #이즈하라#선박랜덤탑승#부산출발#갓성비",
+    "price": 299000,
+    "price_k": 299000,
+    "price_b": 80000,
+    "category": [
+        "해외여행",
+        "일본",
+        "대마도"
+    ],
+    "transportation": [
+        "씨플라워호 : 부산 <-> 대마도 (씨플라워호 이용)"
+    ],
+    "meal": [],
+    "tourism": [
+        "금석성 : 가네이시성(금석성)",
+        "덕혜옹주결혼 봉축기념비 : 덕혜옹주 결혼봉축기념비",
+        "만관교 : 쓰시마 남쪽 북쪽 섬을 연결하는 다리",
+        "미우다해수욕장 : 애매랄드 빛 바다",
+        "슈시강 편백나무길 : 히노끼와 스기목으로 만들어진 숲길",
+        "팔번궁 신사 : 대마도를 대표하는 신사",
+        "조선통신사 상륙기념비 : 조선통신사 상륙기념비",
+        "나카라이토스이기념관 : 춘향전‘ 및 다수의 한국 소설을 최초로 번역한 나카라이토스이기념관",
+        "대마도 사무라이거리 및 방화벽 : 대마도 막부시대의 무사 저택이 있던 사무라이거리 및 방화벽",
+        "한국전망대 : 대마도 최북단의 와니우라의 한국전망대"
+    ],
+    "stay": [
+        "대아호텔 또는 동급 : 호텔은 출발2~3일전 확정되며 최종안내문자를 통해 안내드립니다."
+    ],
+    "insurance": [
+        "해외 여행자보험(최대1억원\/KB손해보험)"
+    ],
+    "included_text": [
+        "[왕복 선박]일정표 상 왕복선박",
+        "[TAX]부두세&amp;유류세",
+        "[유류할증료]예약 당시 기준 유류할증료",
+        "[여행자 보험]KB손해보험(최대1억원)",
+        "[일정표상의 식사]일정표 상 기재된 식사",
+        "[일정표상의 숙박]2인실(화실\/양실 랜덤) 기준 ※3인실(화실)가능",
+        "[일정표상의 관광지 입장료]일정표 상 기재된 관광지 입장료",
+        "[전용차량]행사인원에 맞춰 배정"
+    ],
+    "excluded_text": [
+        "[왕복 선박]일정표 상 왕복선박",
+        "[TAX]부두세&amp;유류세",
+        "[유류할증료]예약 당시 기준 유류할증료",
+        "[여행자 보험]KB손해보험(최대1억원)",
+        "[일정표상의 식사]일정표 상 기재된 식사",
+        "[일정표상의 숙박]2인실(화실\/양실 랜덤) 기준 ※3인실(화실)가능",
+        "[일정표상의 관광지 입장료]일정표 상 기재된 관광지 입장료",
+        "[전용차량]행사인원에 맞춰 배정"
+    ],
+    "etcTour": [],
+    "description_images": [
+        "https:\/\/tourdbzone.b-cdn.net\/description\/c4faba9c-cad7-4451-a338-704e27cad36a.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/38d8577b-03c1-414f-8d25-35005c2fcd7f.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/23b80c25-04ed-483e-bbf9-34ea5af2102d.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/37fc6b3d-3e13-47df-af56-6c10b63d9674.jpg"
+    ],
+    "featured": false
+}

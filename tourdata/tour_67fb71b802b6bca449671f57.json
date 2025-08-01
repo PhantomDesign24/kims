@@ -1,0 +1,54 @@
+{
+    "tourReviews": [],
+    "_id": "67fb71b802b6bca449671f57",
+    "imgs": [
+        "https:\/\/tourdbzone.b-cdn.net\/product\/8c415f4a-0e4b-4254-8420-44dc386a07d4.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/cd539b78-6288-44ce-9913-3bb946b1f3a7.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/a649bcf8-6bfd-4124-971a-941948e7a8a9.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/bc543805-5069-40fb-938f-a2992541c307.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/1527960b-541d-4508-9784-b2a6130f4183.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/afb9d1f9-c1e2-457a-8b97-635fcb4e2c9c.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/b63199f8-b5ca-4b5c-8ca8-4c011a1ddcfb.jpg"
+    ],
+    "title": "[티웨이항공\/오후출발] 타이중 스플렌더 5성급 에어텔 3박4일(조식+여행자보험 포함)",
+    "price": 999000,
+    "price_k": 999000,
+    "price_b": 150000,
+    "category": [
+        "자유여행",
+        "대만\/홍콩\/마카오",
+        "타이중"
+    ],
+    "transportation": [],
+    "meal": [
+        "호텔조식 : 전 일정 호텔조식 포함"
+    ],
+    "tourism": [],
+    "stay": [
+        "스플렌더 호텔 타이중 : 번화한 상업지역에 위치한 호텔"
+    ],
+    "insurance": [
+        "해외 여행자보험(최대1억원\/KB손해보험)"
+    ],
+    "included_text": [
+        "[왕복항공권]인천-타이중 왕복 항공권",
+        "[TAX]인천공항세, 현지공항세, 관광기금, 제세공과금",
+        "[유류할증료]",
+        "[일정표상의 숙박]2인1실 기준",
+        "[조식]호텔 조식",
+        "[여행자 보험]"
+    ],
+    "excluded_text": [
+        "[왕복항공권]인천-타이중 왕복 항공권",
+        "[TAX]인천공항세, 현지공항세, 관광기금, 제세공과금",
+        "[유류할증료]",
+        "[일정표상의 숙박]2인1실 기준",
+        "[조식]호텔 조식",
+        "[여행자 보험]"
+    ],
+    "etcTour": [],
+    "description_images": [
+        "https:\/\/tourdbzone.b-cdn.net\/description\/7b955e91-58dd-441e-b232-2f1c7a9527fb.jpg"
+    ],
+    "featured": false
+}

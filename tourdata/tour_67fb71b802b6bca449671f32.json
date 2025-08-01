@@ -1,0 +1,178 @@
+{
+    "tourReviews": [],
+    "_id": "67fb71b802b6bca449671f32",
+    "imgs": [
+        "https:\/\/tourdbzone.b-cdn.net\/product\/a4a4c7dc-8a03-4e26-b022-2cc1a02fdd39.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/220d0a91-698d-4d02-9296-4306f0d8c1cf.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/734f513b-edf7-43f7-95c1-5ed57b5268a9.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/0a6b5921-0bd6-476d-af03-e86147176af7.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/bed85b4d-0c13-4c33-8c17-21e5fb572582.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/a2333cc4-8f1f-423d-bbc0-a05174c61a1c.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/bd36537c-96bc-464e-8cbd-3388134f8d1b.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/d01262fe-3d0d-415c-88fc-27bd09b279eb.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/16d3ca8b-6b7e-4817-9cd0-aa77a0275d86.jpg"
+    ],
+    "title": "[런던+파리 8일] #공항픽업#가이드투어#세느강유람선",
+    "price": 2890000,
+    "price_k": 1960000,
+    "price_b": 0,
+    "category": [
+        "자유여행",
+        "유럽",
+        "프랑스"
+    ],
+    "transportation": [
+        "🛫 대한항공 : 실시간 항공 예약으로 기본운임 마감시 변동될수 있으며, 리턴 변경 및 추가 가능 합니다."
+    ],
+    "meal": [],
+    "tourism": [
+        "🚩 런던 시내 전문 가이드투어 : 반나절 만에 런던의 핵심명소를 효율적으로 둘러보는 투어",
+        "🎨 루브르 박물관 반일투어 : 38만 점의 작품들을 가이드의 역사속 숨은 이야기와 주요 작품에 대한 설명을 들을 수 있는 투어",
+        "🚢 파리 세느강유람선 : 파리여행의 필수! 세느강 유람선 티켓으로 낭만의 여행을 즐겨 보세요."
+    ],
+    "stay": [
+        "🏰 준급호텔 : 전 일정 시내중심, 교통 편리한 위치의 호텔로 안내드립니다."
+    ],
+    "insurance": [
+        "해외 여행자보험(최대1억원\/KB손해보험)"
+    ],
+    "included_text": [
+        "[왕복항공권] 및 유류할증료, TAX",
+        "[일정표상의 숙박] 전 일정 시내중심 준급호텔 숙박",
+        "[일정표상의 식사] 전 일정 호텔 조식 서비스",
+        "[중간구간 교통] 런던-파리 이동 유로스타 티켓(2등석)",
+        "[공항\/숙소 픽업] 런던 공항 - 호텔 전용차량 픽업 서비스(편도,1회)",
+        "[자유일정 시 가이드 서비스] 런던 시내 전문 가이드투어(오전), 파리 루브르 박물관투어(반일)",
+        "[기타 관광 비용] 파리 세느강유람선 티켓, 파리 쇼핑 할인쿠폰",
+        "[여행자 보험]"
+    ],
+    "excluded_text": [
+        "[왕복항공권] 및 유류할증료, TAX",
+        "[일정표상의 숙박] 전 일정 시내중심 준급호텔 숙박",
+        "[일정표상의 식사] 전 일정 호텔 조식 서비스",
+        "[중간구간 교통] 런던-파리 이동 유로스타 티켓(2등석)",
+        "[공항\/숙소 픽업] 런던 공항 - 호텔 전용차량 픽업 서비스(편도,1회)",
+        "[자유일정 시 가이드 서비스] 런던 시내 전문 가이드투어(오전), 파리 루브르 박물관투어(반일)",
+        "[기타 관광 비용] 파리 세느강유람선 티켓, 파리 쇼핑 할인쿠폰",
+        "[여행자 보험]"
+    ],
+    "etcTour": [
+        {
+            "_id": "682e8ba1a34dcba21d383d2e",
+            "title": "베르사유 입장권 + 왕복 셔틀",
+            "description": "[바로입장] 베르사유 궁전 입장권+왕복 셔틀",
+            "info_list": [
+                {
+                    "_id": "682e8ba1a34dcba21d383d2f",
+                    "label": "요금",
+                    "value": "성인 : 130,000KRW \/  아동 : 0KRW \/  유아 : 0KRW"
+                },
+                {
+                    "_id": "682e8ba1a34dcba21d383d30",
+                    "label": "소요시간",
+                    "value": "총7시간"
+                },
+                {
+                    "_id": "682e8ba1a34dcba21d383d31",
+                    "label": "대체일정",
+                    "value": "*해당투어는 현지에서 결정하는 선택관광이 아니며, 여행 출발 전 예약시 투어 추가 원하시는 분에 한해 안내 됩니다"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/63ef22ca-282e-40fe-9fbf-ae54b584bc3c.jpg"
+        },
+        {
+            "_id": "682e8ba1a34dcba21d383d32",
+            "title": "파리시내 오전 반일투어",
+            "description": "한국인 전문 가이드와함께하는 파리시내투어",
+            "info_list": [
+                {
+                    "_id": "682e8ba1a34dcba21d383d33",
+                    "label": "요금",
+                    "value": "성인 : 45,000KRW \/  아동 : 45,000KRW \/  유아 : 0KRW"
+                },
+                {
+                    "_id": "682e8ba1a34dcba21d383d34",
+                    "label": "소요시간",
+                    "value": "약 3시간"
+                },
+                {
+                    "_id": "682e8ba1a34dcba21d383d35",
+                    "label": "대체일정",
+                    "value": "*해당투어는 현지에서 결정하는 선택관광이 아니며, 여행 출발 전 예약시 투어 추가 원하시는 분에 한해 안내 됩니다"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/b85216db-e153-4035-90fd-6e4460d9ca47.jpg"
+        },
+        {
+            "_id": "682e8ba1a34dcba21d383d36",
+            "title": "몽마르트 오후 반일투어",
+            "description": "파리 최고의 전망 몽마르뜨 언덕에서 가이드와 함께 구석구석둘러보는 알찬투어",
+            "info_list": [
+                {
+                    "_id": "682e8ba1a34dcba21d383d37",
+                    "label": "요금",
+                    "value": "성인 : 40,000KRW \/  아동 : 40,000KRW \/  유아 : 0KRW"
+                },
+                {
+                    "_id": "682e8ba1a34dcba21d383d38",
+                    "label": "소요시간",
+                    "value": "약 3시간"
+                },
+                {
+                    "_id": "682e8ba1a34dcba21d383d39",
+                    "label": "대체일정",
+                    "value": "*해당투어는 현지에서 결정하는 선택관광이 아니며, 여행 출발 전 예약시 투어 추가 원하시는 분에 한해 안내 됩니다"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/bfbf3e2f-7be1-4a4c-aa23-e138c7edbb48.jpg"
+        },
+        {
+            "_id": "682e8ba1a34dcba21d383d3a",
+            "title": "오르세 미술관 오전 반일투어",
+            "description": "모네(Monet), 반고흐(Van Gogh)등 19세기를 대표하는 미술품들을 둘러봅니다.",
+            "info_list": [
+                {
+                    "_id": "682e8ba1a34dcba21d383d3b",
+                    "label": "요금",
+                    "value": "성인 : 60,000KRW \/  아동 : 65,000KRW \/  유아 : 0KRW"
+                },
+                {
+                    "_id": "682e8ba1a34dcba21d383d3c",
+                    "label": "소요시간",
+                    "value": "약 3시간"
+                },
+                {
+                    "_id": "682e8ba1a34dcba21d383d3d",
+                    "label": "대체일정",
+                    "value": "*해당투어는 현지에서 결정하는 선택관광이 아니며, 여행 출발 전 예약시 투어 추가 원하시는 분에 한해 안내 됩니다"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/5b84ff04-9d5c-4f9b-8336-6eb65fb5931d.jpg"
+        },
+        {
+            "_id": "682e8ba1a34dcba21d383d3e",
+            "title": "해리포터 스튜디오 입장권(런던 출·도착 셔틀 포함)",
+            "description": "런던 여행시 빼놓을 수 없는 인기코스! 의 예약으로 해리포터 스튜디오 티켓과 셔틀버스까지 이용가능!",
+            "info_list": [
+                {
+                    "_id": "682e8ba1a34dcba21d383d3f",
+                    "label": "요금",
+                    "value": "성인 : 195,000KRW \/  아동 : 190,000KRW \/  유아 : 0KRW"
+                },
+                {
+                    "_id": "682e8ba1a34dcba21d383d40",
+                    "label": "소요시간",
+                    "value": ""
+                },
+                {
+                    "_id": "682e8ba1a34dcba21d383d41",
+                    "label": "대체일정",
+                    "value": "*해당투어는 현지에서 결정하는 선택관광이 아니며, 여행 출발 전 예약시 투어 추가 원하시는 분에 한해 안내 됩니다"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/434e4691-6474-46b0-ad96-9df4b4a0f1cd.jpg"
+        }
+    ],
+    "description_images": [],
+    "featured": false
+}

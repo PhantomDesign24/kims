@@ -1,0 +1,293 @@
+{
+    "tourReviews": [],
+    "_id": "67fb71b802b6bca4496721a7",
+    "imgs": [
+        "https:\/\/tourdbzone.b-cdn.net\/product\/07d97a5e-bdee-4209-b191-d870fa69862d.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/f14ad127-1ffc-4ded-9a96-ccf00dfdbe28.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/a1fdd795-63d9-48f2-a64c-c525e5eed942.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/71d03c10-b092-4b16-a6bd-92d32da36483.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/aa5931be-3a59-43eb-b6c6-e47b1eae75e4.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/2c47dc0a-dd5e-441a-b34a-8f26920388d9.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/8272977d-12a8-4662-9257-47963180d14c.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/54ac35a5-4cff-4634-a666-36afa173629c.jpg"
+    ],
+    "title": "[푸켓 패키지] 오션뷰UP 5성급 나마카 리조트 \/ 힐링마사지 \/ 나이트마켓 \/ 올드타운 관광 5일",
+    "price": 1369000,
+    "price_k": 1369000,
+    "price_b": 150000,
+    "category": [
+        "해외여행",
+        "동남아",
+        "푸켓"
+    ],
+    "transportation": [],
+    "meal": [],
+    "tourism": [
+        "산호섬 스피드보드 관광(편도 약 20분소요) : 마음까지 평온해지는 깨끗하고 예쁜 해변을 가진 섬에서 해양스포츠 옵션 및 자유시간",
+        "왓찰롱 사원 : 29개의 불교수도원중에 가장 크고 화려하고 중요한 사원",
+        "타이 전통 마사지 1시간 (소아제외) : 여행의 피로를 풀어주는 태국마사지",
+        "시암니라밋 쇼 : 태국의 역사와 문화를 한눈에 관람할 수 있는 대형 공연",
+        "올드타운 관광 : 알록달록 예쁜 건물들과 다양한 볼거리 가득",
+        "칠바 나이트마켓 : 푸켓타운의 야시장 칠바 나이트 마켓 (Chillva Night Market)"
+    ],
+    "stay": [
+        "나마카 리조트 : 아름다운 카말라비치에 위치한 초특급 리조트"
+    ],
+    "insurance": [
+        "해외 여행자보험(최대1억원\/KB손해보험)"
+    ],
+    "included_text": [
+        "[왕복항공권]인천공항-푸켓공항 직항이용",
+        "[TAX]",
+        "[유류할증료]발권 당일 유가와 환율에 따라 변동될 수 있습니다.",
+        "[일정표상의 숙박]",
+        "[일정표상의 식사]일정표에 표기된 식사만 포함",
+        "[일정표상의 관광지 입장료]",
+        "[여행자 보험]",
+        "[전용차량]행사인원에 따라 승용차, 승합차 또는 버스이용"
+    ],
+    "excluded_text": [
+        "[왕복항공권]인천공항-푸켓공항 직항이용",
+        "[TAX]",
+        "[유류할증료]발권 당일 유가와 환율에 따라 변동될 수 있습니다.",
+        "[일정표상의 숙박]",
+        "[일정표상의 식사]일정표에 표기된 식사만 포함",
+        "[일정표상의 관광지 입장료]",
+        "[여행자 보험]",
+        "[전용차량]행사인원에 따라 승용차, 승합차 또는 버스이용"
+    ],
+    "etcTour": [
+        {
+            "_id": "682e8bfba34dcba21d38568c",
+            "title": "라차섬일주관광",
+            "description": "스피드보트로 라차섬이동 섬일주+스노클링체험",
+            "info_list": [
+                {
+                    "_id": "682e8bfba34dcba21d38568d",
+                    "label": "요금",
+                    "value": "성인 : 180USD \/  아동 : 180USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8bfba34dcba21d38568e",
+                    "label": "소요시간",
+                    "value": "약 4시간(이동시간포함)"
+                },
+                {
+                    "_id": "682e8bfba34dcba21d38568f",
+                    "label": "대체일정",
+                    "value": "피피섬 일정 진행"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/c1a0bf3b-2d8f-426b-ab02-1f658083ad80.jpg"
+        },
+        {
+            "_id": "682e8bfba34dcba21d385690",
+            "title": "산호섬 럭셔리 요트투어",
+            "description": "럭셔리 요트를 타고 아름다운 푸켓 바다를 즐겨보세요.",
+            "info_list": [
+                {
+                    "_id": "682e8bfba34dcba21d385691",
+                    "label": "요금",
+                    "value": "성인 : 200USD \/  아동 : 200USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8bfba34dcba21d385692",
+                    "label": "소요시간",
+                    "value": "약 6시간(이동시간포함)"
+                },
+                {
+                    "_id": "682e8bfba34dcba21d385693",
+                    "label": "대체일정",
+                    "value": "일정상 기본 일정 진행"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/a51bcaf1-de96-44ed-9559-9acdcb067834.jpg"
+        },
+        {
+            "_id": "682e8bfba34dcba21d385694",
+            "title": "기본 SPA",
+            "description": "아로마오일테라피+타이마사지",
+            "info_list": [
+                {
+                    "_id": "682e8bfba34dcba21d385695",
+                    "label": "요금",
+                    "value": "성인 : 80USD \/  아동 : 0USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8bfba34dcba21d385696",
+                    "label": "소요시간",
+                    "value": "2시간"
+                },
+                {
+                    "_id": "682e8bfba34dcba21d385697",
+                    "label": "대체일정",
+                    "value": "샵내 휴게소"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/e8a8c17d-e106-43e5-8662-5e19fd2b7333.jpg"
+        },
+        {
+            "_id": "682e8bfba34dcba21d385698",
+            "title": "타이 전통안마",
+            "description": "전통 지압안마",
+            "info_list": [
+                {
+                    "_id": "682e8bfba34dcba21d385699",
+                    "label": "요금",
+                    "value": "성인 : 40USD \/  아동 : 40USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8bfba34dcba21d38569a",
+                    "label": "소요시간",
+                    "value": "약 2시간"
+                },
+                {
+                    "_id": "682e8bfba34dcba21d38569b",
+                    "label": "대체일정",
+                    "value": "기본일정 진행 및 샵내 휴게소"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/6c279fdc-69c2-4302-a51f-f243589831e0.jpg"
+        },
+        {
+            "_id": "682e8bfba34dcba21d38569c",
+            "title": "팡아만약식카누체험",
+            "description": "팡아만의 기암괴석, 종유동굴을 탐사할수 있는 체험",
+            "info_list": [
+                {
+                    "_id": "682e8bfba34dcba21d38569d",
+                    "label": "요금",
+                    "value": "성인 : 40USD \/  아동 : 40USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8bfba34dcba21d38569e",
+                    "label": "소요시간",
+                    "value": "약 30분"
+                },
+                {
+                    "_id": "682e8bfba34dcba21d38569f",
+                    "label": "대체일정",
+                    "value": "기본일정 진행 및 모선에서 대기"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/4f8e23e6-a956-4b95-af99-e9edc15f394d.jpg"
+        },
+        {
+            "_id": "682e8bfba34dcba21d3856a0",
+            "title": "스킨스쿠버 다이빙 -산호섬",
+            "description": "산호섬 - 스킨스쿠버다이빙",
+            "info_list": [
+                {
+                    "_id": "682e8bfba34dcba21d3856a1",
+                    "label": "요금",
+                    "value": "성인 : 120USD \/  아동 : 120USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8bfba34dcba21d3856a2",
+                    "label": "소요시간",
+                    "value": "1시간 ( 교육 30분 체험 30분)"
+                },
+                {
+                    "_id": "682e8bfba34dcba21d3856a3",
+                    "label": "대체일정",
+                    "value": "기본일정 및 해변휴식"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/16dd92f8-7f18-4808-b5e0-2e762744513c.jpg"
+        },
+        {
+            "_id": "682e8bfba34dcba21d3856a4",
+            "title": "바나나보트",
+            "description": "산호섬 - 해양스포츠",
+            "info_list": [
+                {
+                    "_id": "682e8bfba34dcba21d3856a5",
+                    "label": "요금",
+                    "value": "성인 : 50USD \/  아동 : 50USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8bfba34dcba21d3856a6",
+                    "label": "소요시간",
+                    "value": "약 20분"
+                },
+                {
+                    "_id": "682e8bfba34dcba21d3856a7",
+                    "label": "대체일정",
+                    "value": "기본일정 및 해변휴식"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/058ca556-17fe-43f6-afbb-56f9e8750dd7.jpg"
+        },
+        {
+            "_id": "682e8bfba34dcba21d3856a8",
+            "title": "패러세일링",
+            "description": "산호섬 - 해양스포츠",
+            "info_list": [
+                {
+                    "_id": "682e8bfba34dcba21d3856a9",
+                    "label": "요금",
+                    "value": "성인 : 80USD \/  아동 : 80USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8bfba34dcba21d3856aa",
+                    "label": "소요시간",
+                    "value": "약 20분"
+                },
+                {
+                    "_id": "682e8bfba34dcba21d3856ab",
+                    "label": "대체일정",
+                    "value": "기본일정 및 해변휴식"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/8675189c-b0ef-4938-852d-b0f333489fd6.jpg"
+        },
+        {
+            "_id": "682e8bfba34dcba21d3856ac",
+            "title": "환타지쇼",
+            "description": "태국 문화와 전통을 주제로 한 공연",
+            "info_list": [
+                {
+                    "_id": "682e8bfba34dcba21d3856ad",
+                    "label": "요금",
+                    "value": "성인 : 70USD \/  아동 : 70USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8bfba34dcba21d3856ae",
+                    "label": "소요시간",
+                    "value": "약 70분"
+                },
+                {
+                    "_id": "682e8bfba34dcba21d3856af",
+                    "label": "대체일정",
+                    "value": "호텔 자유시간"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/cd2158f1-9518-4f7b-8927-710e0f4d5833.jpg"
+        },
+        {
+            "_id": "682e8bfba34dcba21d3856b0",
+            "title": "발마사지",
+            "description": "발마사지",
+            "info_list": [
+                {
+                    "_id": "682e8bfba34dcba21d3856b1",
+                    "label": "요금",
+                    "value": "성인 : 40USD \/  아동 : 40USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8bfba34dcba21d3856b2",
+                    "label": "소요시간",
+                    "value": "1시간"
+                },
+                {
+                    "_id": "682e8bfba34dcba21d3856b3",
+                    "label": "대체일정",
+                    "value": "마사지장 대기 또는 호텔 휴식"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/9640e5a4-c709-4886-a2d7-c9785444684b.jpg"
+        }
+    ],
+    "description_images": [],
+    "featured": false
+}

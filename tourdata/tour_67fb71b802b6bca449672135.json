@@ -1,0 +1,120 @@
+{
+    "tourReviews": [],
+    "_id": "67fb71b802b6bca449672135",
+    "imgs": [
+        "https:\/\/tourdbzone.b-cdn.net\/product\/7f99723d-e0ce-4526-872b-10e7f5c5dd91.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/4085e7cf-7fbf-481a-b742-81eab4c372fd.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/80e9e990-72ff-4bee-80bc-f8f7cb8e48cb.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/95dfb2e7-c97c-45c6-88f4-26fa93bf7124.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/9b20d5ab-2213-4284-80fd-5b2af7501cd4.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/eeb625c8-6f7e-4c24-b26c-7946484ab897.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/cebb514f-bdb4-44dd-a4b5-458fa1c0885b.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/f57da938-a47a-4a81-8544-13dfd60aba55.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/281e392a-1e59-4341-8f39-d524e270e5d4.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/6b1aeb9c-0326-4326-b53c-5968b9d07348.jpg"
+    ],
+    "title": "오사카&오카야마 4일 #대한항공#1일자유#천연온천#히메지#미슐랭그린3성#USJ",
+    "price": 1249000,
+    "price_k": 1249000,
+    "price_b": 100000,
+    "category": [
+        "해외여행",
+        "일본",
+        "오사카"
+    ],
+    "transportation": [
+        "대한항공 : 대한항공"
+    ],
+    "meal": [],
+    "tourism": [
+        "고라쿠엔 : 일본 3대 정원 중 하나로, 미슐랭 3 스타 평가를 취득한 특별한 정원",
+        "히메지 성 : 400년의 역사를 자랑하는 일본을 대표하는 성",
+        "오사카성 : 최초로 일본을 통일한 도요토미 히데요시가 세운 성 (천수각 불포함)",
+        "하버랜드 모자이크 :  고베 항만의 풍경을 즐길 수 있는 해양공원 및 대형 쇼핑센터",
+        "구라시키 미관지구 : 미슐랭 2 스타 평가 취득한 흰색 외벽과 전통 민가가 늘어선 거리",
+        "미츠이 아울렛 파크 구라시키 : 미츠이 아울렛 파크 구라시키는 레이디스, 맨즈, 키즈 패션, 스포츠 & 아웃도어, 액세서리, 잡화 등의 가게가 늘어선 중시코쿠 최대급 아울렛 파크입니다."
+    ],
+    "stay": [
+        "아고라 오사카 모리구치 : 오사카 시내 4성급 호텔",
+        "천연온천 키비노유 도미인 오카야마(더블 or 트윈) : 최상층 11층에서 즐기는  남녀별 천연온천 대욕장 「요시비노유」."
+    ],
+    "insurance": [
+        "해외 여행자보험(최대1억원\/KB손해보험)"
+    ],
+    "included_text": [
+        "[왕복항공권]",
+        "[TAX]",
+        "[유류할증료]",
+        "[일정표상의 숙박]더블룸 기준",
+        "[전용차량]",
+        "[일정표상의 식사]",
+        "[여행자 보험]"
+    ],
+    "excluded_text": [
+        "[왕복항공권]",
+        "[TAX]",
+        "[유류할증료]",
+        "[일정표상의 숙박]더블룸 기준",
+        "[전용차량]",
+        "[일정표상의 식사]",
+        "[여행자 보험]"
+    ],
+    "etcTour": [
+        {
+            "_id": "682e8c35a34dcba21d387034",
+            "title": "선택 관광 A",
+            "description": "교토 필수코스 + 아라시야마 온천욕체험 + 오사카시내관광",
+            "info_list": [
+                {
+                    "_id": "682e8c35a34dcba21d387035",
+                    "label": "요금",
+                    "value": "성인 : 190,000KRW \/  아동 : 190,000KRW \/  유아 : 0KRW"
+                },
+                {
+                    "_id": "682e8c35a34dcba21d387036",
+                    "label": "소요시간",
+                    "value": ""
+                },
+                {
+                    "_id": "682e8c35a34dcba21d387037",
+                    "label": "대체일정",
+                    "value": ""
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/201accaa-15da-4f04-934d-07380b75cb99.jpg"
+        },
+        {
+            "_id": "682e8c35a34dcba21d387038",
+            "title": "선택 관광 B",
+            "description": "USJ (유니버셜 스튜디오 재팬) 관광",
+            "info_list": [
+                {
+                    "_id": "682e8c35a34dcba21d387039",
+                    "label": "요금",
+                    "value": "성인 : 130,000KRW \/  아동 : 100,000KRW \/  유아 : 0KRW"
+                },
+                {
+                    "_id": "682e8c35a34dcba21d38703a",
+                    "label": "소요시간",
+                    "value": ""
+                },
+                {
+                    "_id": "682e8c35a34dcba21d38703b",
+                    "label": "대체일정",
+                    "value": ""
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/2e12c88d-570b-4036-8a91-5bf0c639d6ea.jpg"
+        }
+    ],
+    "description_images": [
+        "https:\/\/tourdbzone.b-cdn.net\/description\/b06f3371-1779-405e-9c60-367f0e9d9867.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/1f9e80ab-2e55-4496-a6ac-69cdf3fb6ee3.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/c8f78304-fba6-47d5-8101-424a0ea3aae5.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/13003af1-190c-4d77-9f2b-d77233fd7f65.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/c41be1f0-45f6-46b6-82c8-42ddfb31822a.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/5052070e-4390-468a-b13a-37afb09b1dcf.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/a2dd5473-2222-48fc-9106-0ed891534f29.jpg"
+    ],
+    "featured": false
+}

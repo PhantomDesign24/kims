@@ -1,0 +1,127 @@
+{
+    "tourReviews": [],
+    "_id": "67fb71b802b6bca4496721b0",
+    "imgs": [
+        "https:\/\/tourdbzone.b-cdn.net\/product\/b33f9f33-6fd0-494b-8cb4-a0c6cfeb94e7.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/70c73dda-3143-4c59-aa38-69f4e44a053f.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/f86b3b82-1692-41a7-bd6b-9acf5d24d497.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/7e4553ab-6941-4079-98b9-f75a3972758e.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/1e33ac83-8549-4d59-a1e2-e8e09c1042da.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/8c9faf8c-c492-4046-890d-e4c5736dadfe.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/7ff2b244-d40d-4ce3-87fc-e6d0cbcbe783.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/680fd311-206e-49fc-b989-5621b732f805.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/83503c64-dfa9-4b77-88bb-649473a56763.jpg"
+    ],
+    "title": "[완전정복][관광천국]OZ #싱가포르#특급호텔#1일자유#미슐랭가이드#NO쇼핑",
+    "price": 1249000,
+    "price_k": 1249000,
+    "price_b": 0,
+    "category": [
+        "해외여행",
+        "동남아",
+        "싱가포르"
+    ],
+    "transportation": [],
+    "meal": [],
+    "tourism": [],
+    "stay": [],
+    "insurance": [
+        "해외 여행자보험(최대1억원\/)"
+    ],
+    "included_text": [
+        "[왕복항공권]",
+        "[유류할증료]유류할증료는 국제 유가 및 IATA국제항공수송협회의 공시 환율에 따라 변동 될 수 있음.  변동에 따라 추가요금이 발생될 수 있으며, 추가요금 발생의 경우 해피콜시 안내드립니다.",
+        "[TAX]",
+        "[일정표상의 숙박]",
+        "[일정표상의 식사]",
+        "[일정표상의 관광지 입장료]",
+        "[여행자 보험]",
+        "[전용차량]"
+    ],
+    "excluded_text": [
+        "[왕복항공권]",
+        "[유류할증료]유류할증료는 국제 유가 및 IATA국제항공수송협회의 공시 환율에 따라 변동 될 수 있음.  변동에 따라 추가요금이 발생될 수 있으며, 추가요금 발생의 경우 해피콜시 안내드립니다.",
+        "[TAX]",
+        "[일정표상의 숙박]",
+        "[일정표상의 식사]",
+        "[일정표상의 관광지 입장료]",
+        "[여행자 보험]",
+        "[전용차량]"
+    ],
+    "etcTour": [
+        {
+            "_id": "682e8c0fa34dcba21d386220",
+            "title": "디스커버리 싱가포르A",
+            "description": "스카이파크전망대+오픈탑버스+리버보트",
+            "info_list": [
+                {
+                    "_id": "682e8c0fa34dcba21d386221",
+                    "label": "요금",
+                    "value": "성인 : 140USD \/  아동 : 140USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8c0fa34dcba21d386222",
+                    "label": "소요시간",
+                    "value": "120분"
+                },
+                {
+                    "_id": "682e8c0fa34dcba21d386223",
+                    "label": "대체일정",
+                    "value": "대체일정 따로 없음 \/ 가이드 안내에 따라 지정장소 대기"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/f95c2e1b-356a-460e-86e6-0b0797298e33.jpg"
+        },
+        {
+            "_id": "682e8c0fa34dcba21d386224",
+            "title": "디스커버리 싱가포르B",
+            "description": "스카이파크전망대+오픈탑버스+리버보트+발마사지30분",
+            "info_list": [
+                {
+                    "_id": "682e8c0fa34dcba21d386225",
+                    "label": "요금",
+                    "value": "성인 : 180USD \/  아동 : 180USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8c0fa34dcba21d386226",
+                    "label": "소요시간",
+                    "value": "150분"
+                },
+                {
+                    "_id": "682e8c0fa34dcba21d386227",
+                    "label": "대체일정",
+                    "value": "대체일정 따로 없음 \/ 가이드 안내에 따라 지정장소 대기"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/e6cf87bd-5c49-4304-9f3d-55fad5942622.jpg"
+        },
+        {
+            "_id": "682e8c0fa34dcba21d386228",
+            "title": "디스커버리 싱가포르C",
+            "description": "스카이파크전망대+오픈탑버스+리버보트+발마사지 30분+플라이어",
+            "info_list": [
+                {
+                    "_id": "682e8c0fa34dcba21d386229",
+                    "label": "요금",
+                    "value": "성인 : 240USD \/  아동 : 240USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8c0fa34dcba21d38622a",
+                    "label": "소요시간",
+                    "value": "185분"
+                },
+                {
+                    "_id": "682e8c0fa34dcba21d38622b",
+                    "label": "대체일정",
+                    "value": "대체일정 따로 없음 \/ 가이드 안내에 따라 지정장소 대기"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/7540c943-2939-4527-847c-bd207bfd252e.jpg"
+        }
+    ],
+    "description_images": [
+        "https:\/\/tourdbzone.b-cdn.net\/description\/1837d54a-e2ce-42ea-b82d-d9da46860e80.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/8fb0ea5a-932e-4b12-af70-62db438a64c5.jpg"
+    ],
+    "featured": false
+}

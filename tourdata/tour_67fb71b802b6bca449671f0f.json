@@ -1,0 +1,182 @@
+{
+    "tourReviews": [],
+    "_id": "67fb71b802b6bca449671f0f",
+    "imgs": [
+        "https:\/\/tourdbzone.b-cdn.net\/product\/9666853a-7e70-41d6-a284-3e69b14df713.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/1392728e-3371-448d-81f0-bb04766071f6.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/bc931197-56e1-4f88-a9e7-541a24caaa58.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/2b291575-4e0f-42d6-b345-88b9cbfc2800.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/07439191-8f25-44a1-af56-a3bece8b7ff9.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/8c9625f3-c622-4ba1-b7ac-a697cf3a1154.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/2e079b47-7ee8-4455-9358-eae7e3dca3ff.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/f4d5e848-f878-4405-8b02-e74364185ec8.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/da483f42-0a78-43e1-b610-fb9efa92ae69.jpg"
+    ],
+    "title": "[괌 완전 즐기기] 7C 3박4일 오전출발 PIC 괌 [로얄디럭스+골드패스+시내관광+마린크루즈+별빛투어+팁포함]",
+    "price": 1679000,
+    "price_k": 789000,
+    "price_b": 150000,
+    "category": [
+        "자유여행",
+        "체험+"
+    ],
+    "transportation": [],
+    "meal": [
+        "괌 PIC 골드패스 : 괌 PIC 골드패스"
+    ],
+    "tourism": [
+        "괌 아일랜드 관광 : 괌 대표 관광지역 관광",
+        "마린크루즈 : 아름다운 바다에서 즐기는 선상낚시, 스노클링, 돌핀와칭",
+        "별빛투어 : 별이 아름답게 빛나는 괌의 밤하늘의 추억을 만들어보세요."
+    ],
+    "stay": [
+        "괌 PIC : 대형워터파크에 70여가지의 액티비티를 무료로 즐길 수 있는 올 인크루시브 리조트입니다."
+    ],
+    "insurance": [
+        "해외 여행자보험(최대1억원)"
+    ],
+    "included_text": [
+        "[왕복항공권]일정표상 왕복항공권",
+        "[유류할증료]발권일 기준",
+        "[일정표상의 숙박]괌 PIC",
+        "[일정표상의 식사]일정표상의 식사 포함",
+        "[여행자 보험]최대1억원",
+        "[제세공과금]",
+        "[가이드\/기사 경비]가이드 왕복픽업 포함"
+    ],
+    "excluded_text": [
+        "[왕복항공권]일정표상 왕복항공권",
+        "[유류할증료]발권일 기준",
+        "[일정표상의 숙박]괌 PIC",
+        "[일정표상의 식사]일정표상의 식사 포함",
+        "[여행자 보험]최대1억원",
+        "[제세공과금]",
+        "[가이드\/기사 경비]가이드 왕복픽업 포함"
+    ],
+    "etcTour": [
+        {
+            "_id": "682e8b97a34dcba21d383cb4",
+            "title": "마린크루즈",
+            "description": "아름다운 바다에서 즐기는 선상낚시, 스노클링, 돌핀와칭",
+            "info_list": [
+                {
+                    "_id": "682e8b97a34dcba21d383cb5",
+                    "label": "요금",
+                    "value": "성인 : 65USD \/  아동 : 50USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8b97a34dcba21d383cb6",
+                    "label": "소요시간",
+                    "value": "약 4시간 30분"
+                },
+                {
+                    "_id": "682e8b97a34dcba21d383cb7",
+                    "label": "대체일정",
+                    "value": "자유일정"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/04cface6-3ac5-40db-b566-92903a8b7fa1.jpg"
+        },
+        {
+            "_id": "682e8b97a34dcba21d383cb8",
+            "title": "체험다이빙",
+            "description": "아름다운 괌 바다에서 배우고 즐기는 다이빙",
+            "info_list": [
+                {
+                    "_id": "682e8b97a34dcba21d383cb9",
+                    "label": "요금",
+                    "value": "성인 : 70USD \/  아동 : 70USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8b97a34dcba21d383cba",
+                    "label": "소요시간",
+                    "value": "3-4시간"
+                },
+                {
+                    "_id": "682e8b97a34dcba21d383cbb",
+                    "label": "대체일정",
+                    "value": "자유일정"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/1681913e-f1fa-4343-bb2e-b2acb187a806.jpg"
+        },
+        {
+            "_id": "682e8b97a34dcba21d383cbc",
+            "title": "해양스포츠",
+            "description": "바나나보트,제트스키 등 다양한 액티비티 체험",
+            "info_list": [
+                {
+                    "_id": "682e8b97a34dcba21d383cbd",
+                    "label": "요금",
+                    "value": "성인 : 110USD \/  아동 : 80USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8b97a34dcba21d383cbe",
+                    "label": "소요시간",
+                    "value": "2-3시간"
+                },
+                {
+                    "_id": "682e8b97a34dcba21d383cbf",
+                    "label": "대체일정",
+                    "value": "자유일정"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/408ec361-c8e1-4339-bc9b-127ee6bcb682.jpg"
+        },
+        {
+            "_id": "682e8b97a34dcba21d383cc0",
+            "title": "스카이 다이브",
+            "description": "괌＆사이판 남태평양 바다에서 펼쳐지는 짜릿한 액티비티",
+            "info_list": [
+                {
+                    "_id": "682e8b97a34dcba21d383cc1",
+                    "label": "요금",
+                    "value": "성인 : 299USD \/  아동 : 0USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8b97a34dcba21d383cc2",
+                    "label": "소요시간",
+                    "value": "3-4 시간"
+                },
+                {
+                    "_id": "682e8b97a34dcba21d383cc3",
+                    "label": "대체일정",
+                    "value": "자유일정"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/6c97e39b-9a21-4f62-96a1-4ee52c74852c.jpg"
+        },
+        {
+            "_id": "682e8b97a34dcba21d383cc4",
+            "title": "별빛투어",
+            "description": "별이 아름답게 빛나는 괌의 밤하늘의 추억을 만들어보세요.",
+            "info_list": [
+                {
+                    "_id": "682e8b97a34dcba21d383cc5",
+                    "label": "요금",
+                    "value": "성인 : 55USD \/  아동 : 55USD \/  유아 : 0USD"
+                },
+                {
+                    "_id": "682e8b97a34dcba21d383cc6",
+                    "label": "소요시간",
+                    "value": "약 2시간"
+                },
+                {
+                    "_id": "682e8b97a34dcba21d383cc7",
+                    "label": "대체일정",
+                    "value": "자유일정"
+                }
+            ],
+            "img": "https:\/\/tourdbzone.b-cdn.net\/etcTour\/f2e1c5ae-3e0e-4f84-8936-a6047c7028ab.jpg"
+        }
+    ],
+    "description_images": [
+        "https:\/\/tourdbzone.b-cdn.net\/description\/be180302-fe41-40ae-b8d7-0f8befe8a731.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/1ac1d821-dd51-4c1d-a917-39a77cd8b1c8.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/a4d17d09-cf7b-46aa-8495-1fcd9ccddfd3.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/3c7e12a2-f282-40b1-b007-619bb5936cb6.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/ccd10567-91d5-4da3-9adc-c16f0e0ca4c7.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/37b0329c-96ca-4432-98ff-316a1794cade.jpg"
+    ],
+    "featured": false
+}

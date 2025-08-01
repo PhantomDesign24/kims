@@ -1,0 +1,93 @@
+{
+    "tourReviews": [],
+    "_id": "67fb71b802b6bca4496720c4",
+    "imgs": [
+        "https:\/\/tourdbzone.b-cdn.net\/product\/cc34d503-0b22-492a-ab95-8f51f079e19e.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/cfe51567-265d-4dcf-981d-150648033ccf.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/6e9fc0c2-d77b-4f38-8e62-c41ba3014701.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/f0aeec5b-ff05-48ed-84bd-e2e2c9636c9f.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/a50473d4-1f29-49d8-a351-638e499553d0.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/cc435141-2328-483e-9d11-35aad9909c3b.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/adcb7ec3-46e2-49d8-a8b1-2922ed431b10.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/364a552f-f5f1-4394-9989-bb5e5e0aebc1.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/9f293f0d-31c6-4985-b6f7-540f2122d6a7.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/13f6bf5f-896a-49c5-975f-43ae851f054a.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/baf36956-8046-4f8d-b9a2-8d34ebec21c4.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/product\/fb525d29-3aa6-4f68-91e3-40e00a27a3c6.jpg"
+    ],
+    "title": "💗출발확정💗[대구출발][NO쇼핑NO옵션]★잘만든여행★욧시암크루즈+아시아티크+알카자쇼+마사지2회 방콕&파타야 5일",
+    "price": 829000,
+    "price_k": 829000,
+    "price_b": 150000,
+    "category": [
+        "지방출발",
+        "대구출발",
+        "방콕"
+    ],
+    "transportation": [],
+    "meal": [
+        "수끼 : 태국식 샤브샤브",
+        "무제한 삼겹살 : 낯선 곳에서 즐기는 한식의 맛",
+        "쌈밥정식 : 낯선 곳에서 즐기는 한식의 맛",
+        "망고비빔밥 :  신선한야채와 달달한 망고로 이루어진 비빔밥",
+        "욧시암보트 무제한 스낵  : 방콕 짜오프라야강 위에서 즐기는 무제한 맥주,음료,과일,스낵 무제한 제공"
+    ],
+    "tourism": [
+        "아시아티크 : 짜오프라야 강변에 위치한 현대식 대형 야시장",
+        "백만년 바위공원과 악어농장 : 백만년이 넘은 화석을 직접 볼 수 있는 공원 겸 농장",
+        "야경선상크루즈 : 맥주&음료 무제한+간단한 스낵 및 과일 무제한 제공",
+        "알카자쇼 : 세계3대 쇼 중의 하나인 트렌스젠더들의 버라이어티 쇼",
+        "플로팅마켓 : 플로팅 마켓은 파타야의 수상시장으로 예부터 전해오는 태국의 재래식 수상시장을 그대로 재현해 놓은 관광지",
+        "산호섬 : 섬 내에는 6개의 크고 작은 해변이 있으며 해수욕은 물론 각종 해양 스포츠 등을 즐길 수 있습니다.",
+        "산호섬 관광시 주의사항 : 기상악화 및 우천시 산호섬 일정은 호텔 자유시간으로 대체 됩니다.",
+        "수상가옥 : 태국의 생활방식 중 하나",
+        "왓포사원 : 태국에서 가장 오래된 사원이자 방콕에서 가장 넓은 규모를 가진 사원",
+        "왓아룬(새벽사원)  조망 관광 : 낮에도 밤에도 아름다운 새벽사원"
+    ],
+    "stay": [
+        "디바리 좀티엔 비치 파타야 : 좀티엔비치까지 도보 5분, 해변을 거닐기 좋은 리조트",
+        "웨이 호텔 파타야  : 2011년 그랜드 오픈한 6층개를 가진 특급 호텔입니다.( 웨이호텔 불가시 동급 그랜드팔라조 호텔로 변경됩니다)",
+        "더 자인 호텔 : 대형 수영장 2개를 보유한 넓은 부지의 초특급 리조트",
+        "ZAYN 호텔 : 청결도면에서 우수 호텔로 선정되었으며 쾌적한 휴식을 원하는 여행자들에게 추천합니다."
+    ],
+    "insurance": [
+        "해외 여행자보험(최대1억원\/KB손해보험)"
+    ],
+    "included_text": [
+        "[왕복항공권]",
+        "[TAX]",
+        "[현지공항세]",
+        "[유류할증료]",
+        "[선택관광 비용]",
+        "[일정표상의 숙박]",
+        "[일정표상의 식사]",
+        "[일정표상의 관광지 입장료]",
+        "[여행자 보험]",
+        "[전용차량]"
+    ],
+    "excluded_text": [
+        "[왕복항공권]",
+        "[TAX]",
+        "[현지공항세]",
+        "[유류할증료]",
+        "[선택관광 비용]",
+        "[일정표상의 숙박]",
+        "[일정표상의 식사]",
+        "[일정표상의 관광지 입장료]",
+        "[여행자 보험]",
+        "[전용차량]"
+    ],
+    "etcTour": [],
+    "description_images": [
+        "https:\/\/tourdbzone.b-cdn.net\/description\/3753376e-2e2c-4c26-be1b-9afd821118b0.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/2aa3c967-f1ed-4b2b-8d24-93e01a218ad6.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/6236a976-7de9-4963-9e09-a4a422ccb878.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/9bf9bd11-cd40-475b-8c9a-c17d3c4ece70.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/f57645fc-4103-4937-a060-3a21cbb98854.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/6081dcec-6c01-474a-998b-a80f02afaa27.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/6ab0155c-8a45-4129-801f-b33cb3e1402c.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/e8859e53-f039-4a0c-a126-07beed5174b6.jpg",
+        "https:\/\/tourdbzone.b-cdn.net\/description\/e4417a21-585a-428d-8a80-be53a7809708.jpg"
+    ],
+    "featured": false
+}
